@@ -1,0 +1,6 @@
+.build/
+.lake/
+.mathlib/
+*.olean
+*.olean.*
+*.ilean

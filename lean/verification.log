@@ -1,0 +1,2673 @@
+Offline Lean verification  2026-12-21T20:10:40.636166+00:00
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Building Hessian.Descent
+Building Hessian.Matrix
+Building Hessian.Recovery
+Building Hessian.RootPath
+Building Hessian.StableLine
+Building Hessian.TW2Means
+Building Hessian.TW2WeakLimit
+Building Hessian.Rigidity
+Building Hessian.TW2Composition
+Building Hessian.TW2Operators
+Building Hessian.Error
+Building Hessian.Cutoff
+Building Hessian.Rescaling
+Building Hessian.TW2Approximation
+Building Hessian.TW2Distribution
+Building Hessian.Divergence
+Building Hessian.TW2Mass
+Building Hessian.TW2Ellipsoids
+Building Hessian.TW2Mollification
+Building Hessian.Maximum
+Building Hessian.Oscillation
+Building Hessian.Tangent
+Building Hessian.Flux
+Building Hessian.EstScalar
+Building Hessian.TW2Gradient
+Building Hessian.TW2Order
+Building Hessian.Comparison
+Building Hessian.TW2Differentiation
+Building Hessian.GoodDensity
+Building Hessian.Model
+Building Hessian.TW2Energy
+Building Hessian.ApproxIntegrability
+Building Hessian.ApproxMinorant
+Building Hessian.Chain
+Building Hessian.Dirichlet
+Building Hessian.EstRadon
+Building Hessian.EstTW3Port
+Building Hessian.Extension
+Building Hessian.KernelIBP
+Building Hessian.Restriction
+Building Hessian.TW2Diagonal
+Building Hessian.TW2Goals
+Building Hessian.TW2Green
+Building Hessian.TW2Patches
+Building Hessian.ApproxGap
+Building Hessian.Existence
+Building Hessian.Levels
+Building Hessian.Multipliers
+Building Hessian.TraceCollar
+Building Hessian.EstTW3Test
+Building Hessian.Liouville
+Building Hessian.Sigma
+Building Hessian.SmoothIBP
+Building Hessian.ApproxRestrict
+Building Hessian.TW2Interleave
+Building Hessian.TW2Graph
+Building Hessian.Growth
+Building Hessian.EstCutoff
+Building Hessian.EstNorm
+Building Hessian.EstScale
+Building Hessian.EstSobolev
+Building Hessian.TW2SmoothDual
+Building Hessian.TW2Continuity
+Building Hessian.Truncation
+Building Hessian.EstSigned
+Building Hessian.Locality
+Building Hessian.Mix
+Building Hessian.ApproxTest
+Building Hessian.ConeAddition
+Building Hessian.SigmaRoots
+Building Hessian.TW2Bridge
+Building Hessian.BallLayer
+Building Hessian.GradientMean
+Building Hessian.LinearSmooth
+Building Hessian.EstPoincare
+Building Hessian.EstUpper
+Building Hessian.EstPower
+Building Hessian.EstClassicalMean
+Building Hessian.EstIntegrable
+Building Hessian.LocalGrowth
+Building Hessian.Step
+Building Hessian.TW2SectionTwo
+Building Hessian.Equivalence
+Building Hessian.EstOrderDef
+Building Hessian.EstTW3Upper
+Building Hessian.Quadratic
+Building Hessian.Zoom
+Building Hessian.MixedCone
+Building Hessian.SigmaTube
+Building Hessian.ApproxComparison
+Building Hessian.RegPower
+Building Hessian.TW2Transport
+Building Hessian.EstFlux
+Building Hessian.EstLimit
+Building Hessian.OpenGrowth
+Building Hessian.TW2Density
+Building Hessian.TW2Representatives
+Building Hessian.Capacity
+Building Hessian.EstTW3Reduce
+Building Hessian.RegPowerCone
+Building Hessian.PoleLimit
+Building Hessian.SpaceScale
+Building Hessian.BallComparison
+Building Hessian.ClassicalBounds
+Building Hessian.EstMatrix
+Building Hessian.StableSigma
+Building Hessian.TW10General
+Building Hessian.TW2Extension
+Building Hessian.BoundaryApprox
+Building Hessian.BoundaryMass
+Building Hessian.Entire
+Building Hessian.Transport
+Building Hessian.EstLinearFlux
+Building Hessian.EstNewton
+Building Hessian.EstSeed
+Building Hessian.TW2Assembly
+Building Hessian.TW2LinearLimit
+Building Hessian.EstBoost
+Building Hessian.GradientMatrix
+Building Hessian.UnitProjectionRatio
+Building Hessian.UnitProjection
+Building Hessian.EstBoostLimit
+Building Hessian.Compose
+Building Hessian.NewtonBase
+Building Hessian.RegOne
+Building Hessian.RegSubmean
+Building Hessian.ConeIntegral
+Building Hessian.NewtonCancellation
+Building Hessian.NewtonPositive
+Building Hessian.ApproxSeparation
+Building Hessian.WindowTest
+Building Hessian.NewtonDiv
+Building Hessian.ApproxSmoothPhi
+Building Hessian.EstWeakDiv
+Building Hessian.Newton
+Building Hessian.NewtonFull
+Building Hessian.TensorTrace
+Building Hessian.Conditional
+Building Hessian.NewtonPowers
+Building Hessian.GradientTransfer
+Building Hessian.Homogeneity
+Building Hessian.RegPole
+Building Hessian.UnitDirichlet
+Building Hessian.NewtonQuadratic
+Building Hessian.Boundary
+Building Hessian.PolarCone
+Building Hessian.LocalLaws
+Building Hessian.UnitTest
+Building Hessian.IntegrationLimit
+Building Hessian.LipCost
+Building Hessian.LipLimit
+Building Hessian.UnitContact
+Building Hessian.UnitPaste
+Building Hessian.IntegrationPatch
+Building Hessian.Mollification
+Building Hessian.SmoothIBPPath
+Building Hessian.LipMajorScalar
+Building Hessian.LipRoof
+Building Hessian.UnitTranslate
+Building Hessian.ApproxKernel
+Building Hessian.KernelLimit
+Building Hessian.NewtonSection
+Building Hessian.LipMajor
+Building Hessian.ApproxGaussian
+Building Hessian.ConvolvedCone
+Building Hessian.EstTensor
+Building Hessian.ApproxOpen
+Building Hessian.Integration
+Building Hessian.LinearKernel
+Building Hessian.ApproxHeat
+Building Hessian.EstPair
+Building Hessian.ApproxBarrier
+Building Hessian.ApproxDecay
+Building Hessian.ApproxFubini
+Building Hessian.EstMix
+Building Hessian.EstTest
+Building Hessian.ApproxPatch
+Building Hessian.ApproxSelect
+Building Hessian.ApproxUpper
+Building Hessian.EstParts
+Building Hessian.EstWeighted
+Building Hessian.ApproxBound
+Building Hessian.ApproxCutoff
+Building Hessian.ApproxTrace
+Building Hessian.EstCompare
+Building Hessian.EstEnergy
+Building Hessian.ApproxAverage
+Building Hessian.ApproxLocal
+Building Hessian.EstBalls
+Building Hessian.EstGap
+Building Hessian.ApproxCone
+Building Hessian.ApproxLower
+Building Hessian.ApproxOrder
+Building Hessian.EstPhi
+Building Hessian.EstTransfer
+Building Hessian.EstForm
+Building Hessian.EstStep
+Building Hessian.EstBudget
+Building Hessian.EstClassical
+Building Hessian.EstUniformBall
+Building Hessian.ApproxDecreasing
+Building Hessian.RegKernelLocal
+Building Hessian.TW2LocalGraph
+Building Hessian.EstTests
+Building Hessian.RegChart
+Building Hessian.EstAbsorb
+Building Hessian.EstConvex
+Building Hessian.EstIntegrate
+Building Hessian.EstVector
+Building Hessian.GradientLinear
+Building Hessian.ApproxAdmissible
+Building Hessian.EstUniform
+Building Hessian.RegMean
+Building Hessian.RegKernel
+Building Hessian.RegChartSpace
+Building Hessian.RegLarge
+Building Hessian.EstOne
+Building Hessian.EstShift
+Building Hessian.EstCompareWeight
+Building Hessian.EstLower
+Building Hessian.ApproxLocalization
+Building Hessian.EstAdditionPhi
+Building Hessian.EstOrdered
+Building Hessian.EstWeightTest
+Building Hessian.RegUpper
+Building Hessian.RegWeak
+Building Hessian.EstInduct
+Building Hessian.GradientProduct
+Building Hessian.EstLift
+Building Hessian.EstAddition
+Building Hessian.RegMix
+Building Hessian.WindowRelaxed
+Building Hessian.RegRadial
+Building Hessian.EstPass
+Building Hessian.EstCorr
+Building Hessian.GradientBalance
+Building Hessian.GradientCutoff
+Building Hessian.RegEntire
+Building Hessian.SpaceDecreasing
+Building Hessian.EstConverge
+Building Hessian.EstMeasure
+Building Hessian.GradientSelect
+Building Hessian.BallMollify
+Building Hessian.BallStrong
+Building Hessian.RegDescent
+Building Hessian.EstOrder
+Building Hessian.EstGraph
+Building Hessian.EstPatch
+Building Hessian.GradientLocal
+Building Hessian.BallTail
+Building Hessian.LinearMaximum
+Building Hessian.RegLemma
+Building Hessian.SpaceMix
+Building Hessian.BallMass
+Building Hessian.PairTail
+Building Hessian.RegZoom
+Building Hessian.BallWeak
+Building Hessian.Domain
+Building Hessian.SpaceBackground
+Building Hessian.SpaceLift
+Building Hessian.SpaceRules
+Building Hessian.Window
+Building Hessian.LipMassLayer
+Building Hessian.LipMassPhi
+Building Hessian.PairMass
+Building Hessian.UnitBarrierShift
+Building Hessian.SpaceLaws
+Building Hessian.Manuscript
+Building Hessian.WindowChart
+Building Hessian.WindowError
+Building Hessian.WindowScale
+Building Hessian.WindowSelect
+Building Hessian.WindowSubmean
+Building Hessian.LipMass
+Building Hessian.UnitBarrier
+Building Hessian.UnitQuadratic
+Building Hessian.UnitStable
+Building Hessian.Verified
+Building Hessian.WindowLp
+Building Hessian.WindowMeans
+Building Hessian.LipLocalMean
+Building Hessian.WindowUpper
+Building Hessian.UnitBarrierBound
+Building Hessian.UnitClassical
+Building Hessian.UnitProjectionMap
+Building Hessian.UnitSuper
+Building Hessian.EstApply
+Building Hessian.TW2Application
+Building Hessian.WindowTransfer
+Building Hessian.WindowVague
+Building Hessian.WindowCompact
+Building Hessian.LipLocal
+Building Hessian.WindowClosure
+Building Hessian.UnitBounds
+Building Hessian.LipCurvature
+Building Hessian.EstLocal
+Building Hessian.LipContinuous
+Building Hessian.UnitPerron
+Building Hessian.LipProjected
+Building Hessian.DirectComparison
+Building Hessian.EstContinuous
+Building Hessian.EstIdentities
+Building Hessian.LipCover
+Building Hessian.EstPaper
+Building Hessian.LargeMaximum
+Building Hessian.LipDirect
+Building Hessian.BallLiouville
+Building Hessian.PaperLiouville
+Building Hessian.WindowTheory
+Building Hessian.SectionFour
+Building Hessian.MaximumAll
+Building Hessian
+Hessian.Recovery   3 checked theorem declarations
+Hessian.Descent   36 checked theorem declarations
+Hessian.Rigidity   26 checked theorem declarations
+Hessian.Rescaling   67 checked theorem declarations
+Hessian.Maximum   27 checked theorem declarations
+Hessian.Comparison   25 checked theorem declarations
+Hessian.Model   19 checked theorem declarations
+Hessian.Dirichlet   23 checked theorem declarations
+Hessian.Levels   6 checked theorem declarations
+Hessian.Truncation   12 checked theorem declarations
+Hessian.Existence   44 checked theorem declarations
+Hessian.Equivalence   6 checked theorem declarations
+Hessian.Capacity   8 checked theorem declarations
+Hessian.Matrix   122 checked theorem declarations
+Hessian.Error   38 checked theorem declarations
+Hessian.Chain   41 checked theorem declarations
+Hessian.Sigma   52 checked theorem declarations
+Hessian.Oscillation   33 checked theorem declarations
+Hessian.Tangent   26 checked theorem declarations
+Hessian.Multipliers   22 checked theorem declarations
+Hessian.Divergence   28 checked theorem declarations
+Hessian.Flux   10 checked theorem declarations
+Hessian.Cutoff   33 checked theorem declarations
+Hessian.Growth   19 checked theorem declarations
+Hessian.LocalGrowth   7 checked theorem declarations
+Hessian.Step   43 checked theorem declarations
+Hessian.TW2Means   18 checked theorem declarations
+Hessian.TW2Operators   13 checked theorem declarations
+Hessian.TW2Approximation   18 checked theorem declarations
+Hessian.TW2Mass   15 checked theorem declarations
+Hessian.TW2Gradient   12 checked theorem declarations
+Hessian.TW2Energy   16 checked theorem declarations
+Hessian.TW2Green   13 checked theorem declarations
+Hessian.EstCutoff   1 checked theorem declarations
+Hessian.EstUpper   16 checked theorem declarations
+Hessian.EstRadon   3 checked theorem declarations
+Hessian.ApproxTest   7 checked theorem declarations
+Hessian.ApproxComparison   5 checked theorem declarations
+Hessian.ApproxIntegrability   3 checked theorem declarations
+Hessian.ApproxMinorant   4 checked theorem declarations
+Hessian.ApproxGap   11 checked theorem declarations
+Hessian.Mix   14 checked theorem declarations
+Hessian.Zoom   37 checked theorem declarations
+Hessian.Liouville   45 checked theorem declarations
+Hessian.PoleLimit   26 checked theorem declarations
+Hessian.ConeAddition   20 checked theorem declarations
+Hessian.MixedCone   17 checked theorem declarations
+Hessian.ClassicalBounds   121 checked theorem declarations
+Hessian.NewtonBase   27 checked theorem declarations
+Hessian.NewtonCancellation   8 checked theorem declarations
+Hessian.NewtonPositive   7 checked theorem declarations
+Hessian.NewtonDiv   13 checked theorem declarations
+Hessian.Newton   16 checked theorem declarations
+Hessian.TensorTrace   5 checked theorem declarations
+Hessian.Conditional   8 checked theorem declarations
+Hessian.Locality   65 checked theorem declarations
+Hessian.Entire   23 checked theorem declarations
+Hessian.Extension   13 checked theorem declarations
+Hessian.Transport   2 checked theorem declarations
+Hessian.Restriction   6 checked theorem declarations
+Hessian.Compose   11 checked theorem declarations
+Hessian.Homogeneity   8 checked theorem declarations
+Hessian.BoundaryApprox   9 checked theorem declarations
+Hessian.BoundaryMass   7 checked theorem declarations
+Hessian.Quadratic   16 checked theorem declarations
+Hessian.Boundary   5 checked theorem declarations
+Hessian.LocalLaws   6 checked theorem declarations
+Hessian.SmoothIBP   42 checked theorem declarations
+Hessian.IntegrationLimit   26 checked theorem declarations
+Hessian.Mollification   25 checked theorem declarations
+Hessian.ApproxKernel   0 checked theorem declarations
+Hessian.ApproxGaussian   11 checked theorem declarations
+Hessian.KernelIBP   13 checked theorem declarations
+Hessian.ApproxHeat   6 checked theorem declarations
+Hessian.ApproxBarrier   5 checked theorem declarations
+Hessian.ApproxDecay   11 checked theorem declarations
+Hessian.ApproxBound   1 checked theorem declarations
+Hessian.ApproxLocal   4 checked theorem declarations
+Hessian.TW2Bridge   15 checked theorem declarations
+Hessian.TW2Goals   1 checked theorem declarations
+Hessian.TW2Interleave   3 checked theorem declarations
+Hessian.EstTransfer   13 checked theorem declarations
+Hessian.ApproxAverage   2 checked theorem declarations
+Hessian.ApproxFubini   4 checked theorem declarations
+Hessian.ConeIntegral   6 checked theorem declarations
+Hessian.ApproxSeparation   2 checked theorem declarations
+Hessian.ApproxPatch   4 checked theorem declarations
+Hessian.ApproxTrace   2 checked theorem declarations
+Hessian.SmoothIBPPath   28 checked theorem declarations
+Hessian.ApproxCone   2 checked theorem declarations
+Hessian.ApproxCutoff   9 checked theorem declarations
+Hessian.ApproxLower   3 checked theorem declarations
+Hessian.ApproxUpper   2 checked theorem declarations
+Hessian.ApproxSelect   1 checked theorem declarations
+Hessian.ApproxDecreasing   1 checked theorem declarations
+Hessian.RegMean   9 checked theorem declarations
+Hessian.EstIntegrable   12 checked theorem declarations
+Hessian.RegSubmean   6 checked theorem declarations
+Hessian.ApproxOrder   5 checked theorem declarations
+Hessian.RegChart   4 checked theorem declarations
+Hessian.RegUpper   5 checked theorem declarations
+Hessian.RegKernelLocal   1 checked theorem declarations
+Hessian.RegKernel   12 checked theorem declarations
+Hessian.EstPhi   16 checked theorem declarations
+Hessian.RegRadial   4 checked theorem declarations
+Hessian.RegPole   6 checked theorem declarations
+Hessian.RegChartSpace   1 checked theorem declarations
+Hessian.EstClassicalMean   13 checked theorem declarations
+Hessian.SigmaRoots   7 checked theorem declarations
+Hessian.SigmaTube   3 checked theorem declarations
+Hessian.StableLine   16 checked theorem declarations
+Hessian.RootPath   6 checked theorem declarations
+Hessian.StableSigma   3 checked theorem declarations
+Hessian.NewtonFull   38 checked theorem declarations
+Hessian.NewtonPowers   8 checked theorem declarations
+Hessian.NewtonQuadratic   11 checked theorem declarations
+Hessian.PolarCone   9 checked theorem declarations
+Hessian.NewtonSection   6 checked theorem declarations
+Hessian.EstTensor   5 checked theorem declarations
+Hessian.EstNorm   4 checked theorem declarations
+Hessian.EstPower   13 checked theorem declarations
+Hessian.EstFlux   4 checked theorem declarations
+Hessian.EstMatrix   15 checked theorem declarations
+Hessian.EstLinearFlux   23 checked theorem declarations
+Hessian.EstNewton   21 checked theorem declarations
+Hessian.EstPair   19 checked theorem declarations
+Hessian.EstWeakDiv   25 checked theorem declarations
+Hessian.EstTest   2 checked theorem declarations
+Hessian.EstSobolev   8 checked theorem declarations
+Hessian.EstLimit   2 checked theorem declarations
+Hessian.EstBoost   2 checked theorem declarations
+Hessian.EstSeed   14 checked theorem declarations
+Hessian.EstBoostLimit   7 checked theorem declarations
+Hessian.EstWeighted   11 checked theorem declarations
+Hessian.EstPoincare   13 checked theorem declarations
+Hessian.EstParts   9 checked theorem declarations
+Hessian.TW2WeakLimit   11 checked theorem declarations
+Hessian.TW2Patches   34 checked theorem declarations
+Hessian.TW2Continuity   11 checked theorem declarations
+Hessian.TW2Composition   6 checked theorem declarations
+Hessian.TW2Distribution   4 checked theorem declarations
+Hessian.TW2Mollification   29 checked theorem declarations
+Hessian.TW2Differentiation   5 checked theorem declarations
+Hessian.TW2Ellipsoids   7 checked theorem declarations
+Hessian.TW2SmoothDual   4 checked theorem declarations
+Hessian.TW2SectionTwo   17 checked theorem declarations
+Hessian.TW2Density   7 checked theorem declarations
+Hessian.TW2Extension   11 checked theorem declarations
+Hessian.TW2Assembly   5 checked theorem declarations
+Hessian.EstEnergy   8 checked theorem declarations
+Hessian.EstScale   17 checked theorem declarations
+Hessian.EstBalls   6 checked theorem declarations
+Hessian.EstClassical   10 checked theorem declarations
+Hessian.RegEntire   3 checked theorem declarations
+Hessian.RegOne   4 checked theorem declarations
+Hessian.RegWeak   5 checked theorem declarations
+Hessian.ApproxSmoothPhi   5 checked theorem declarations
+Hessian.ApproxAdmissible   2 checked theorem declarations
+Hessian.EstAdditionPhi   11 checked theorem declarations
+Hessian.RegMix   15 checked theorem declarations
+Hessian.RegDescent   9 checked theorem declarations
+Hessian.RegPowerCone   3 checked theorem declarations
+Hessian.RegPower   4 checked theorem declarations
+Hessian.RegLarge   4 checked theorem declarations
+Hessian.EstMix   7 checked theorem declarations
+Hessian.EstGap   6 checked theorem declarations
+Hessian.EstForm   12 checked theorem declarations
+Hessian.EstVector   18 checked theorem declarations
+Hessian.EstScalar   6 checked theorem declarations
+Hessian.EstAbsorb   2 checked theorem declarations
+Hessian.EstLower   6 checked theorem declarations
+Hessian.EstIntegrate   1 checked theorem declarations
+Hessian.EstStep   3 checked theorem declarations
+Hessian.EstBudget   14 checked theorem declarations
+Hessian.EstCompare   18 checked theorem declarations
+Hessian.EstTests   9 checked theorem declarations
+Hessian.EstShift   6 checked theorem declarations
+Hessian.EstInduct   6 checked theorem declarations
+Hessian.EstPass   2 checked theorem declarations
+Hessian.EstOne   4 checked theorem declarations
+Hessian.TW2Order   2 checked theorem declarations
+Hessian.TW2Transport   3 checked theorem declarations
+Hessian.TW2Diagonal   1 checked theorem declarations
+Hessian.TW2Graph   1 checked theorem declarations
+Hessian.TW2LocalGraph   4 checked theorem declarations
+Hessian.EstMeasure   5 checked theorem declarations
+Hessian.EstGraph   1 checked theorem declarations
+Hessian.RegLemma   3 checked theorem declarations
+Hessian.RegZoom   3 checked theorem declarations
+Hessian.SpaceMix   1 checked theorem declarations
+Hessian.Domain   39 checked theorem declarations
+Hessian.Manuscript   22 checked theorem declarations
+Hessian.OpenGrowth   8 checked theorem declarations
+Hessian.KernelLimit   1 checked theorem declarations
+Hessian.ConvolvedCone   3 checked theorem declarations
+Hessian.IntegrationPatch   3 checked theorem declarations
+Hessian.Integration   14 checked theorem declarations
+Hessian.ApproxRestrict   5 checked theorem declarations
+Hessian.ApproxOpen   4 checked theorem declarations
+Hessian.ApproxLocalization   1 checked theorem declarations
+Hessian.Verified   25 checked theorem declarations
+Hessian.TW2LinearLimit   17 checked theorem declarations
+Hessian.TW2Representatives   4 checked theorem declarations
+Hessian.TW2Application   2 checked theorem declarations
+Hessian.EstPatch   5 checked theorem declarations
+Hessian.EstConvex   9 checked theorem declarations
+Hessian.EstCompareWeight   2 checked theorem declarations
+Hessian.EstTW3Port   5 checked theorem declarations
+Hessian.EstTW3Upper   6 checked theorem declarations
+Hessian.EstUniform   6 checked theorem declarations
+Hessian.EstLift   3 checked theorem declarations
+Hessian.EstWeightTest   6 checked theorem declarations
+Hessian.EstTW3Test   1 checked theorem declarations
+Hessian.EstOrdered   4 checked theorem declarations
+Hessian.EstCorr   2 checked theorem declarations
+Hessian.EstConverge   4 checked theorem declarations
+Hessian.EstOrderDef   1 checked theorem declarations
+Hessian.EstTW3Reduce   5 checked theorem declarations
+Hessian.EstOrder   2 checked theorem declarations
+Hessian.EstAddition   6 checked theorem declarations
+Hessian.EstApply   8 checked theorem declarations
+Hessian.EstLocal   16 checked theorem declarations
+Hessian.EstIdentities   3 checked theorem declarations
+Hessian.EstSigned   1 checked theorem declarations
+Hessian.EstContinuous   4 checked theorem declarations
+Hessian.EstUniformBall   6 checked theorem declarations
+Hessian.EstPaper   7 checked theorem declarations
+Hessian.Window   3 checked theorem declarations
+Hessian.WindowSelect   7 checked theorem declarations
+Hessian.WindowLp   4 checked theorem declarations
+Hessian.WindowTest   3 checked theorem declarations
+Hessian.BallTail   1 checked theorem declarations
+Hessian.BallLayer   7 checked theorem declarations
+Hessian.BallComparison   7 checked theorem declarations
+Hessian.BallMass   12 checked theorem declarations
+Hessian.SpaceLift   7 checked theorem declarations
+Hessian.WindowVague   7 checked theorem declarations
+Hessian.WindowRelaxed   17 checked theorem declarations
+Hessian.WindowSubmean   3 checked theorem declarations
+Hessian.WindowUpper   4 checked theorem declarations
+Hessian.WindowClosure   2 checked theorem declarations
+Hessian.SpaceScale   14 checked theorem declarations
+Hessian.WindowScale   16 checked theorem declarations
+Hessian.WindowError   10 checked theorem declarations
+Hessian.WindowMeans   13 checked theorem declarations
+Hessian.WindowCompact   9 checked theorem declarations
+Hessian.WindowTransfer   3 checked theorem declarations
+Hessian.UnitDirichlet   5 checked theorem declarations
+Hessian.UnitTest   1 checked theorem declarations
+Hessian.LipCost   1 checked theorem declarations
+Hessian.LipRoof   2 checked theorem declarations
+Hessian.UnitBarrierShift   5 checked theorem declarations
+Hessian.UnitBarrier   8 checked theorem declarations
+Hessian.UnitBarrierBound   4 checked theorem declarations
+Hessian.UnitContact   10 checked theorem declarations
+Hessian.UnitBounds   3 checked theorem declarations
+Hessian.LipContinuous   9 checked theorem declarations
+Hessian.LipLocalMean   10 checked theorem declarations
+Hessian.LipLocal   2 checked theorem declarations
+Hessian.GradientMatrix   16 checked theorem declarations
+Hessian.UnitProjectionRatio   10 checked theorem declarations
+Hessian.UnitProjection   12 checked theorem declarations
+Hessian.UnitStable   8 checked theorem declarations
+Hessian.UnitProjectionMap   18 checked theorem declarations
+Hessian.LipCurvature   12 checked theorem declarations
+Hessian.LipMajorScalar   4 checked theorem declarations
+Hessian.LipMajor   43 checked theorem declarations
+Hessian.LipProjected   3 checked theorem declarations
+Hessian.LipMassLayer   3 checked theorem declarations
+Hessian.LipMassPhi   1 checked theorem declarations
+Hessian.LipMass   2 checked theorem declarations
+Hessian.LipCover   4 checked theorem declarations
+Hessian.LipLimit   2 checked theorem declarations
+Hessian.BallMollify   4 checked theorem declarations
+Hessian.BallWeak   7 checked theorem declarations
+Hessian.SpaceLaws   14 checked theorem declarations
+Hessian.LipDirect   12 checked theorem declarations
+Hessian.GradientProduct   5 checked theorem declarations
+Hessian.GradientBalance   8 checked theorem declarations
+Hessian.GradientLinear   13 checked theorem declarations
+Hessian.GradientCutoff   7 checked theorem declarations
+Hessian.GradientSelect   4 checked theorem declarations
+Hessian.GradientMean   26 checked theorem declarations
+Hessian.GradientTransfer   1 checked theorem declarations
+Hessian.GradientLocal   4 checked theorem declarations
+Hessian.PairTail   1 checked theorem declarations
+Hessian.PairMass   2 checked theorem declarations
+Hessian.BallStrong   4 checked theorem declarations
+Hessian.SpaceRules   7 checked theorem declarations
+Hessian.SpaceDecreasing   13 checked theorem declarations
+Hessian.SpaceBackground   7 checked theorem declarations
+Hessian.BallLiouville   9 checked theorem declarations
+Hessian.WindowTheory   2 checked theorem declarations
+Hessian.WindowChart   6 checked theorem declarations
+Hessian.GoodDensity   1 checked theorem declarations
+Hessian.SectionFour   22 checked theorem declarations
+Hessian.LinearKernel   5 checked theorem declarations
+Hessian.LinearSmooth   9 checked theorem declarations
+Hessian.LinearMaximum   7 checked theorem declarations
+Hessian.LargeMaximum   5 checked theorem declarations
+Hessian.DirectComparison   6 checked theorem declarations
+Hessian.TraceCollar   1 checked theorem declarations
+Hessian.MaximumAll   7 checked theorem declarations
+Hessian.PaperLiouville   6 checked theorem declarations
+Hessian.UnitPaste   3 checked theorem declarations
+Hessian.UnitTranslate   20 checked theorem declarations
+Hessian.UnitQuadratic   15 checked theorem declarations
+Hessian.UnitSuper   2 checked theorem declarations
+Hessian.UnitClassical   9 checked theorem declarations
+Hessian.UnitPerron   4 checked theorem declarations
+Hessian.TW10General   7 checked theorem declarations
+Audited 3399 theorem declarations including auxiliaries across 311 modules.
+Only propext, Classical.choice and Quot.sound are allowed.
+'Hessian.Sigma.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.RigidityInputs.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.dirichlet_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.existence_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.stability_of_majorants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.truncation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.unique_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Sigma.cubic {n : ℕ} [NeZero n] {A : Hessian.Mat n} (p : Hessian.Point n) (k : ℕ) (hk : k + 3 ≤ n)
+  (hA : Hessian.Chain.Admissible (k + 3) A) :
+  max (Hessian.MatrixPart.largestEigenvalue ⋯ - (Hessian.MatrixPart.dTensor A p (k + 2)).trace / (↑n - (↑k + 2))) 0 ^
+      3 ≤
+    Hessian.MatrixPart.cubicConstant k * (p ⬝ᵥ p) ^ 2 * Hessian.sigma k A * Hessian.sigma (k + 1) A *
+      p ⬝ᵥ (Hessian.MatrixPart.tensor A (k + 2)).mulVec p
+Hessian.dirichlet_uniqueness {n k : ℕ} {Ω : Set (Hessian.Point n)} {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω}
+  {u v : Hessian.FieldOn ↑Ω} (hΩ : IsOpen Ω) (C : Hessian.Calculus k Ω M) (P : Hessian.PoleConstruction k Ω M)
+  (Q : Hessian.StrictTest k Ω M) {μ : MeasureTheory.Measure ↑Ω} (hu : Hessian.HasHessian k u μ)
+  (hv : Hessian.HasHessian k v μ) (zu : Hessian.ZeroTrace u) (zv : Hessian.ZeroTrace v) : u = v
+Hessian.unique_truncated {n k : ℕ} {Ω : Set (Hessian.Point n)} {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω}
+  {u : Hessian.FieldOn ↑Ω} {d s : MeasureTheory.Measure ↑Ω} (C : Hessian.Calculus k Ω M)
+  (P : Hessian.PoleConstruction k Ω M) (B : Hessian.BoundaryLaws k Ω M) (N : Hessian.Normalization k Ω M)
+  (hΩ : Hessian.Hyperconvex k Ω) (hk : 1 ≤ k) [MeasureTheory.IsFiniteMeasure d] [MeasureTheory.IsFiniteMeasure s]
+  (rad : Hessian.Radon (d + s)) (dec : Hessian.Decomposes k M d s) {v : Hessian.FieldOn ↑Ω} (hu : Hessian.Phi k u)
+  (hv : Hessian.Phi k v) (hu0 : u ≤ 0) (hv0 : v ≤ 0) (a : Hessian.Truncated k M u d s)
+  (b : Hessian.Truncated k M v d s) : u = v
+'Hessian.Sigma.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Sigma.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Sigma.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Error.spectral_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Chain.hessian_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.scaledCap_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.boundary_of_scaledCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Oscillation.pole_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Oscillation.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Oscillation.limit_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Tangent.ae_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Tangent.ae_transfer_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Tangent.nonzero_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Tangent.identifies_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.MultiplierTangents.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Phi.positive_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.maximum_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.poleConstruction_of_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Growth.Cut.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Growth.matrix_growth_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Divergence.polarized_of_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Divergence.divergence_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Step.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Step.Data.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Step.Data.lower_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Step.Data.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Step.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.MultiplierTangents.sharp {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {u v : Hessian.FieldOn ↑Ω} {ν : MeasureTheory.Measure ↑Ω}
+  (hw : Hessian.MultiplierTangents k M u v ν) :
+  ∀ᵐ (x : ↑Ω) ∂ν.restrict (Hessian.poles u v),
+    {i |
+        ((M (u ⊔ Hessian.multiplied v i)).rnDeriv ν x).toReal <
+          min ((M u).rnDeriv ν x).toReal (Hessian.Rescaling.multiplier i ^ k * ((M v).rnDeriv ν x).toReal)}.Subsingleton
+Hessian.maximum_multipliers {n k : ℕ} {Ω : Set (Hessian.Point n)} {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω}
+  {u v : Hessian.FieldOn ↑Ω} (hΩ : IsOpen Ω) (C : Hessian.Calculus k Ω M) (hu : Hessian.Phi k u) (hv : Hessian.Phi k v)
+  {ν : MeasureTheory.Measure ↑Ω} (a : ν ≤ M u) (b : ν ≤ M v) (hw : Hessian.MultiplierTangents k M u v ν) : ν ≤ M (u ⊔ v)
+Hessian.Growth.matrix_growth_local.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]
+  {U : Set (EuclideanSpace ℝ ι)} {B : ι → ι → EuclideanSpace ℝ ι → ℝ} {e : EuclideanSpace ℝ ι → ℝ} {r R d : ℝ}
+  (hU : IsOpen U) (hsub : Metric.closedBall 0 R ⊆ U) (hB : ∀ (i j : ι), ContDiffOn ℝ 1 (B i j) U)
+  (he : ContinuousOn e (Metric.closedBall 0 R))
+  (hpos : ∀ x ∈ Metric.ball 0 R, (Matrix.of fun i j => B i j x).PosSemidef) (he0 : ∀ x ∈ Metric.closedBall 0 R, 0 ≤ e x)
+  (hform :
+    ∀ x ∈ Metric.ball 0 R,
+      ∀ (w : ι → ℝ), w ⬝ᵥ w = 1 → w ⬝ᵥ (Matrix.of fun i j => B i j x).mulVec w ≤ Hessian.Growth.trace B x / d + e x)
+  (hd : 0 < d) (hr : 0 < r) (hrR : r < R) :
+  ∫ (x : EuclideanSpace ℝ ι) in Metric.ball 0 r, Hessian.Growth.trace B x ≤
+    (((r / R) ^ d * ∫ (x : EuclideanSpace ℝ ι) in Metric.ball 0 R, Hessian.Growth.trace B x) +
+        d * ∫ (x : EuclideanSpace ℝ ι) in Metric.ball 0 R, e x) +
+      d * R * ∫ (x : EuclideanSpace ℝ ι) in Metric.ball 0 R, Hessian.Growth.divNorm B x
+Hessian.Step.Data.lower_decay.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (T : Hessian.Step.Data ι) {i : ℕ}
+  (b : T.Bounds i)
+  (hlow :
+    ∀ R > 0,
+      ∀ L ≥ 1,
+        Filter.Tendsto
+          (fun m =>
+            ∫ (x : EuclideanSpace ℝ (Unit ⊕ ι)) in {x | -L ≤ T.Z m x},
+              T.E (i + 1) m x ∂MeasureTheory.volume.restrict (Metric.closedBall 0 R))
+          Filter.atTop (nhds 0))
+  {r : ℝ} (hr : 0 < r) :
+  Filter.Tendsto (fun m => ∫ (x : EuclideanSpace ℝ (Unit ⊕ ι)) in Metric.closedBall 0 r, T.E i m x) Filter.atTop
+    (nhds 0)
+Hessian.Step.Data.proportional.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (T : Hessian.Step.Data ι) {k : ℕ}
+  (hk : 2 ≤ k) (hn : 2 * k ≤ Fintype.card (Unit ⊕ ι)) (hb : ∀ i < k - 1, T.Bounds i)
+  {μ : MeasureTheory.Measure (EuclideanSpace ℝ (Unit ⊕ ι))} [MeasureTheory.IsFiniteMeasureOnCompacts μ]
+  {ν : ℕ → MeasureTheory.Measure (EuclideanSpace ℝ (Unit ⊕ ι))}
+  [∀ (m : ℕ), MeasureTheory.IsFiniteMeasureOnCompacts (ν m)] {u v : ℕ → EuclideanSpace ℝ (Unit ⊕ ι) → ℝ}
+  {U W : EuclideanSpace ℝ (Unit ⊕ ι) → ℝ} (hU : Measurable U) (hW : Measurable W)
+  (hs : ∀ (m : ℕ), ContDiff ℝ 1 (u m) ∧ ContDiff ℝ 1 (v m))
+  (hneg : ∀ (m : ℕ) (x : EuclideanSpace ℝ (Unit ⊕ ι)), u m x < 0 ∧ v m x < 0) (hz : T.Z = fun m x => u m x + v m x)
+  (hl :
+    ∀ᵐ (x : EuclideanSpace ℝ (Unit ⊕ ι)),
+      U x < 0 ∧
+        W x < 0 ∧
+          Filter.Tendsto (fun m => u m x) Filter.atTop (nhds (U x)) ∧
+            Filter.Tendsto (fun m => v m x) Filter.atTop (nhds (W x)))
+  (hupper :
+    ∀ (S : Set (EuclideanSpace ℝ (Unit ⊕ ι))),
+      IsCompact S → ∀ (ε : ℝ), μ.real S < ε → ∀ᶠ (m : ℕ) in Filter.atTop, (ν m).real S < ε)
+  (hpoles : ∀ᵐ (x : EuclideanSpace ℝ (Unit ⊕ ι)) ∂μ, Filter.Tendsto (fun m => T.Z m x) Filter.atTop Filter.atBot)
+  (hdom :
+    ∀ (m : ℕ) (S : Set (EuclideanSpace ℝ (Unit ⊕ ι))),
+      IsCompact S → 2 * ∫ (x : EuclideanSpace ℝ (Unit ⊕ ι)) in S, T.E (k - 1) m x ≤ (ν m).real S)
+  (hp : ∀ (m : ℕ), T.p m = Hessian.Step.Data.numerator (u m) (v m)) :
+  ∃ c, 0 < c ∧ ∀ᵐ (x : EuclideanSpace ℝ (Unit ⊕ ι)), U x = c * W x
+'Hessian.Locality.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.calculus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.branch_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.EntireInputs.toEntire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.EntireInputs.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Rescaling.LocalL1.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Compose.exists_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Liouville.Theory.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Liouville.Theory.on_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Liouville.Euclidean.BallInputs.liouville' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ClassicalBounds.Pair.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ClassicalBounds.MeasureLaw.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ClassicalBounds.Pair.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.Profile.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.Profile.mix_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.pole_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.on_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.local_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Conditional.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Conditional.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.Inputs.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Extension.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Restriction.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Transport.density_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.mix_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Homogeneity.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Quadratic.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.BoundaryApprox.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.BoundaryMass.of_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Boundary.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Boundary.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.weak_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.truncations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.unique_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.capacity_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.capacity_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Conditional.rigidity.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}
+  {A : (Hessian.Conditional.Space ι → ℝ) → Prop}
+  {P : (Hessian.Conditional.Space ι → ℝ) → Set (Hessian.Conditional.Space ι)}
+  {μ : (Hessian.Conditional.Space ι → ℝ) → MeasureTheory.Measure (Hessian.Conditional.Space ι)}
+  (h : Hessian.ClassicalBounds.Estimates ι k) (hk : 2 ≤ k) (hm : Hessian.ClassicalBounds.MeasureLaw ι k μ)
+  (reg : Hessian.Conditional.Regularization k A P) (hdim : 2 * k ≤ Fintype.card (Unit ⊕ ι)) :
+  Hessian.Zoom.Rigidity MeasureTheory.volume A μ P
+Hessian.Domain.Inputs.proportional.{u_1} {k : ℕ} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  (I : Hessian.Domain.Inputs ι k) (hk : 2 ≤ k) {f g : Hessian.Conditional.Space ι → ℝ} (hf : I.A f) (hg : I.A g)
+  (mf : Measurable f) (mg : Measurable g) (nf : ∀ᵐ (x : Hessian.Conditional.Space ι), f x < 0)
+  (ng : ∀ᵐ (x : Hessian.Conditional.Space ι), g x < 0) (hc : (I.H (Hessian.Rescaling.mix f g)) (I.P f ∪ I.P g)ᶜ = 0)
+  {u v : Hessian.FieldOn (Hessian.Conditional.Space ι)} (hu : Hessian.Reg.admissible k u)
+  (hv : Hessian.Reg.admissible k v) (hw : ∀ᵐ (x : Hessian.Conditional.Space ι), u x = ↑(f x))
+  (hz : ∀ᵐ (x : Hessian.Conditional.Space ι), v x = ↑(g x)) :
+  ∃ c, 0 < c ∧ ∀ (x : Hessian.Conditional.Space ι), u x = ↑c * v x
+Hessian.Domain.sharp.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω)
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} (C : Hessian.Calculus k Ω M) {u v : Hessian.FieldOn ↑Ω}
+  (hu : Hessian.Phi k u) (hv : Hessian.Phi k v) (hΩ : IsOpen Ω) {ν : MeasureTheory.Measure ↑Ω} (a : ν ≤ M u)
+  (b : ν ≤ M v) :
+  ∀ᵐ (x : ↑Ω) ∂ν.restrict (Hessian.poles u v),
+    {i |
+        Hessian.Tangent.density (M (u ⊔ Hessian.multiplied v i)) ν x <
+          min (Hessian.Tangent.density (M u) ν x)
+            (Hessian.Rescaling.multiplier i ^ k * Hessian.Tangent.density (M v) ν x)}.Subsingleton
+Hessian.Domain.construct.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω)
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} (C : Hessian.Calculus k Ω M) (hΩ : IsOpen Ω) :
+  Hessian.PoleConstruction k Ω M
+Hessian.Manuscript.maximum.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) (L : Hessian.Manuscript.LocalLaws k Ω M)
+  {u v : Hessian.FieldOn ↑Ω} {ν : MeasureTheory.Measure ↑Ω} (hΩ : IsOpen Ω) (hu : Hessian.Phi k u)
+  (hv : Hessian.Phi k v) (a : ν ≤ M u) (b : ν ≤ M v) : ν ≤ M (u ⊔ v)
+Hessian.Manuscript.comparison.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) (L : Hessian.Manuscript.LocalLaws k Ω M)
+  {u v : Hessian.FieldOn ↑Ω} (hΩ : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hu : Hessian.Phi k u) (hv : Hessian.Phi k v)
+  (hc : Hessian.CollarOrder u v) (ho : M v ≤ M u) : u ≤ v
+Hessian.Manuscript.dirichlet.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) (L : Hessian.Manuscript.LocalLaws k Ω M)
+  {u v : Hessian.FieldOn ↑Ω} {μ : MeasureTheory.Measure ↑Ω} (hΩ : IsOpen Ω) (hb : Bornology.IsBounded Ω)
+  (hu : Hessian.HasHessian k u μ) (hv : Hessian.HasHessian k v μ) (zu : Hessian.ZeroTrace u)
+  (zv : Hessian.ZeroTrace v) : u = v
+Hessian.Manuscript.unique.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) (L : Hessian.Manuscript.LocalLaws k Ω M)
+  {u v : Hessian.FieldOn ↑Ω} (W : Hessian.Boundary.WeightedOrder k Ω M) (hΩ : Hessian.Hyperconvex k Ω)
+  (hu : Hessian.BoundaryClass k M u) (hv : Hessian.BoundaryClass k M v) (he : M u = M v) : u = v
+Hessian.Manuscript.existence.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) (L : Hessian.Manuscript.LocalLaws k Ω M)
+  {μ : MeasureTheory.Measure ↑Ω} (W : Hessian.Boundary.WeightedOrder k Ω M) (hΩ : Hessian.Hyperconvex k Ω)
+  (hμ : Hessian.Radon μ) (D : Hessian.ExhaustionData k Ω M μ) : ∃! u, Hessian.BoundaryClass k M u ∧ M u = μ
+Hessian.Manuscript.stability.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) (L : Hessian.Manuscript.LocalLaws k Ω M)
+  {u : Hessian.FieldOn ↑Ω} (W : Hessian.Boundary.WeightedOrder k Ω M) (hΩ : Hessian.Hyperconvex k Ω)
+  (hc :
+    ∀ (s : ℕ → Hessian.FieldOn ↑Ω),
+      (∀ (i : ℕ), Hessian.BoundaryClass k M (s i)) →
+        (Hessian.MassBound fun i => M (s i)) →
+          ∃ φ, StrictMono φ ∧ ∃ v, Hessian.Phi k v ∧ v ≤ 0 ∧ Hessian.LocalL1 (Hessian.dx Ω) (s ∘ φ) v)
+  (hm : Hessian.HasMajorants k Ω M) {s : ℕ → Hessian.FieldOn ↑Ω} (hs : ∀ (i : ℕ), Hessian.BoundaryClass k M (s i))
+  (hu : Hessian.BoundaryClass k M u) (hb : Hessian.MassBound fun i => M (s i))
+  (hl : Hessian.LocalWeak (fun i => M (s i)) (M u)) : Hessian.GlobalL1 (Hessian.dx Ω) s u
+Hessian.Manuscript.truncations.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) (L : Hessian.Manuscript.LocalLaws k Ω M)
+  {u : Hessian.FieldOn ↑Ω} (W : Hessian.Boundary.WeightedOrder k Ω M) (hΩ : Hessian.Hyperconvex k Ω)
+  {d s : MeasureTheory.Measure ↑Ω} [MeasureTheory.IsFiniteMeasure d] [MeasureTheory.IsFiniteMeasure s]
+  (dec : Hessian.Decomposes k M d s) (hu : Hessian.Phi k u) (hu0 : u ≤ 0) :
+  Hessian.BoundaryClass k M u ∧ M u = d + s ↔ Hessian.Truncated k M u d s
+Hessian.Manuscript.unique_truncated.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) (L : Hessian.Manuscript.LocalLaws k Ω M)
+  {u v : Hessian.FieldOn ↑Ω} (W : Hessian.Boundary.WeightedOrder k Ω M) (hΩ : Hessian.Hyperconvex k Ω)
+  {d s : MeasureTheory.Measure ↑Ω} [MeasureTheory.IsFiniteMeasure d] [MeasureTheory.IsFiniteMeasure s]
+  (dec : Hessian.Decomposes k M d s) (hu : Hessian.Phi k u) (hv : Hessian.Phi k v) (hu0 : u ≤ 0) (hv0 : v ≤ 0)
+  (a : Hessian.Truncated k M u d s) (b : Hessian.Truncated k M v d s) : u = v
+structure Hessian.Domain.Inputs.{u_2} (ι : Type u_2) [Fintype ι] [DecidableEq ι] (k : ℕ) : Type u_2
+number of parameters: 4
+fields:
+  Hessian.Domain.Inputs.A : (Hessian.Conditional.Space ι → ℝ) → Prop
+  Hessian.Domain.Inputs.P : (Hessian.Conditional.Space ι → ℝ) → Set (Hessian.Conditional.Space ι)
+  Hessian.Domain.Inputs.H : (Hessian.Conditional.Space ι → ℝ) → MeasureTheory.Measure (Hessian.Conditional.Space ι)
+  Hessian.Domain.Inputs.G : Hessian.Conditional.Space ι →
+      ℝ → (Hessian.Conditional.Space ι → ℝ) → MeasureTheory.Measure (Hessian.Conditional.Space ι) → Prop
+  Hessian.Domain.Inputs.limit : Hessian.Zoom.Theory MeasureTheory.volume k self.A self.H self.G
+  Hessian.Domain.Inputs.liouville : Hessian.Zoom.OnUnit MeasureTheory.volume self.H self.A
+  Hessian.Domain.Inputs.entire : Hessian.Locality.EntireInputs MeasureTheory.volume self.A self.H self.P
+      (Hessian.Reg.admissible k) (Hessian.Reg.spaceMeasure k)
+constructor:
+  Hessian.Domain.Inputs.mk.{u_2} {ι : Type u_2} [Fintype ι] [DecidableEq ι] {k : ℕ}
+    (A : (Hessian.Conditional.Space ι → ℝ) → Prop)
+    (P : (Hessian.Conditional.Space ι → ℝ) → Set (Hessian.Conditional.Space ι))
+    (H : (Hessian.Conditional.Space ι → ℝ) → MeasureTheory.Measure (Hessian.Conditional.Space ι))
+    (G :
+      Hessian.Conditional.Space ι →
+        ℝ → (Hessian.Conditional.Space ι → ℝ) → MeasureTheory.Measure (Hessian.Conditional.Space ι) → Prop)
+    (limit : Hessian.Zoom.Theory MeasureTheory.volume k A H G)
+    (liouville : Hessian.Zoom.OnUnit MeasureTheory.volume H A)
+    (entire :
+      Hessian.Locality.EntireInputs MeasureTheory.volume A H P (Hessian.Reg.admissible k)
+        (Hessian.Reg.spaceMeasure k)) :
+    Hessian.Domain.Inputs ι k
+structure Hessian.Domain.Chart.{u_1} {n k : ℕ} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  (I : Hessian.Domain.Inputs ι k) (Ω : Set (Hessian.Point n)) : Type u_1
+number of parameters: 7
+fields:
+  Hessian.Domain.Chart.dim : Fintype.card (Unit ⊕ ι) = n
+  Hessian.Domain.Chart.e : ↑Ω → Hessian.Conditional.Space ι
+  Hessian.Domain.Chart.embedding : Topology.IsOpenEmbedding self.e
+  Hessian.Domain.Chart.vol : MeasureTheory.Measure.map self.e (Hessian.dx Ω) =
+      MeasureTheory.volume.restrict (Set.range self.e)
+  Hessian.Domain.Chart.global : Hessian.Domain.Compatible k self.e I.G
+  Hessian.Domain.Chart.localGraph : ∀ (Q : Set ↑Ω), Hessian.Domain.Compatible k (self.e ∘ Hessian.Restriction.inc Q) I.G
+constructor:
+  Hessian.Domain.Chart.mk.{u_1} {n k : ℕ} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {I : Hessian.Domain.Inputs ι k}
+    {Ω : Set (Hessian.Point n)} (dim : Fintype.card (Unit ⊕ ι) = n) (e : ↑Ω → Hessian.Conditional.Space ι)
+    (embedding : Topology.IsOpenEmbedding e)
+    (vol : MeasureTheory.Measure.map e (Hessian.dx Ω) = MeasureTheory.volume.restrict (Set.range e))
+    (global : Hessian.Domain.Compatible k e I.G)
+    (localGraph : ∀ (Q : Set ↑Ω), Hessian.Domain.Compatible k (e ∘ Hessian.Restriction.inc Q) I.G) :
+    Hessian.Domain.Chart I Ω
+def Hessian.Domain.Compatible.{u_1} : {n : ℕ} →
+  {Ω : Set (Hessian.Point n)} →
+    {ι : Type u_1} →
+      [inst : Fintype ι] →
+        ℕ →
+          (↑Ω → Hessian.Conditional.Space ι) →
+            (Hessian.Conditional.Space ι →
+                ℝ → (Hessian.Conditional.Space ι → ℝ) → MeasureTheory.Measure (Hessian.Conditional.Space ι) → Prop) →
+              Prop :=
+fun {n} {Ω} {ι} [Fintype ι] k e G =>
+  ∀ {u : Hessian.FieldOn ↑Ω} {τ : MeasureTheory.Measure ↑Ω},
+    Hessian.HasHessian k u τ →
+      ∀ {R : Set ↑Ω},
+        IsCompact R →
+          ∀ {f : Hessian.Conditional.Space ι → ℝ},
+            (∀ᵐ (x : ↑Ω) ∂(Hessian.dx Ω).restrict R, ↑(f (e x)) = u x) →
+              ∀ {y : Hessian.Conditional.Space ι} {r : ℝ},
+                0 < r → Metric.ball y r ⊆ e '' interior R → G y r f (MeasureTheory.Measure.map e (τ.restrict R))
+structure Hessian.Manuscript.LocalLaws {n : ℕ} (k : ℕ) (Ω : Set (Hessian.Point n))
+  (M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω) : Prop
+number of parameters: 4
+fields:
+  Hessian.Manuscript.LocalLaws.locality : Hessian.Locality.Background k Ω M
+  Hessian.Manuscript.LocalLaws.graph : ∀ {u : Hessian.FieldOn ↑Ω}, Hessian.Phi k u → Hessian.HasHessian k u (M u)
+  Hessian.Manuscript.LocalLaws.continuity : ∀ {v : ℕ → Hessian.FieldOn ↑Ω} {u : Hessian.FieldOn ↑Ω},
+      (∀ (i : ℕ), Hessian.Phi k (v i)) →
+        Hessian.Phi k u → Hessian.LocalL1 (Hessian.dx Ω) v u → Hessian.LocalWeak (fun i => M (v i)) (M u)
+  Hessian.Manuscript.LocalLaws.reps : ∀ {u v : Hessian.FieldOn ↑Ω},
+      Hessian.Phi k u → Hessian.Phi k v → (∀ᵐ (x : ↑Ω) ∂Hessian.dx Ω, u x ≤ v x) → u ≤ v
+  Hessian.Manuscript.LocalLaws.addition : ∀ {u : Hessian.FieldOn ↑Ω} {z : ↑Ω → ℝ},
+      Hessian.Phi k u →
+        Hessian.Phi k (Hessian.liftField z) →
+          ∀ (t : ℝ),
+            0 < t →
+              Hessian.Phi k (Hessian.perturb u t z) ∧
+                M u + ENNReal.ofReal t ^ k • M (Hessian.liftField z) ≤ M (Hessian.perturb u t z)
+  Hessian.Manuscript.LocalLaws.balance : ∀ {u v : Hessian.FieldOn ↑Ω},
+      Hessian.Phi k u → Hessian.Phi k v → ∀ (K : Set ↑Ω), IsCompact K → (∀ x ∉ K, u x = v x) → (M u) K = (M v) K
+constructor:
+  Hessian.Manuscript.LocalLaws.mk {n k : ℕ} {Ω : Set (Hessian.Point n)}
+    {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} (locality : Hessian.Locality.Background k Ω M)
+    (graph : ∀ {u : Hessian.FieldOn ↑Ω}, Hessian.Phi k u → Hessian.HasHessian k u (M u))
+    (continuity :
+      ∀ {v : ℕ → Hessian.FieldOn ↑Ω} {u : Hessian.FieldOn ↑Ω},
+        (∀ (i : ℕ), Hessian.Phi k (v i)) →
+          Hessian.Phi k u → Hessian.LocalL1 (Hessian.dx Ω) v u → Hessian.LocalWeak (fun i => M (v i)) (M u))
+    (reps :
+      ∀ {u v : Hessian.FieldOn ↑Ω}, Hessian.Phi k u → Hessian.Phi k v → (∀ᵐ (x : ↑Ω) ∂Hessian.dx Ω, u x ≤ v x) → u ≤ v)
+    (addition :
+      ∀ {u : Hessian.FieldOn ↑Ω} {z : ↑Ω → ℝ},
+        Hessian.Phi k u →
+          Hessian.Phi k (Hessian.liftField z) →
+            ∀ (t : ℝ),
+              0 < t →
+                Hessian.Phi k (Hessian.perturb u t z) ∧
+                  M u + ENNReal.ofReal t ^ k • M (Hessian.liftField z) ≤ M (Hessian.perturb u t z))
+    (balance :
+      ∀ {u v : Hessian.FieldOn ↑Ω},
+        Hessian.Phi k u → Hessian.Phi k v → ∀ (K : Set ↑Ω), IsCompact K → (∀ x ∉ K, u x = v x) → (M u) K = (M v) K) :
+    Hessian.Manuscript.LocalLaws k Ω M
+def Hessian.Boundary.WeightedOrder : {n : ℕ} →
+  ℕ → (Ω : Set (Hessian.Point n)) → (Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω) → Prop :=
+fun {n} k Ω M =>
+  ∀ {a b : Hessian.FieldOn ↑Ω},
+    Hessian.BoundaryApprox.Valid k a →
+      Hessian.BoundaryApprox.Valid k b →
+        a ≤ b →
+          (∃ K, IsCompact K ∧ ∀ x ∉ K, a x = b x) →
+            ∀ (ψ : ↑Ω → ℝ),
+              Continuous ψ →
+                ψ ∈ Hessian.admissibleTests k Ω →
+                  ∫⁻ (x : ↑Ω), ENNReal.ofReal (-ψ x) ∂M b ≤ ∫⁻ (x : ↑Ω), ENNReal.ofReal (-ψ x) ∂M a
+'Hessian.Growth.matrix_growth_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Growth.matrix_growth_open_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.property_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.property_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.property_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.property_iv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.property_iv_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.full_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.full_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.full_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.full_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.full_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.tensor_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.tensor_trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.provedLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ConeAddition.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Stable.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Stable.tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.RootPath.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.SmoothIBP.green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.SmoothIBP.linearization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.SmoothIBP.avg_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.SmoothIBP.Pair.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.SmoothIBP.Pair.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ConeIntegral.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.KernelIBP.hess_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Mollification.cone_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.graphCompactBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.graphCompactWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.graphBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.graphWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.patchBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.patchWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.weightedOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.weak_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.truncations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.capacity_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.capacity_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Growth.matrix_growth_open.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]
+  {B : ι → ι → EuclideanSpace ℝ ι → ℝ} {e : EuclideanSpace ℝ ι → ℝ} {r R d : ℝ}
+  (hB : ∀ (i j : ι), ContDiffOn ℝ 1 (B i j) (Metric.ball 0 R)) (he : ContinuousOn e (Metric.ball 0 R))
+  (hpos : ∀ x ∈ Metric.ball 0 R, (Matrix.of fun i j => B i j x).PosSemidef) (he0 : ∀ x ∈ Metric.ball 0 R, 0 ≤ e x)
+  (hmat : ∀ x ∈ Metric.ball 0 R, ((Hessian.Growth.trace B x / d + e x) • 1 - Matrix.of fun i j => B i j x).PosSemidef)
+  (hd : 0 < d) (hr : 0 < r) (hrR : r < R) :
+  Hessian.Growth.ballMass (Hessian.Growth.trace B) r ≤
+    ENNReal.ofReal ((r / R) ^ d) * Hessian.Growth.ballMass (Hessian.Growth.trace B) R +
+        ENNReal.ofReal d * Hessian.Growth.ballMass e R +
+      ENNReal.ofReal (d * R) * Hessian.Growth.ballMass (Hessian.Growth.divNorm B) R
+Hessian.Growth.matrix_growth_open_real.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] [Nonempty ι]
+  {B : ι → ι → EuclideanSpace ℝ ι → ℝ} {e : EuclideanSpace ℝ ι → ℝ} {r R d : ℝ}
+  (hB : ∀ (i j : ι), ContDiffOn ℝ 1 (B i j) (Metric.ball 0 R)) (he : ContinuousOn e (Metric.ball 0 R))
+  (hpos : ∀ x ∈ Metric.ball 0 R, (Matrix.of fun i j => B i j x).PosSemidef) (he0 : ∀ x ∈ Metric.ball 0 R, 0 ≤ e x)
+  (hmat : ∀ x ∈ Metric.ball 0 R, ((Hessian.Growth.trace B x / d + e x) • 1 - Matrix.of fun i j => B i j x).PosSemidef)
+  (hd : 0 < d) (hr : 0 < r) (hrR : r < R)
+  (iB : MeasureTheory.IntegrableOn (Hessian.Growth.trace B) (Metric.ball 0 R) MeasureTheory.volume)
+  (ie : MeasureTheory.IntegrableOn e (Metric.ball 0 R) MeasureTheory.volume)
+  (idiv : MeasureTheory.IntegrableOn (Hessian.Growth.divNorm B) (Metric.ball 0 R) MeasureTheory.volume) :
+  ∫ (x : EuclideanSpace ℝ ι) in Metric.ball 0 r, Hessian.Growth.trace B x ≤
+    (((r / R) ^ d * ∫ (x : EuclideanSpace ℝ ι) in Metric.ball 0 R, Hessian.Growth.trace B x) +
+        d * ∫ (x : EuclideanSpace ℝ ι) in Metric.ball 0 R, e x) +
+      d * R * ∫ (x : EuclideanSpace ℝ ι) in Metric.ball 0 R, Hessian.Growth.divNorm B x
+Hessian.Newton.normalization {n : ℕ} (j : ℕ) (A B : Hessian.Mat n) (hb : Matrix.transpose B = B) :
+  HasDerivAt (fun t => Hessian.sigma (j + 1) (A + t • B)) (Hessian.MatrixPart.tensor A j * B).trace 0
+Hessian.Newton.property_i {n : ℕ} (j : ℕ) (A : Hessian.Mat n) (ha : Matrix.transpose A = A) :
+  Hessian.MatrixPart.tensor A 0 = 1 ∧ (Hessian.MatrixPart.tensor A j).trace = (↑n - ↑j) * Hessian.sigma j A
+Hessian.Newton.property_ii {n j : ℕ} (A H : Hessian.Mat n) (a : Fin j) :
+  (Hessian.Newton.full fun x => A) = Hessian.MatrixPart.tensor A j ∧
+    ∀ (i l : Fin n),
+      HasDerivAt (fun t => Hessian.MatrixPart.tensor (A + t • H) j i l)
+        (↑j * Hessian.Newton.full (Function.update (fun x => A) a H) i l) 0
+Hessian.Newton.property_iii {n j : ℕ} (hj : j < n) (A : Fin j → Hessian.Mat n)
+  (ha : ∀ (b : Fin j), Matrix.transpose (A b) = A b ∧ Hessian.closedCone (j + 1) (A b)) :
+  (Hessian.Newton.full A).PosSemidef
+Hessian.Newton.property_iv_at {n j : ℕ} (u : Fin j → Hessian.Point n → ℝ) (x : Hessian.Point n)
+  (hu : ∀ (a : Fin j), ContDiffAt ℝ 3 (u a) x) (l : Fin n) :
+  ∑ i, (fderiv ℝ (fun y => Hessian.Newton.full (fun a => Hessian.hessian (u a) y) i l) x) (Pi.single i 1) = 0
+Hessian.Newton.provedLaws.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k j : ℕ} (hk : k ≤ Fintype.card (Unit ⊕ ι))
+  (hj : 1 ≤ j) (hjk : j < k) : Hessian.ClassicalBounds.TensorLaws ι k j
+Hessian.Integration.graphBalance {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  {a b : Hessian.FieldOn ↑Ω} {K D : Set ↑Ω} {μa μb : MeasureTheory.Measure ↑Ω} (ha : Hessian.HasHessian k a μa)
+  (hb : Hessian.HasHessian k b μb) (hK : IsCompact K) (he : ∀ x ∉ K, a x = b x) (hD : MeasurableSet D) (hKD : K ⊆ D) :
+  μa D = μb D
+Hessian.Integration.graphWeighted {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  {a b : Hessian.FieldOn ↑Ω} {K D : Set ↑Ω} {μa μb μψ : MeasureTheory.Measure ↑Ω} (ha : Hessian.HasHessian k a μa)
+  (hb : Hessian.HasHessian k b μb) (hab : a ≤ b) (hK : IsCompact K) (he : ∀ x ∉ K, a x = b x) (hD : IsOpen D)
+  (hKD : K ⊆ D) (hcl : IsCompact (closure D)) {ψ : ↑Ω → ℝ} (hc : Continuous ψ)
+  (ht : Hessian.HasHessian k (Hessian.liftField ψ) μψ) : ∫ (x : ↑Ω) in D, ψ x ∂μa ≤ ∫ (x : ↑Ω) in D, ψ x ∂μb
+Hessian.Integration.patchBalance {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  (G : ∀ {u : Hessian.FieldOn ↑Ω}, Hessian.Phi k u → Hessian.HasHessian k u (M u)) {a b : Hessian.FieldOn ↑Ω}
+  {K D : Set ↑Ω} (ha : Hessian.Phi k a) (hb : Hessian.Phi k b) (hK : IsCompact K) (he : ∀ x ∉ K, a x = b x)
+  (hD : MeasurableSet D) (hKD : K ⊆ D) : (M a) D = (M b) D
+Hessian.Integration.patchWeighted {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  (G : ∀ {u : Hessian.FieldOn ↑Ω}, Hessian.Phi k u → Hessian.HasHessian k u (M u)) {a b : Hessian.FieldOn ↑Ω}
+  {K D : Set ↑Ω} (ha : Hessian.Phi k a) (hb : Hessian.Phi k b) (hab : a ≤ b) (hK : IsCompact K)
+  (he : ∀ x ∉ K, a x = b x) (hD : IsOpen D) (hKD : K ⊆ D) (hcl : IsCompact (closure D)) {ψ : ↑Ω → ℝ} (hc : Continuous ψ)
+  (ht : Hessian.Phi k (Hessian.liftField ψ)) : ∫ (x : ↑Ω) in D, ψ x ∂M a ≤ ∫ (x : ↑Ω) in D, ψ x ∂M b
+Hessian.Verified.maximum.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)} {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω}
+  {ι : Type u_1} [Fintype ι] [DecidableEq ι] {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω)
+  (B : Hessian.Verified.Background k Ω M) {u v : Hessian.FieldOn ↑Ω} {ν : MeasureTheory.Measure ↑Ω} (hΩ : IsOpen Ω)
+  (hu : Hessian.Phi k u) (hv : Hessian.Phi k v) (a : ν ≤ M u) (b : ν ≤ M v) : ν ≤ M (u ⊔ v)
+Hessian.Verified.comparison.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) (B : Hessian.Verified.Background k Ω M)
+  {u v : Hessian.FieldOn ↑Ω} (hΩ : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hu : Hessian.Phi k u) (hv : Hessian.Phi k v)
+  (hc : Hessian.CollarOrder u v) (ho : M v ≤ M u) : u ≤ v
+Hessian.Verified.unique.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)} {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω}
+  {ι : Type u_1} [Fintype ι] [DecidableEq ι] {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω)
+  (B : Hessian.Verified.Background k Ω M) {u v : Hessian.FieldOn ↑Ω} (hΩ : Hessian.Hyperconvex k Ω)
+  (hu : Hessian.BoundaryClass k M u) (hv : Hessian.BoundaryClass k M v) (he : M u = M v) : u = v
+Hessian.Verified.unique_truncated.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) (B : Hessian.Verified.Background k Ω M)
+  {u v : Hessian.FieldOn ↑Ω} (hΩ : Hessian.Hyperconvex k Ω) {d s : MeasureTheory.Measure ↑Ω}
+  [MeasureTheory.IsFiniteMeasure d] [MeasureTheory.IsFiniteMeasure s] (dec : Hessian.Decomposes k M d s)
+  (hu : Hessian.Phi k u) (hv : Hessian.Phi k v) (hu0 : u ≤ 0) (hv0 : v ≤ 0) (a : Hessian.Truncated k M u d s)
+  (b : Hessian.Truncated k M v d s) : u = v
+structure Hessian.ClassicalBounds.Estimates.{u_2} (ι : Type u_2) [Fintype ι] [DecidableEq ι] (k : ℕ) : Prop
+number of parameters: 4
+fields:
+  Hessian.ClassicalBounds.Estimates.dimension : k ≤ Fintype.card (Unit ⊕ ι)
+  Hessian.ClassicalBounds.Estimates.mass : ∀ (l : ℕ),
+      1 ≤ l →
+        l ≤ k →
+          ∃ C,
+            0 ≤ C ∧
+              ∀ (f : EuclideanSpace ℝ (Unit ⊕ ι) → ℝ),
+                Hessian.ClassicalBounds.good k f →
+                  ∀ R > 0,
+                    ∫ (x : EuclideanSpace ℝ (Unit ⊕ ι)) in Metric.closedBall 0 R, Hessian.ClassicalBounds.F l f x ≤
+                      C * R ^ (Fintype.card (Unit ⊕ ι) - 2 * l) * Hessian.ClassicalBounds.av f (2 * R) ^ l
+  Hessian.ClassicalBounds.Estimates.weighted : ∀ (l : ℕ),
+      l + 2 ≤ k →
+        ∃ C,
+          0 ≤ C ∧
+            ∀ (f : EuclideanSpace ℝ (Unit ⊕ ι) → ℝ),
+              Hessian.ClassicalBounds.good k f →
+                ∀ R > 0,
+                  ∫ (x : EuclideanSpace ℝ (Unit ⊕ ι)) in Metric.closedBall 0 R, Hessian.ClassicalBounds.G2 l f x ≤
+                    C * R ^ (Fintype.card (Unit ⊕ ι) - 2 * l - 2) * Hessian.ClassicalBounds.av f (2 * R) ^ (l + 2)
+  Hessian.ClassicalBounds.Estimates.mean : ∀ (f : EuclideanSpace ℝ (Unit ⊕ ι) → ℝ),
+      Hessian.ClassicalBounds.good k f →
+        ∀ (r R : ℝ), 0 < r → r ≤ R → Hessian.ClassicalBounds.av f R ≤ Hessian.ClassicalBounds.av f r
+constructor:
+  Hessian.ClassicalBounds.Estimates.mk.{u_2} {ι : Type u_2} [Fintype ι] [DecidableEq ι] {k : ℕ}
+    (dimension : k ≤ Fintype.card (Unit ⊕ ι))
+    (mass :
+      ∀ (l : ℕ),
+        1 ≤ l →
+          l ≤ k →
+            ∃ C,
+              0 ≤ C ∧
+                ∀ (f : EuclideanSpace ℝ (Unit ⊕ ι) → ℝ),
+                  Hessian.ClassicalBounds.good k f →
+                    ∀ R > 0,
+                      ∫ (x : EuclideanSpace ℝ (Unit ⊕ ι)) in Metric.closedBall 0 R, Hessian.ClassicalBounds.F l f x ≤
+                        C * R ^ (Fintype.card (Unit ⊕ ι) - 2 * l) * Hessian.ClassicalBounds.av f (2 * R) ^ l)
+    (weighted :
+      ∀ (l : ℕ),
+        l + 2 ≤ k →
+          ∃ C,
+            0 ≤ C ∧
+              ∀ (f : EuclideanSpace ℝ (Unit ⊕ ι) → ℝ),
+                Hessian.ClassicalBounds.good k f →
+                  ∀ R > 0,
+                    ∫ (x : EuclideanSpace ℝ (Unit ⊕ ι)) in Metric.closedBall 0 R, Hessian.ClassicalBounds.G2 l f x ≤
+                      C * R ^ (Fintype.card (Unit ⊕ ι) - 2 * l - 2) * Hessian.ClassicalBounds.av f (2 * R) ^ (l + 2))
+    (mean :
+      ∀ (f : EuclideanSpace ℝ (Unit ⊕ ι) → ℝ),
+        Hessian.ClassicalBounds.good k f →
+          ∀ (r R : ℝ), 0 < r → r ≤ R → Hessian.ClassicalBounds.av f R ≤ Hessian.ClassicalBounds.av f r) :
+    Hessian.ClassicalBounds.Estimates ι k
+structure Hessian.HasHessian {n : ℕ} {Ω : Set (Hessian.Point n)} (k : ℕ) (u : Hessian.FieldOn ↑Ω)
+  (μ : MeasureTheory.Measure ↑Ω) : Prop
+number of parameters: 5
+fields:
+  Hessian.HasHessian.admissible : Hessian.Phi k u
+  Hessian.HasHessian.finiteAE : ∀ᵐ (x : ↑Ω) ∂Hessian.dx Ω, u x ≠ ⊥
+  Hessian.HasHessian.integrable : ∀ (K : Set ↑Ω),
+      IsCompact K → MeasureTheory.IntegrableOn (fun x => (u x).toReal) K (Hessian.dx Ω)
+  Hessian.HasHessian.radon : Hessian.Radon μ
+  Hessian.HasHessian.approx : ∃ v, Hessian.Approximates k u v
+  Hessian.HasHessian.weak : ∀ (v : ℕ → Hessian.Point n → ℝ),
+      Hessian.Approximates k u v → Hessian.LocalWeak (fun i => Hessian.smoothMeasure k Ω (v i)) μ
+constructor:
+  Hessian.HasHessian.mk {n : ℕ} {Ω : Set (Hessian.Point n)} {k : ℕ} {u : Hessian.FieldOn ↑Ω}
+    {μ : MeasureTheory.Measure ↑Ω} (admissible : Hessian.Phi k u) (finiteAE : ∀ᵐ (x : ↑Ω) ∂Hessian.dx Ω, u x ≠ ⊥)
+    (integrable : ∀ (K : Set ↑Ω), IsCompact K → MeasureTheory.IntegrableOn (fun x => (u x).toReal) K (Hessian.dx Ω))
+    (radon : Hessian.Radon μ) (approx : ∃ v, Hessian.Approximates k u v)
+    (weak :
+      ∀ (v : ℕ → Hessian.Point n → ℝ),
+        Hessian.Approximates k u v → Hessian.LocalWeak (fun i => Hessian.smoothMeasure k Ω (v i)) μ) :
+    Hessian.HasHessian k u μ
+structure Hessian.Verified.Background {n : ℕ} (k : ℕ) (Ω : Set (Hessian.Point n))
+  (M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω) : Prop
+number of parameters: 4
+fields:
+  Hessian.Verified.Background.locality : Hessian.Locality.Background k Ω M
+  Hessian.Verified.Background.graph : ∀ {u : Hessian.FieldOn ↑Ω}, Hessian.Phi k u → Hessian.HasHessian k u (M u)
+  Hessian.Verified.Background.addition : ∀ {u : Hessian.FieldOn ↑Ω} {z : ↑Ω → ℝ},
+      Hessian.Phi k u →
+        Hessian.Phi k (Hessian.liftField z) →
+          ∀ (t : ℝ),
+            0 < t →
+              Hessian.Phi k (Hessian.perturb u t z) ∧
+                M u + ENNReal.ofReal t ^ k • M (Hessian.liftField z) ≤ M (Hessian.perturb u t z)
+constructor:
+  Hessian.Verified.Background.mk {n k : ℕ} {Ω : Set (Hessian.Point n)}
+    {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} (locality : Hessian.Locality.Background k Ω M)
+    (graph : ∀ {u : Hessian.FieldOn ↑Ω}, Hessian.Phi k u → Hessian.HasHessian k u (M u))
+    (addition :
+      ∀ {u : Hessian.FieldOn ↑Ω} {z : ↑Ω → ℝ},
+        Hessian.Phi k u →
+          Hessian.Phi k (Hessian.liftField z) →
+            ∀ (t : ℝ),
+              0 < t →
+                Hessian.Phi k (Hessian.perturb u t z) ∧
+                  M u + ENNReal.ofReal t ^ k • M (Hessian.liftField z) ≤ M (Hessian.perturb u t z)) :
+    Hessian.Verified.Background k Ω M
+TW2.main_reduction {n k : ℕ} {Ω : TW2.Domain n} (hk : 1 ≤ k) (hn : k ≤ n) (p : TW2.Kernel n) (L : TW2.LinearFacts n)
+  (crit : TW2.SmoothCriterion n k)
+  (D :
+    ∀ (u : TW2.Potential Ω k) (V : Set (TW2.Space n)),
+      TW2.Interior V ↑Ω → ∀ (δ : ℝ), TW2.Margin Ω V δ → TW2.RadialInput V δ p u.val)
+  (R : ∀ (i : ℕ), 1 ≤ i → i < k → TW2.ReplacementStep n i) (G : TW2.GradientInputs n k) (H : TW2.EnergyInputs n k)
+  (B : TW2.ComparisonArgument Ω hk) (M : TW2.MeasureToL1 Ω k) : TW2.Conclusion Ω k
+TW2.theorem5_1_linear {n : ℕ} {Ω : TW2.Domain n} {u : TW2.Potential Ω 1} (v : ℕ → TW2.FieldFn n)
+  (hv : ∀ (i : ℕ), TW2.SmoothK 1 (↑Ω) (v i)) (h : TW2.LocalL1 Ω v u.real) :
+  ∃ μ,
+    μ.Regular ∧
+      ∀ (φ : CompactlySupportedContinuousMap ↥Ω ℝ),
+        Filter.Tendsto (fun i => TW2.testIntegral Ω 1 (v i) φ) Filter.atTop (nhds (∫ (x : ↥Ω), φ x ∂μ))
+TW2.well_defined {n k : ℕ} {Ω : TW2.Domain n} (hk : 1 ≤ k) (dense : TW2.DenseSmooth Ω k) (S : TW2.SmoothLimit Ω hk)
+  (u : TW2.Potential Ω k) : ∃ μ, TW2.Realizes hk u μ
+TW2.KConvex.le_of_ae {n k : ℕ} {U : Set (TW2.Space n)} (hk : 1 ≤ k) (hU : IsOpen U) {u v : TW2.Space n → EReal}
+  (hu : TW2.KConvex k U u) (hv : TW2.KConvex k U v) (hle : u ≤ᵐ[MeasureTheory.volume.restrict U] v) (x : TW2.Space n) :
+  x ∈ U → u x ≤ v x
+Hessian.TW2Bridge.smoothK_iff {n : ℕ} {Ω : Set (Hessian.Point n)} (hΩ : IsOpen Ω) (k : ℕ) (f : Hessian.Point n → ℝ) :
+  TW2.SmoothK k (⇑(Hessian.TW2Bridge.coord n) ⁻¹' Ω) (f ∘ ⇑(Hessian.TW2Bridge.coord n)) ↔
+    ∀ x ∈ Ω, ContDiffAt ℝ 2 f x ∧ Hessian.closedCone k (Hessian.hessian f x)
+Hessian.TW2Bridge.representatives {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hΩ : IsOpen Ω)
+  (H : Hessian.TW2Bridge.SubmeanOn k Ω) {u v : Hessian.FieldOn ↑Ω} (hu : Hessian.Phi k u) (hv : Hessian.Phi k v)
+  (hle : ∀ᵐ (x : ↑Ω) ∂Hessian.dx Ω, u x ≤ v x) : u ≤ v
+Hessian.approximates_diagonal {n k : ℕ} {Ω : Set (Hessian.Point n)} (hΩ : IsOpen Ω) {v : ℕ → Hessian.FieldOn ↑Ω}
+  {u : Hessian.FieldOn ↑Ω} (hv : ∀ (i : ℕ), Measurable (v i)) (hu : Hessian.LocalL1 (Hessian.dx Ω) v u)
+  {w : ℕ → ℕ → Hessian.Point n → ℝ} (hw : ∀ (i : ℕ), Hessian.Approximates k (v i) (w i)) {P : ℕ → ℕ → Prop}
+  (hP : ∀ (i : ℕ), ∀ᶠ (j : ℕ) in Filter.atTop, P i j) :
+  ∃ s, (∀ (i : ℕ), P i (s i)) ∧ Hessian.Approximates k u fun i => w i (s i)
+Hessian.HasHessian.localWeak {n k : ℕ} {Ω : Set (Hessian.Point n)} {v : ℕ → Hessian.FieldOn ↑Ω} {u : Hessian.FieldOn ↑Ω}
+  {ν : ℕ → MeasureTheory.Measure ↑Ω} {μ : MeasureTheory.Measure ↑Ω} (hΩ : IsOpen Ω)
+  (hv : ∀ (i : ℕ), Hessian.HasHessian k (v i) (ν i)) (hu : Hessian.HasHessian k u μ)
+  (hl : Hessian.LocalL1 (Hessian.dx Ω) v u) : Hessian.LocalWeak ν μ
+Hessian.TW2.smoothLimit_to_graph {n k : ℕ} {Ω : Set (Hessian.Point n)} (hΩ : IsOpen Ω)
+  (ha : Hessian.TW2.Approximation k Ω) (hs : Hessian.TW2.SmoothLimit k Ω) : Hessian.TW2.GraphExists k Ω
+Hessian.TW2.graph_iff_goal {n k : ℕ} {Ω : Set (Hessian.Point n)} (hΩ : IsOpen Ω) :
+  Hessian.TW2.GraphExists k Ω ↔ Hessian.TW2.MeasureTheoryGoal k Ω
+Hessian.TW2.goal_iff {n k : ℕ} {Ω : Set (Hessian.Point n)} (hΩ : IsOpen Ω) :
+  Hessian.TW2.MeasureTheoryGoal k Ω ↔ Hessian.TW2.Approximation k Ω ∧ Hessian.TW2.SmoothLimit k Ω
+Hessian.Verified.Background.continuity {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} (B : Hessian.Verified.Background k Ω M) (hΩ : IsOpen Ω)
+  {v : ℕ → Hessian.FieldOn ↑Ω} {u : Hessian.FieldOn ↑Ω} (hv : ∀ (i : ℕ), Hessian.Phi k (v i)) (hu : Hessian.Phi k u)
+  (hl : Hessian.LocalL1 (Hessian.dx Ω) v u) : Hessian.LocalWeak (fun i => M (v i)) (M u)
+Hessian.Verified.unique_of_submean.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)} {ι : Type u_1} [Fintype ι]
+  [DecidableEq ι] {I : Hessian.Domain.Inputs ι k} {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} (hk : 2 ≤ k)
+  (J : Hessian.Domain.Chart I Ω) (hΩ : Hessian.Hyperconvex k Ω) (hs : Hessian.TW2Bridge.SubmeanOn k Ω)
+  (hl : Hessian.Locality.Background k Ω M)
+  (hg : ∀ {u : Hessian.FieldOn ↑Ω}, Hessian.Phi k u → Hessian.HasHessian k u (M u))
+  (ha :
+    ∀ {u : Hessian.FieldOn ↑Ω} {z : ↑Ω → ℝ},
+      Hessian.Phi k u →
+        Hessian.Phi k (Hessian.liftField z) →
+          ∀ (t : ℝ),
+            0 < t →
+              Hessian.Phi k (Hessian.perturb u t z) ∧
+                M u + ENNReal.ofReal t ^ k • M (Hessian.liftField z) ≤ M (Hessian.perturb u t z))
+  {u v : Hessian.FieldOn ↑Ω} (hu : Hessian.BoundaryClass k M u) (hv : Hessian.BoundaryClass k M v) (he : M u = M v) :
+  u = v
+def Hessian.TW2.Approximation : {n : ℕ} → ℕ → Set (Hessian.Point n) → Prop :=
+fun {n} k Ω =>
+  ∀ {u : Hessian.FieldOn ↑Ω},
+    Hessian.Phi k u →
+      (∀ᵐ (x : ↑Ω) ∂Hessian.dx Ω, u x ≠ ⊥) ∧
+        (∀ (K : Set ↑Ω), IsCompact K → MeasureTheory.IntegrableOn (fun x => (u x).toReal) K (Hessian.dx Ω)) ∧
+          ∃ v, Hessian.Approximates k u v
+def Hessian.TW2.SmoothLimit : {n : ℕ} → ℕ → Set (Hessian.Point n) → Prop :=
+fun {n} k Ω =>
+  ∀ {u : Hessian.FieldOn ↑Ω},
+    Hessian.Phi k u →
+      ∀ (w : ℕ → Hessian.Point n → ℝ),
+        Hessian.Approximates k u w →
+          ∃ μ, Hessian.Radon μ ∧ Hessian.LocalWeak (fun i => Hessian.smoothMeasure k Ω (w i)) μ
+def Hessian.TW2Bridge.SubmeanOn : {n : ℕ} → ℕ → Set (Hessian.Point n) → Prop :=
+fun {n} k Ω =>
+  ∀ {u : Hessian.FieldOn ↑Ω},
+    Hessian.Phi k u →
+      TW2.KConvex k (⇑(Hessian.TW2Bridge.coord n) ⁻¹' Ω) (Hessian.TW2Bridge.extend u ∘ ⇑(Hessian.TW2Bridge.coord n))
+'TW2.main_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.KConvex.le_of_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2Bridge.smoothK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2Bridge.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.HasHessian.localWeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.goal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_of_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure Hessian.Phi {n : ℕ} {Ω : Set (Hessian.Point n)} (k : ℕ) (u : Hessian.FieldOn ↑Ω) : Prop
+number of parameters: 4
+fields:
+  Hessian.Phi.upper : UpperSemicontinuous u
+  Hessian.Phi.noTop : ∀ (x : ↑Ω), u x ≠ ⊤
+  Hessian.Phi.proper : ∀ (U : Set ↑Ω), IsOpen U → U.Nonempty → ∃ x ∈ U, u x ≠ ⊥
+  Hessian.Phi.test : ∀ (x : ↑Ω) (c : ℝ) (p : Hessian.Point n) (A : Hessian.Mat n),
+      Matrix.IsSymm A → Hessian.touches u x c p A → Hessian.closedCone k A
+constructor:
+  Hessian.Phi.mk {n : ℕ} {Ω : Set (Hessian.Point n)} {k : ℕ} {u : Hessian.FieldOn ↑Ω} (upper : UpperSemicontinuous u)
+    (noTop : ∀ (x : ↑Ω), u x ≠ ⊤) (proper : ∀ (U : Set ↑Ω), IsOpen U → U.Nonempty → ∃ x ∈ U, u x ≠ ⊥)
+    (test :
+      ∀ (x : ↑Ω) (c : ℝ) (p : Hessian.Point n) (A : Hessian.Mat n),
+        Matrix.IsSymm A → Hessian.touches u x c p A → Hessian.closedCone k A) :
+    Hessian.Phi k u
+def Hessian.Approximates : {n : ℕ} →
+  {Ω : Set (Hessian.Point n)} → ℕ → Hessian.FieldOn ↑Ω → (ℕ → Hessian.Point n → ℝ) → Prop :=
+fun {n} {Ω} k u v =>
+  Hessian.LocalL1 (Hessian.dx Ω) (fun i x => ↑(v i ↑x)) u ∧
+    ∀ (K : Set ↑Ω),
+      IsCompact K →
+        ∀ᶠ (i : ℕ) in Filter.atTop, ∀ x ∈ K, ContDiffAt ℝ 2 (v i) ↑x ∧ Hessian.closedCone k (Hessian.hessian (v i) ↑x)
+structure Hessian.Locality.Decreases {n : ℕ} {D : Set (Hessian.Point n)} (k : ℕ) (a : ℕ → Hessian.FieldOn ↑D)
+  (u : Hessian.FieldOn ↑D) : Prop
+number of parameters: 5
+fields:
+  Hessian.Locality.Decreases.admissible : ∀ (i : ℕ), Hessian.Phi k (a i)
+  Hessian.Locality.Decreases.cont : ∀ (i : ℕ), Continuous (a i)
+  Hessian.Locality.Decreases.finite : ∀ (i : ℕ) (x : ↑D), a i x ≠ ⊥
+  Hessian.Locality.Decreases.mono : Antitone a
+  Hessian.Locality.Decreases.limit : ∀ (x : ↑D), Filter.Tendsto (fun i => a i x) Filter.atTop (nhds (u x))
+constructor:
+  Hessian.Locality.Decreases.mk {n : ℕ} {D : Set (Hessian.Point n)} {k : ℕ} {a : ℕ → Hessian.FieldOn ↑D}
+    {u : Hessian.FieldOn ↑D} (admissible : ∀ (i : ℕ), Hessian.Phi k (a i)) (cont : ∀ (i : ℕ), Continuous (a i))
+    (finite : ∀ (i : ℕ) (x : ↑D), a i x ≠ ⊥) (mono : Antitone a)
+    (limit : ∀ (x : ↑D), Filter.Tendsto (fun i => a i x) Filter.atTop (nhds (u x))) : Hessian.Locality.Decreases k a u
+def Hessian.Locality.PatchMeasures : {n : ℕ} → ℕ → Set (Hessian.Point n) → Prop :=
+fun {n} k Ω =>
+  ∀ (K : Set ↑Ω),
+    IsCompact K →
+      ∃ R,
+        IsCompact R ∧
+          K ⊆ interior R ∧
+            ∃ N,
+              (∀ {f : Hessian.FieldOn ↑(Hessian.Restriction.patch R)}, Hessian.Phi k f → Hessian.HasHessian k f (N f)) ∧
+                Hessian.Locality.TW3 k N
+Hessian.Approx.test_smooth {n k : ℕ} {Ω : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω} (hu : Hessian.Phi k u)
+  {x : ↑Ω} {f : Hessian.Point n → ℝ} (hf : ContDiffAt ℝ 2 f ↑x) (he : u x = ↑(f ↑x))
+  (hle : ∀ᶠ (y : ↑Ω) in nhds x, u y ≤ ↑(f ↑y)) : Hessian.closedCone k (Hessian.hessian f ↑x)
+Hessian.Approx.compare_heat {n k : ℕ} {Ω : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω} (hΩ : IsOpen Ω)
+  (hu : Hessian.Phi k u) {B : Hessian.Mat n}
+  (hp : ∀ (C : Hessian.Mat n), Matrix.IsSymm C → Hessian.closedCone k C → 0 ≤ (B * C).trace) {K : Set (Hessian.Point n)}
+  (hc : IsCompact K) (hi : K ⊆ Ω) {s : ℝ} (hs : 0 < s) {F : ℝ → Hessian.Point n → ℝ}
+  (hf : ContinuousOn (Function.uncurry F) (Set.Icc 0 s ×ˢ K))
+  (hpde :
+    ∀ (t : ℝ),
+      0 < t →
+        ∀ (x : Hessian.Point n),
+          ContDiff ℝ 2 (F t) ∧ HasDerivAt (fun r => F r x) (t / 2 * (B * Hessian.hessian (F t) x).trace) t)
+  {m C : ℝ} (hm : 0 < m) (h0 : ∀ (x : ↑Ω), ↑x ∈ K → u x ≤ ↑(C - F 0 ↑x / m))
+  (hb : ∀ t ∈ Set.Icc 0 s, ∀ (x : ↑Ω), ↑x ∈ K → ↑x ∉ interior K → u x ≤ ↑(C - F t ↑x / m)) (x : ↑Ω) :
+  ↑x ∈ K → u x ≤ ↑(C - F s ↑x / m)
+Hessian.Approx.minorant_bound {n k : ℕ} {B : Hessian.Mat n} {Ω K : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω}
+  (hΩ : IsOpen Ω) (hu : Hessian.Phi k u) (hb : Matrix.PosDef B)
+  (hp : ∀ (A : Hessian.Mat n), Matrix.IsSymm A → Hessian.closedCone k A → 0 ≤ (B * A).trace) (hc : IsCompact K)
+  (hi : K ⊆ Ω) {C : ℝ} (hub : ∀ (y : ↑Ω), ↑y ∈ K → u y ≤ ↑C) {L : Set (Hessian.Point n)} (hl : IsCompact L)
+  (hlk : L ⊆ interior K) :
+  ∃ δ,
+    0 < δ ∧
+      ∀ (s : ℝ),
+        0 < s →
+          s ≤ δ →
+            ∀ {U : Set (Hessian.Point n)} (hU : U ⊆ Ω),
+              U ⊆ L →
+                ∀ (f : Hessian.Point n → ℝ),
+                  Continuous f →
+                    (∀ (x : Hessian.Point n), 0 ≤ f x) →
+                      (∀ (x : Hessian.Point n), ENNReal.ofReal (f x) ≤ Hessian.Approx.gap u C hU x) →
+                        ∀ (x : ↑Ω),
+                          ↑x ∈ K →
+                            u x ≠ ⊥ →
+                              Hessian.Approx.heat B f s ↑x ≤
+                                Hessian.Approx.mass B * (C - (u x).toReal) + (∫ (y : Hessian.Point n), f y) * s ^ 3
+Hessian.Approx.local_integrability {n k : ℕ} {Ω : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hΩ : IsOpen Ω) (hu : Hessian.Phi k u) :
+  (∀ᵐ (x : ↑Ω) ∂Hessian.dx Ω, u x ≠ ⊥) ∧
+    ∀ (K : Set ↑Ω), IsCompact K → MeasureTheory.IntegrableOn (fun x => (u x).toReal) K (Hessian.dx Ω)
+Hessian.Approx.heat_gap_bound {n k : ℕ} {B : Hessian.Mat n} {Ω K U : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω}
+  (hΩ : IsOpen Ω) (hu : Hessian.Phi k u) (hb : Matrix.PosDef B)
+  (hp : ∀ (A : Hessian.Mat n), Matrix.IsSymm A → Hessian.closedCone k A → 0 ≤ (B * A).trace) (hc : IsCompact K)
+  (hi : K ⊆ Ω) {C : ℝ} (hub : ∀ (y : ↑Ω), ↑y ∈ K → u y ≤ ↑C) (hU : U ⊆ Ω) (ho : IsOpen U) (hl : IsCompact (closure U))
+  (hlk : closure U ⊆ interior K)
+  (hg : MeasureTheory.Integrable (fun y => (Hessian.Approx.gap u C hU y).toReal) MeasureTheory.volume)
+  (hgf : ∀ᵐ (y : Hessian.Point n), Hessian.Approx.gap u C hU y ≠ ⊤) :
+  ∀ᶠ (s : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+    ∀ (x : ↑Ω),
+      ↑x ∈ K →
+        u x ≠ ⊥ →
+          Hessian.Approx.heat B (fun y => (Hessian.Approx.gap u C hU y).toReal) s ↑x ≤
+            Hessian.Approx.mass B * (C - (u x).toReal) +
+              (∫ (y : Hessian.Point n), (Hessian.Approx.gap u C hU y).toReal) * s ^ 3
+Hessian.Approx.trace_nonpos {n : ℕ} {B : Hessian.Mat n} {f : Hessian.Point n → ℝ} (hb : Matrix.PosDef B)
+  (hf : ContDiff ℝ 3 f) (hc : HasCompactSupport f) (x : Hessian.Point n) (C : ℝ)
+  (he : ∀ᶠ (s : ℝ) in nhdsWithin 0 (Set.Ioi 0), Hessian.Approx.heat B f s x ≤ Hessian.Approx.mass B * f x + C * s ^ 3) :
+  (B * Hessian.hessian f x).trace ≤ 0
+Hessian.Approx.cone_of_elliptic {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) {A : Hessian.Mat n} (hs : Matrix.IsSymm A)
+  (h :
+    ∀ (B : Hessian.Mat n),
+      Matrix.PosDef B →
+        (∀ (C : Hessian.Mat n), Matrix.IsSymm C → Hessian.closedCone k C → 0 ≤ (B * C).trace) → 0 ≤ (B * A).trace) :
+  Hessian.closedCone k A
+Hessian.Approx.gap_cone {n k : ℕ} {Ω K : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (hΩ : IsOpen Ω) (hu : Hessian.Phi k u) (hfin : ∀ᵐ (x : ↑Ω) ∂Hessian.dx Ω, u x ≠ ⊥)
+  (hint : ∀ (K : Set ↑Ω), IsCompact K → MeasureTheory.IntegrableOn (fun x => (u x).toReal) K (Hessian.dx Ω))
+  (U : Set (Hessian.Point n)) (hU : U ⊆ Ω) (ho : IsOpen U) (hl : IsCompact (closure U)) (hi : closure U ⊆ Ω)
+  (hc : IsCompact K) (hlk : closure U ⊆ interior K) (hkΩ : K ⊆ Ω) {C : ℝ} (hub : ∀ (y : ↑Ω), ↑y ∈ K → u y ≤ ↑C)
+  (ψ : Hessian.Point n → ℝ) :
+  ContDiff ℝ 3 ψ →
+    HasCompactSupport ψ →
+      (∀ (z : Hessian.Point n), 0 ≤ ψ z) →
+        ∀ (x : Hessian.Point n),
+          (∀ (y : Hessian.Point n), ψ (x - y) ≠ 0 → y ∈ U) →
+            Hessian.closedCone k
+              (-Hessian.hessian
+                  (MeasureTheory.convolution ψ (fun y => (Hessian.Approx.gap u C hU y).toReal)
+                    (ContinuousLinearMap.lsmul ℝ ℝ) MeasureTheory.volume)
+                  x)
+Hessian.TW2.approximation {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω) :
+  Hessian.TW2.Approximation k Ω
+Hessian.TW2.decreasing_approximation {n k : ℕ} {Ω : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (hΩ : IsOpen Ω) (hu : Hessian.Phi k u) (K : Set ↑Ω) (hK : IsCompact K) :
+  ∃ v,
+    (∀ (i : ℕ), ContDiff ℝ (↑⊤) (v i)) ∧
+      (∀ (i : ℕ), ∀ x ∈ K, Hessian.closedCone k (Hessian.hessian (v i) ↑x)) ∧
+        (∀ x ∈ K, Antitone fun i => v i ↑x) ∧ ∀ x ∈ K, Filter.Tendsto (fun i => ↑(v i ↑x)) Filter.atTop (nhds (u x))
+Hessian.TW2.admissible_approximation {n k : ℕ} {Ω D : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (hΩ : IsOpen Ω) (hu : Hessian.Phi k u) (hD : IsOpen D) (hc : IsCompact (closure D))
+  (hi : closure D ⊆ Ω) :
+  ∃ v,
+    (∀ (i : ℕ), ContDiff ℝ (↑⊤) (v i)) ∧
+      (∀ (i : ℕ), ∀ x ∈ D, Hessian.closedCone k (Hessian.hessian (v i) x)) ∧
+        Hessian.Locality.Decreases k (fun i x => ↑(v i ↑x)) (u ∘ Set.inclusion ⋯)
+Hessian.Approx.representatives {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hΩ : IsOpen Ω)
+  {u v : Hessian.FieldOn ↑Ω} (hu : Hessian.Phi k u) (hv : Hessian.Phi k v) (ha : ∀ᵐ (x : ↑Ω) ∂Hessian.dx Ω, u x ≤ v x) :
+  u ≤ v
+Hessian.Approx.graph_open_local {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} {S : Set ↑Ω}
+  (hk : k ≤ n) (hΩ : IsOpen Ω) {μ ν : MeasureTheory.Measure ↑Ω} (hu : Hessian.HasHessian k u μ)
+  (hv : Hessian.HasHessian k v ν) (ho : IsOpen S) (he : Set.EqOn u v S) : μ.restrict S = ν.restrict S
+Hessian.HasHessian.patch_eq {n k : ℕ} {Ω : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω}
+  {μ : MeasureTheory.Measure ↑Ω} (hΩ : IsOpen Ω) (R : Set ↑Ω) (hu : Hessian.HasHessian k u μ)
+  {ν : MeasureTheory.Measure ↑(Hessian.Restriction.patch R)}
+  (hv : Hessian.HasHessian k (u ∘ Hessian.Restriction.inc R) ν) :
+  ν = MeasureTheory.Measure.comap (Hessian.Restriction.inc R) μ
+Hessian.Locality.background_of_patches {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  (hg : ∀ {u : Hessian.FieldOn ↑Ω}, Hessian.Phi k u → Hessian.HasHessian k u (M u))
+  (hp : Hessian.Locality.PatchMeasures k Ω) : Hessian.Locality.Background k Ω M
+Hessian.TW2.goal_iff_smoothLimit {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω) :
+  Hessian.TW2.MeasureTheoryGoal k Ω ↔ Hessian.TW2.SmoothLimit k Ω
+Hessian.TW2.graph_of_smoothLimit {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  (hs : Hessian.TW2.SmoothLimit k Ω) : Hessian.TW2.GraphExists k Ω
+Hessian.Verified.unique_of_patches.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)}
+  {M : Hessian.FieldOn ↑Ω → MeasureTheory.Measure ↑Ω} {ι : Type u_1} [Fintype ι] [DecidableEq ι]
+  {I : Hessian.Domain.Inputs ι k} (hk : 2 ≤ k) (J : Hessian.Domain.Chart I Ω) {u v : Hessian.FieldOn ↑Ω}
+  (hΩ : Hessian.Hyperconvex k Ω) (hp : Hessian.Locality.PatchMeasures k Ω)
+  (hg : ∀ {f : Hessian.FieldOn ↑Ω}, Hessian.Phi k f → Hessian.HasHessian k f (M f))
+  (ha :
+    ∀ {f : Hessian.FieldOn ↑Ω} {z : ↑Ω → ℝ},
+      Hessian.Phi k f →
+        Hessian.Phi k (Hessian.liftField z) →
+          ∀ (t : ℝ),
+            0 < t →
+              Hessian.Phi k (Hessian.perturb f t z) ∧
+                M f + ENNReal.ofReal t ^ k • M (Hessian.liftField z) ≤ M (Hessian.perturb f t z))
+  (hu : Hessian.BoundaryClass k M u) (hv : Hessian.BoundaryClass k M v) (he : M u = M v) : u = v
+'Hessian.Approx.test_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.compare_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.minorant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.local_integrability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.heat_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.trace_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.cone_of_elliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.gap_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.decreasing_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.admissible_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.graph_open_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.HasHessian.patch_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.background_of_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.goal_iff_smoothLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.graph_of_smoothLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_of_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Reg.Perron.dirichlet references all 5 selected declarations through its dependencies.
+Hessian.Reg.Perron.classical_iff references all 2 selected declarations through its dependencies.
+Hessian.Reg.lemma_4_2_classical references all 17 selected declarations through its dependencies.
+Hessian.Verified.lemma_4_1 references all 8 selected declarations through its dependencies.
+Hessian.Verified.lemma_4_2 is independent of classical smooth Dirichlet existence.
+Hessian.Verified.lemma_4_2 references all 16 selected declarations through its dependencies.
+Hessian.Verified.lemma_4_3_limits references all 9 selected declarations through its dependencies.
+Hessian.Verified.lemma_4_3 is independent of classical smooth Dirichlet existence.
+Hessian.Verified.lemma_4_3 references all 21 selected declarations through its dependencies.
+Hessian.Verified.sharp_middle references all 21 selected declarations through its dependencies.
+Hessian.Verified.theorem_1_1 is independent of classical smooth Dirichlet existence.
+Hessian.Verified.theorem_1_1 references all 58 selected declarations through its dependencies.
+Hessian.Verified.corollary_1_2 is independent of classical smooth Dirichlet existence.
+Hessian.Verified.corollary_1_2 references all 58 selected declarations through its dependencies.
+Hessian.Verified.unique_trace is independent of classical smooth Dirichlet existence.
+Hessian.Verified.unique_trace references all 60 selected declarations through its dependencies.
+Hessian.Verified.unique_all is independent of classical smooth Dirichlet existence.
+Hessian.Verified.unique_all references all 59 selected declarations through its dependencies.
+Hessian.Reg.whole_approximation references all 10 selected declarations through its dependencies.
+Hessian.Verified.lemma_3_1 references all 34 selected declarations through its dependencies.
+TW2.local_estimates references all 9 selected declarations through its dependencies.
+Hessian.PaperPhi.off_poles references all 17 selected declarations through its dependencies.
+Hessian.PaperPhi.weighted references all 9 selected declarations through its dependencies.
+Hessian.Verified.zero_energy references all 2 selected declarations through its dependencies.
+TW2.mass_two references all 8 selected declarations through its dependencies.
+Hessian.ClassicalBounds.estimates references all 8 selected declarations through its dependencies.
+TW2.patch_smooth_limit references all 13 selected declarations through its dependencies.
+Hessian.TW2.target references all 22 selected declarations through its dependencies.
+Hessian.Verified.local_laws references all 17 selected declarations through its dependencies.
+Hessian.Verified.unique_on_domain references all 61 selected declarations through its dependencies.
+Hessian.TW2.approximation references all 12 selected declarations through its dependencies.
+Hessian.TW2.admissible_approximation references all 15 selected declarations through its dependencies.
+Hessian.TW2.goal_iff_smoothLimit references all 14 selected declarations through its dependencies.
+Hessian.Verified.maximum references all 36 selected declarations through its dependencies.
+Hessian.Verified.unique references all 47 selected declarations through its dependencies.
+Hessian.Verified.unique_of_patches references all 59 selected declarations through its dependencies.
+Hessian.Verified.unique_of_submean references all 42 selected declarations through its dependencies.
+Hessian.Verified.unique_truncated references all 48 selected declarations through its dependencies.
+TW2.mass_two {n : ℕ} (hn : 2 ≤ n) : TW2.MassBound n 2
+TW2.mass_bound {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) : TW2.MassBound n k
+TW2.gradient_bound {n k : ℕ} {p : ℝ} {j : ℕ} (hk : 2 ≤ k) (hkn : k ≤ n) (hj : j < k) (hr : TW2.GradRange n k j p) :
+  TW2.GradBound n k j p
+TW2.energy_bound {n k : ℕ} (hk : 2 ≤ k) (hkn : k ≤ n) {j m : ℕ} (h : j + (m + 1) = k) : TW2.EnergyBound n k j (m + 1)
+TW2.local_mass {n k j : ℕ} (hkn : k ≤ n) (hj : 1 ≤ j) (hjk : j ≤ k) :
+  ∃ C,
+    0 ≤ C ∧
+      ∀ (x : TW2.Space n) (R : ℝ),
+        0 < R →
+          ∀ {u : TW2.FieldFn n},
+            TW2.Input k (Metric.ball x (2 * R)) u →
+              TW2.mass j (Metric.ball x R) u ≤
+                C * R ^ (↑n - 2 * ↑j) *
+                  (TW2.size (Metric.ball x (2 * R)) u / MeasureTheory.volume.real (Metric.ball x (2 * R))) ^ j
+TW2.local_weighted {n k j : ℕ} (hkn : k ≤ n) (hj : j + 2 ≤ k) :
+  ∃ C,
+    0 ≤ C ∧
+      ∀ (x : TW2.Space n) (R : ℝ),
+        0 < R →
+          ∀ {u : TW2.FieldFn n},
+            TW2.Input k (Metric.ball x (2 * R)) u →
+              TW2.gradMass j 2 (Metric.ball x R) u ≤
+                C * R ^ (↑n - 2 * ↑j - 2) *
+                  (TW2.size (Metric.ball x (2 * R)) u / MeasureTheory.volume.real (Metric.ball x (2 * R))) ^ (j + 2)
+TW2.patch_smooth_limit {n k : ℕ} (Ω : TW2.Domain n) (hk : 1 ≤ k) (hkn : k ≤ n) : TW2.SmoothLimit Ω hk
+Hessian.TW2.smooth_limit {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω) :
+  Hessian.TW2.SmoothLimit k Ω
+Hessian.TW2.measure_theory {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω) :
+  Hessian.TW2.MeasureTheoryGoal k Ω
+Hessian.Verified.diagonal_weighted {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω) :
+  Hessian.Locality.TW3 k (Hessian.hessianMeasure k)
+Hessian.Verified.local_background {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω) :
+  Hessian.Verified.Background k Ω (Hessian.hessianMeasure k)
+Hessian.Verified.local_laws {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω) :
+  Hessian.Manuscript.LocalLaws k Ω (Hessian.hessianMeasure k) ∧
+    Hessian.Boundary.WeightedOrder k Ω (Hessian.hessianMeasure k)
+Hessian.Verified.patch_balance {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  {u v : Hessian.FieldOn ↑Ω} {K D : Set ↑Ω} (hu : Hessian.Phi k u) (hv : Hessian.Phi k v) (hK : IsCompact K)
+  (he : ∀ x ∉ K, u x = v x) (hD : MeasurableSet D) (hKD : K ⊆ D) :
+  (Hessian.hessianMeasure k u) D = (Hessian.hessianMeasure k v) D
+Hessian.Verified.patch_weighted {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  {u v : Hessian.FieldOn ↑Ω} {K D : Set ↑Ω} (hu : Hessian.Phi k u) (hv : Hessian.Phi k v) (huv : u ≤ v)
+  (hK : IsCompact K) (he : ∀ x ∉ K, u x = v x) (hD : IsOpen D) (hKD : K ⊆ D) (hcl : IsCompact (closure D)) {ψ : ↑Ω → ℝ}
+  (hc : Continuous ψ) (ht : Hessian.Phi k (Hessian.liftField ψ)) :
+  ∫ (x : ↑Ω) in D, ψ x ∂Hessian.hessianMeasure k u ≤ ∫ (x : ↑Ω) in D, ψ x ∂Hessian.hessianMeasure k v
+Hessian.ClassicalBounds.estimates.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (hk : 1 ≤ k)
+  (hn : 2 * k ≤ Fintype.card (Unit ⊕ ι)) : Hessian.ClassicalBounds.Estimates ι k
+Hessian.Verified.maximum_on_domain.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} {ι : Type u_1}
+  [Fintype ι] [DecidableEq ι] {I : Hessian.Domain.Inputs ι k} (hk₂ : 2 ≤ k) (J : Hessian.Domain.Chart I Ω)
+  (ho : IsOpen Ω) (hu : Hessian.Phi k u) (hv : Hessian.Phi k v) {ν : MeasureTheory.Measure ↑Ω}
+  (a : ν ≤ Hessian.hessianMeasure k u) (b : ν ≤ Hessian.hessianMeasure k v) : ν ≤ Hessian.hessianMeasure k (u ⊔ v)
+Hessian.Verified.comparison_on_domain.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω}
+  {ι : Type u_1} [Fintype ι] [DecidableEq ι] {I : Hessian.Domain.Inputs ι k} (hk₂ : 2 ≤ k)
+  (J : Hessian.Domain.Chart I Ω) (ho : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hu : Hessian.Phi k u)
+  (hv : Hessian.Phi k v) (hc : Hessian.CollarOrder u v) (hm : Hessian.hessianMeasure k v ≤ Hessian.hessianMeasure k u) :
+  u ≤ v
+Hessian.Verified.unique_on_domain.{u_1} {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} {ι : Type u_1}
+  [Fintype ι] [DecidableEq ι] {I : Hessian.Domain.Inputs ι k} (hk₂ : 2 ≤ k) (J : Hessian.Domain.Chart I Ω)
+  (ho : Hessian.Hyperconvex k Ω) (hu : Hessian.BoundaryClass k (Hessian.hessianMeasure k) u)
+  (hv : Hessian.BoundaryClass k (Hessian.hessianMeasure k) v)
+  (he : Hessian.hessianMeasure k u = Hessian.hessianMeasure k v) : u = v
+'TW2.mass_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.gradient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.energy_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.patch_smooth_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.gap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.measure_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Addition.addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.weighted_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.diagonal_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.branch_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.patch_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.patch_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ClassicalBounds.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.local_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_on_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+TW2.local_estimates {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) :
+  ∃ C,
+    0 ≤ C ∧
+      ∀ (x : TW2.Space n) (R : ℝ),
+        0 < R →
+          ∀ {u : TW2.FieldFn n},
+            TW2.SmoothK k (Metric.ball x (2 * R)) u →
+              (∀ y ∈ Metric.ball x (2 * R), u y ≤ 0) →
+                (∀ (j : ℕ),
+                    1 ≤ j →
+                      j ≤ k →
+                        TW2.mass j (Metric.ball x R) u ≤
+                          C * R ^ (↑n - 2 * ↑j) *
+                            (TW2.size (Metric.ball x (2 * R)) u / MeasureTheory.volume.real (Metric.ball x (2 * R))) ^
+                              j) ∧
+                  ∀ (j : ℕ),
+                    j + 2 ≤ k →
+                      TW2.gradMass j 2 (Metric.ball x R) u ≤
+                        C * R ^ (↑n - 2 * ↑j - 2) *
+                          (TW2.size (Metric.ball x (2 * R)) u / MeasureTheory.volume.real (Metric.ball x (2 * R))) ^
+                            (j + 2)
+'TW2.local_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.paperPhi_iff {n k : ℕ} {Ω : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k) (_hkn : k ≤ n)
+  (hΩ : IsOpen Ω) : Hessian.PaperPhi k u ↔ Hessian.Phi k u
+'Hessian.paperPhi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.PaperPhi.graph {n k : ℕ} {Ω : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (hΩ : IsOpen Ω) (hu : Hessian.PaperPhi k u) : Hessian.HasHessian k u (Hessian.hessianMeasure k u)
+'Hessian.PaperPhi.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.PaperPhi.weak {n k : ℕ} {Ω : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (hΩ : IsOpen Ω) {w : ℕ → Hessian.FieldOn ↑Ω} (hw : ∀ (i : ℕ), Hessian.PaperPhi k (w i)) (hu : Hessian.PaperPhi k u)
+  (hl : Hessian.LocalL1 (Hessian.dx Ω) w u) {φ : ↑Ω → ℝ} (hc : Continuous φ) (hs : HasCompactSupport φ) :
+  Filter.Tendsto (fun i => ∫ (x : ↑Ω), φ x ∂Hessian.hessianMeasure k (w i)) Filter.atTop
+    (nhds (∫ (x : ↑Ω), φ x ∂Hessian.hessianMeasure k u))
+'Hessian.PaperPhi.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.PaperPhi.addition {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (hΩ : IsOpen Ω) (hu : Hessian.PaperPhi k u) (hv : Hessian.PaperPhi k v) :
+  Hessian.PaperPhi k (u + v) ∧
+    Hessian.hessianMeasure k u + Hessian.hessianMeasure k v ≤ Hessian.hessianMeasure k (u + v)
+'Hessian.PaperPhi.addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.PaperPhi.branch {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (hΩ : IsOpen Ω) (hu : Hessian.PaperPhi k u) (hv : Hessian.PaperPhi k v) :
+  Hessian.BranchLocality (Hessian.hessianMeasure k) u v
+'Hessian.PaperPhi.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.PaperPhi.off_poles {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (hΩ : IsOpen Ω) (hu : Hessian.PaperPhi k u) (hv : Hessian.PaperPhi k v) {ν : MeasureTheory.Measure ↑Ω}
+  (h₁ : ν ≤ Hessian.hessianMeasure k u) (h₂ : ν ≤ Hessian.hessianMeasure k v) :
+  ν.restrict (Hessian.poles u v)ᶜ ≤ Hessian.hessianMeasure k (u ⊔ v)
+'Hessian.PaperPhi.off_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.PaperPhi.balance {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} {K D : Set ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (hΩ : IsOpen Ω) (hu : Hessian.PaperPhi k u) (hv : Hessian.PaperPhi k v) (hK : IsCompact K)
+  (he : ∀ x ∉ K, u x = v x) (hD : MeasurableSet D) (hKD : K ⊆ D) :
+  (Hessian.hessianMeasure k u) D = (Hessian.hessianMeasure k v) D
+'Hessian.PaperPhi.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.PaperPhi.weighted {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} {K D : Set ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (hΩ : IsOpen Ω) (hu : Hessian.PaperPhi k u) (hv : Hessian.PaperPhi k v) (huv : u ≤ v) (hK : IsCompact K)
+  (he : ∀ x ∉ K, u x = v x) (hD : IsOpen D) (hKD : K ⊆ D) (hcl : IsCompact (closure D)) {ψ : ↑Ω → ℝ} (hc : Continuous ψ)
+  (ht : Hessian.PaperPhi k (Hessian.liftField ψ)) :
+  ∫ (x : ↑Ω) in D, ψ x ∂Hessian.hessianMeasure k u ≤ ∫ (x : ↑Ω) in D, ψ x ∂Hessian.hessianMeasure k v
+'Hessian.PaperPhi.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.moving_integrals {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  {a b : ℕ → Hessian.FieldOn ↑Ω} {f g : Hessian.FieldOn ↑Ω} (hf : Hessian.Phi k f) (hg : Hessian.Phi k g)
+  (ha : Hessian.Locality.Decreases k a f) (hb : Hessian.Locality.Decreases k b g) (hn : ∀ (x : ↑Ω), 0 ≤ f x)
+  (hbound : ∀ (K : Set ↑Ω), IsCompact K → ∃ C, ∀ x ∈ K, f x ≤ ↑C) {φ : ↑Ω → ℝ} (hc : Continuous φ)
+  (hs : HasCompactSupport φ) :
+  Filter.Tendsto (fun i => ∫ (x : ↑Ω), φ x * (a i x).toReal ∂Hessian.hessianMeasure k (b i)) Filter.atTop
+    (nhds (∫ (x : ↑Ω), φ x * (f x).toReal ∂Hessian.hessianMeasure k g))
+'Hessian.Verified.moving_integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.zero_energy.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {A : Matrix (Unit ⊕ ι) (Unit ⊕ ι) ℝ}
+  (hs : A.transpose = A) {U V : EuclideanSpace ℝ (Unit ⊕ ι) → ℝ} (hu : ContDiff ℝ 1 U) (hv : ContDiff ℝ 1 V)
+  (hnz : ∀ (x : EuclideanSpace ℝ (Unit ⊕ ι)), U x + V x ≠ 0) (x : EuclideanSpace ℝ (Unit ⊕ ι)) :
+  Hessian.Error.energy A (Hessian.Step.Data.numerator U V x) (U x + V x) 0 =
+    |U x + V x| * ‖fderiv ℝ (fun y => U y / (U y + V y)) x‖ ^ 2
+'Hessian.Verified.zero_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Reg.whole_approximation {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) :
+  ∃ r,
+    0 < r ∧
+      r ≤ 1 ∧
+        0 < Hessian.Reg.mass n r ∧
+          ∀ (u : Hessian.FieldOn ↑Set.univ),
+            Hessian.PaperPhi k u →
+              (∀ (x : ↑Set.univ), u x < 0) →
+                (∀ (m : ℕ),
+                    ContDiff ℝ (↑⊤) (Hessian.Reg.radial r (Hessian.Reg.realPart u) m) ∧
+                      (∀ (x : TW2.Space n), Hessian.Reg.radial r (Hessian.Reg.realPart u) m x < 0) ∧
+                        ∀ (x : TW2.Space n),
+                          TW2.Cone k (TW2.hess (Hessian.Reg.radial r (Hessian.Reg.realPart u) m) x)) ∧
+                  Antitone (Hessian.Reg.radial r (Hessian.Reg.realPart u)) ∧
+                    ∀ (x : TW2.Space n),
+                      Filter.Tendsto (fun m => ↑(Hessian.Reg.radial r (Hessian.Reg.realPart u) m x)) Filter.atTop
+                        (nhds (u ((Hessian.Reg.whole n) x)))
+'Hessian.Reg.whole_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Conditional.at_pole.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}
+  {u : ℕ → Hessian.Conditional.Space ι → ℝ} {f : Hessian.Conditional.Space ι → ℝ}
+  {v : Hessian.FieldOn (Hessian.Conditional.Space ι)} (hk : 1 ≤ k)
+  (hu : ∀ (m : ℕ), Hessian.ClassicalBounds.good k (u m)) (ha : Antitone u)
+  (hi : MeasureTheory.LocallyIntegrable f MeasureTheory.volume)
+  (hl : ∀ᵐ (x : Hessian.Conditional.Space ι), Filter.Tendsto (fun m => u m x) Filter.atTop (nhds (f x)))
+  (hv : UpperSemicontinuous v) (he : ∀ᵐ (x : Hessian.Conditional.Space ι), v x = ↑(f x))
+  {x : Hessian.Conditional.Space ι} (hx : v x = ⊥) : Filter.Tendsto (fun m => u m x) Filter.atTop Filter.atBot
+'Hessian.Conditional.at_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Hessian.Reg.composite : {n : ℕ} →
+  {Ω : Set (Hessian.Point n)} → Hessian.FieldOn ↑Ω → Hessian.FieldOn ↑Ω → ↑Ω → EReal :=
+fun {n} {Ω} u v x => if u x = ⊥ ∨ v x = ⊥ then ⊥ else ↑(Hessian.Chain.G (u x).toReal (v x).toReal)
+Hessian.Reg.composite_phi {n k : ℕ} {u v : Hessian.FieldOn ↑Set.univ} (hk : 1 ≤ k) (hkn : k ≤ n) (hu : Hessian.Phi k u)
+  (hv : Hessian.Phi k v) (su : ∀ (x : ↑Set.univ), u x < 0) (sv : ∀ (x : ↑Set.univ), v x < 0) :
+  Hessian.Phi k (Hessian.Reg.composite u v)
+Hessian.Reg.smooth_upper.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} {u : Hessian.FieldOn ↑Set.univ}
+  {μ : MeasureTheory.Measure ↑Set.univ} (hg : Hessian.HasHessian k u μ) {f : ℕ → Hessian.Conditional.Space ι → ℝ}
+  {g : Hessian.Conditional.Space ι → ℝ} (hs : ∀ (m : ℕ), Hessian.ClassicalBounds.good k (f m))
+  (he : ∀ᵐ (x : ↑Set.univ) ∂Hessian.dx Set.univ, u x = ↑(g ((Hessian.Reg.spaceChart ι) x)))
+  (hl : Hessian.LocalL1 MeasureTheory.volume (fun m x => ↑(f m x)) fun x => ↑(g x)) :
+  ∃ ν,
+    (∀ (m : ℕ), MeasureTheory.IsFiniteMeasureOnCompacts (ν m)) ∧
+      (∀ (m : ℕ) (K : Set (Hessian.Conditional.Space ι)),
+          IsCompact K → (ν m).real K = ∫ (x : Hessian.Conditional.Space ι) in K, Hessian.ClassicalBounds.F k (f m) x) ∧
+        Hessian.UpperOnCompacts ν (MeasureTheory.Measure.map (⇑(Hessian.Reg.spaceChart ι)) μ)
+Hessian.Reg.constant_large {k n : ℕ} {u : Hessian.FieldOn ↑Set.univ} (hk : 1 ≤ k) (hkn : k ≤ n) (hn : n < 2 * k)
+  (hu : Hessian.PaperPhi k u) (su : ∀ (x : ↑Set.univ), u x < 0) : ∃ a < 0, ∀ (x : ↑Set.univ), u x = ↑a
+Hessian.Verified.lemma_3_1 {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) {u v : Hessian.FieldOn ↑Set.univ}
+  (hu : Hessian.PaperPhi k u) (hv : Hessian.PaperPhi k v) (su : ∀ (x : ↑Set.univ), u x < 0)
+  (sv : ∀ (x : ↑Set.univ), v x < 0)
+  (hc : (Hessian.hessianMeasure k (Hessian.Reg.composite u v)) {x | ⊥ < u x + v x} = 0) :
+  ∃ c, 0 < c ∧ ∀ (x : ↑Set.univ), u x = ↑c * v x
+'Hessian.Verified.lemma_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Reg.rigidity.{u_1} {ι : Type u_1} [Fintype ι] {k : ℕ} {A : (Hessian.Conditional.Space ι → ℝ) → Prop}
+  {H : (Hessian.Conditional.Space ι → ℝ) → MeasureTheory.Measure (Hessian.Conditional.Space ι)}
+  {P : (Hessian.Conditional.Space ι → ℝ) → Set (Hessian.Conditional.Space ι)}
+  (E : Hessian.Locality.EntireInputs MeasureTheory.volume A H P (Hessian.Reg.admissible k) (Hessian.Reg.spaceMeasure k))
+  (hk : 1 ≤ k) (hkn : k ≤ Fintype.card (Unit ⊕ ι)) : Hessian.Zoom.Rigidity MeasureTheory.volume A H P
+'Hessian.Reg.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure Hessian.Reg.ClassicalBall.{u_1} (ι : Type u_1) [Fintype ι] [DecidableEq ι] (k : ℕ) : Prop
+number of parameters: 4
+fields:
+  Hessian.Reg.ClassicalBall.unit : ∀ (f : Hessian.Conditional.Space ι → ℝ),
+      ContDiff ℝ (↑⊤) f →
+        ∃ p,
+          Hessian.Liouville.Euclidean.smooth k 1 p ∧
+            (∀ y ∈ Metric.sphere 0 1, p y = f y) ∧ ∀ y ∈ Metric.ball 0 1, Hessian.Liouville.Euclidean.op k p y = 1
+constructor:
+  Hessian.Reg.ClassicalBall.mk.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}
+    (unit :
+      ∀ (f : Hessian.Conditional.Space ι → ℝ),
+        ContDiff ℝ (↑⊤) f →
+          ∃ p,
+            Hessian.Liouville.Euclidean.smooth k 1 p ∧
+              (∀ y ∈ Metric.sphere 0 1, p y = f y) ∧ ∀ y ∈ Metric.ball 0 1, Hessian.Liouville.Euclidean.op k p y = 1) :
+    Hessian.Reg.ClassicalBall ι k
+def Hessian.Reg.Perron.Solution.{u_1} : {ι : Type u_1} →
+  [inst : Fintype ι] →
+    [DecidableEq ι] → ℕ → (Hessian.Conditional.Space ι → ℝ) → (Hessian.Conditional.Space ι → ℝ) → Prop :=
+fun {ι} [Fintype ι] [DecidableEq ι] k f u =>
+  ContinuousOn u (Metric.closedBall 0 1) ∧
+    Hessian.Reg.Perron.Sub k u ∧ Hessian.Reg.Perron.Super k u ∧ ∀ x ∈ Metric.sphere 0 1, u x = f x
+Hessian.Reg.Perron.dirichlet.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (hk : 1 ≤ k)
+  (hkn : k ≤ Fintype.card (Unit ⊕ ι)) {f : Hessian.Conditional.Space ι → ℝ} (hf : ContDiff ℝ (↑⊤) f) :
+  Hessian.Reg.Perron.Solution k f (Hessian.Reg.Perron.envelope k f) ∧
+    (∃ C, LipschitzOnWith C (Hessian.Reg.Perron.envelope k f) (Metric.closedBall 0 1)) ∧
+      ∀ (w : Hessian.Conditional.Space ι → ℝ),
+        Hessian.Reg.Perron.Competitor k f w → ∀ x ∈ Metric.closedBall 0 1, w x ≤ Hessian.Reg.Perron.envelope k f x
+'Hessian.Reg.Perron.dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Reg.Perron.classical_iff.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (hk : 1 ≤ k)
+  (hkn : k ≤ Fintype.card (Unit ⊕ ι)) : Hessian.Reg.ClassicalBall ι k ↔ Hessian.Reg.Perron.Regular ι k
+'Hessian.Reg.Perron.classical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Reg.bilinear_dirichlet.{u_1} {k : ℕ} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (hk : 1 ≤ k)
+  (hkn : k ≤ Fintype.card (Unit ⊕ ι)) {R c : ℝ} (hc : 0 ≤ c)
+  (L : Hessian.Conditional.Space ι →L[ℝ] Hessian.Conditional.Space ι →L[ℝ] ℝ) (b : Hessian.Conditional.Space ι →L[ℝ] ℝ)
+  (d : ℝ) :
+  ∃ p,
+    Hessian.Liouville.Euclidean.smooth k R p ∧
+      (∀ y ∈ Metric.sphere 0 R, p y = (L y) y + b y + d) ∧
+        ∀ y ∈ Metric.ball 0 R, Hessian.Liouville.Euclidean.op k p y = c
+'Hessian.Reg.bilinear_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Reg.Perron.direct.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (hk : 2 ≤ k)
+  (hkn : k ≤ Fintype.card (Unit ⊕ ι)) {u : Hessian.Conditional.Space ι → ℝ} (hu : Hessian.Reg.realAdmissible k u)
+  (hz : Hessian.Reg.realMeasure k u = 0)
+  (hg : Filter.Tendsto (fun R => Hessian.Liouville.mean MeasureTheory.volume u R / R) Filter.atTop (nhds 0)) :
+  ∃ c, ∀ᵐ (x : Hessian.Conditional.Space ι), u x = c
+'Hessian.Reg.Perron.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Reg.lemma_4_2_classical.{u_1} {ι : Type u_1} [Fintype ι] {k : ℕ} [DecidableEq ι] (hk : 2 ≤ k)
+  (hkn : k ≤ Fintype.card (Unit ⊕ ι)) (B : Hessian.Reg.ClassicalBall ι k)
+  {u : Hessian.FieldOn (Hessian.Conditional.Space ι)} (hu : Hessian.Reg.admissible k u)
+  (hz : Hessian.Reg.spaceMeasure k u = 0)
+  (hg :
+    Filter.Tendsto (fun R => Hessian.Liouville.mean MeasureTheory.volume (fun y => (u y).toReal) R / R) Filter.atTop
+      (nhds 0)) :
+  ∃ c, ∀ (y : Hessian.Conditional.Space ι), u y = ↑c
+'Hessian.Reg.lemma_4_2_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+structure Hessian.Zoom.Profile.{u_1} {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] [MeasurableSpace X]
+  (V : MeasureTheory.Measure X) (x : X) (u v : X → ℝ) : Type u_1
+number of parameters: 8
+fields:
+  Hessian.Zoom.Profile.s : ℕ → ℝ
+  Hessian.Zoom.Profile.t : ℕ → ℝ
+  Hessian.Zoom.Profile.m : ℕ → ℝ
+  Hessian.Zoom.Profile.n : ℕ → ℝ
+  Hessian.Zoom.Profile.f : X → ℝ
+  Hessian.Zoom.Profile.g : X → ℝ
+  Hessian.Zoom.Profile.mfmeas : Measurable self.f
+  Hessian.Zoom.Profile.mgmeas : Measurable self.g
+  Hessian.Zoom.Profile.hs : ∀ (j : ℕ), 0 < self.s j
+  Hessian.Zoom.Profile.ht : ∀ (j : ℕ), 0 < self.t j
+  Hessian.Zoom.Profile.small : Filter.Tendsto self.s Filter.atTop (nhds 0)
+  Hessian.Zoom.Profile.decreasing : StrictAnti self.s
+  Hessian.Zoom.Profile.scale_eq : ∀ (j : ℕ),
+      self.t j = Hessian.Oscillation.D (Hessian.Oscillation.normalized V x (self.s j)) u v
+  Hessian.Zoom.Profile.center_left : ∀ (j : ℕ),
+      self.m j = (-∫ (y : X), u y ∂Hessian.Oscillation.normalized V x (self.s j)) / self.t j
+  Hessian.Zoom.Profile.center_right : ∀ (j : ℕ),
+      self.n j = (-∫ (y : X), v y ∂Hessian.Oscillation.normalized V x (self.s j)) / self.t j
+  Hessian.Zoom.Profile.hm : ∀ (j : ℕ), 0 ≤ self.m j
+  Hessian.Zoom.Profile.hn : ∀ (j : ℕ), 0 ≤ self.n j
+  Hessian.Zoom.Profile.left : Hessian.Rescaling.LocalL1 (Hessian.Zoom.balls V)
+      (fun j => Hessian.Zoom.change x (self.s j) (self.t j) (self.m j) u) self.f
+  Hessian.Zoom.Profile.right : Hessian.Rescaling.LocalL1 (Hessian.Zoom.balls V)
+      (fun j => Hessian.Zoom.change x (self.s j) (self.t j) (self.n j) v) self.g
+  Hessian.Zoom.Profile.mf : ∀ (j : ℕ),
+      ∫ (y : X), Hessian.Zoom.change x (self.s j) (self.t j) (self.m j) u y ∂Hessian.Zoom.balls V 0 = 0
+  Hessian.Zoom.Profile.mg : ∀ (j : ℕ),
+      ∫ (y : X), Hessian.Zoom.change x (self.s j) (self.t j) (self.n j) v y ∂Hessian.Zoom.balls V 0 = 0
+  Hessian.Zoom.Profile.unit : ∀ (j : ℕ),
+      ∫ (y : X), |Hessian.Zoom.change x (self.s j) (self.t j) (self.m j) u y| ∂Hessian.Zoom.balls V 0 +
+          ∫ (y : X), |Hessian.Zoom.change x (self.s j) (self.t j) (self.n j) v y| ∂Hessian.Zoom.balls V 0 =
+        1
+  Hessian.Zoom.Profile.growth : ∃ C,
+      ∀ R ≥ 1,
+        ∫ (y : X), |self.f y| ∂Hessian.Oscillation.normalized V 0 R +
+            ∫ (y : X), |self.g y| ∂Hessian.Oscillation.normalized V 0 R ≤
+          C * √R
+constructor:
+  Hessian.Zoom.Profile.mk.{u_1} {X : Type u_1} [NormedAddCommGroup X] [NormedSpace ℝ X] [MeasurableSpace X]
+    {V : MeasureTheory.Measure X} {x : X} {u v : X → ℝ} (s t m n : ℕ → ℝ) (f g : X → ℝ) (mfmeas : Measurable f)
+    (mgmeas : Measurable g) (hs : ∀ (j : ℕ), 0 < s j) (ht : ∀ (j : ℕ), 0 < t j)
+    (small : Filter.Tendsto s Filter.atTop (nhds 0)) (decreasing : StrictAnti s)
+    (scale_eq : ∀ (j : ℕ), t j = Hessian.Oscillation.D (Hessian.Oscillation.normalized V x (s j)) u v)
+    (center_left : ∀ (j : ℕ), m j = (-∫ (y : X), u y ∂Hessian.Oscillation.normalized V x (s j)) / t j)
+    (center_right : ∀ (j : ℕ), n j = (-∫ (y : X), v y ∂Hessian.Oscillation.normalized V x (s j)) / t j)
+    (hm : ∀ (j : ℕ), 0 ≤ m j) (hn : ∀ (j : ℕ), 0 ≤ n j)
+    (left : Hessian.Rescaling.LocalL1 (Hessian.Zoom.balls V) (fun j => Hessian.Zoom.change x (s j) (t j) (m j) u) f)
+    (right : Hessian.Rescaling.LocalL1 (Hessian.Zoom.balls V) (fun j => Hessian.Zoom.change x (s j) (t j) (n j) v) g)
+    (mf : ∀ (j : ℕ), ∫ (y : X), Hessian.Zoom.change x (s j) (t j) (m j) u y ∂Hessian.Zoom.balls V 0 = 0)
+    (mg : ∀ (j : ℕ), ∫ (y : X), Hessian.Zoom.change x (s j) (t j) (n j) v y ∂Hessian.Zoom.balls V 0 = 0)
+    (unit :
+      ∀ (j : ℕ),
+        ∫ (y : X), |Hessian.Zoom.change x (s j) (t j) (m j) u y| ∂Hessian.Zoom.balls V 0 +
+            ∫ (y : X), |Hessian.Zoom.change x (s j) (t j) (n j) v y| ∂Hessian.Zoom.balls V 0 =
+          1)
+    (growth :
+      ∃ C,
+        ∀ R ≥ 1,
+          ∫ (y : X), |f y| ∂Hessian.Oscillation.normalized V 0 R +
+              ∫ (y : X), |g y| ∂Hessian.Oscillation.normalized V 0 R ≤
+            C * √R) :
+    Hessian.Zoom.Profile V x u v
+Hessian.Reg.pair_mass.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (hk : 2 ≤ k)
+  (hkn : k ≤ Fintype.card (Unit ⊕ ι)) (R : ℝ) (_hr : 0 < R) :
+  ∃ L,
+    ∀ (p w : Hessian.Conditional.Space ι → ℝ),
+      Hessian.Liouville.Euclidean.smooth k R p →
+        Hessian.Liouville.Euclidean.smooth k R w →
+          (∀ y ∈ Metric.sphere 0 R, p y = w y) →
+            MeasureTheory.IntegrableOn (Hessian.Liouville.Euclidean.op k p) (Metric.ball 0 R) MeasureTheory.volume →
+              (∫ (y : Hessian.Conditional.Space ι) in Metric.ball 0 R, max (w y - p y) 0) ^ k ≤
+                L * ∫ (y : EuclideanSpace ℝ (Unit ⊕ ι)) in Metric.ball 0 R, Hessian.Liouville.Euclidean.op k p y
+'Hessian.Reg.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Gradient.gradient.{u_1} {k : ℕ} {ι : Type u_1} [Fintype ι] [DecidableEq ι] (hk : 2 ≤ k)
+  (hkn : k ≤ Fintype.card (Unit ⊕ ι)) :
+  ∃ C,
+    ∀ (R : ℝ),
+      0 < R →
+        ∀ (p : Hessian.Conditional.Space ι → ℝ),
+          Hessian.Liouville.Euclidean.smooth k R p →
+            ∀ (c : ℝ),
+              0 < c →
+                (∀ y ∈ Metric.ball 0 R, Hessian.Liouville.Euclidean.op k p y = c) →
+                  ∀ y ∈ Metric.ball 0 (R / 2), ‖fderiv ℝ p y‖ ≤ C / R * Hessian.Liouville.mean MeasureTheory.volume p R
+'Hessian.Gradient.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Reg.zoom_theory.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} (hk : 1 ≤ k)
+  (hn : 2 * k ≤ Fintype.card (Unit ⊕ ι)) :
+  Hessian.Zoom.Theory MeasureTheory.volume k (Hessian.Reg.realAdmissible k) (Hessian.Reg.realMeasure k)
+    (Hessian.Reg.onBall k)
+'Hessian.Reg.zoom_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Reg.entire.{u_1} {ι : Type u_1} [Fintype ι] {k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ Fintype.card (Unit ⊕ ι)) :
+  Hessian.Locality.EntireInputs MeasureTheory.volume (Hessian.Reg.realAdmissible k) (Hessian.Reg.realMeasure k)
+    (Hessian.Reg.realPoles k) (Hessian.Reg.admissible k) (Hessian.Reg.spaceMeasure k)
+'Hessian.Reg.entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Reg.ClassicalBall.dirichlet.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}
+  (B : Hessian.Reg.ClassicalBall ι k) (hk : 1 ≤ k) (R : ℝ) :
+  0 < R →
+    ∀ (f : Hessian.Conditional.Space ι → ℝ),
+      ContDiff ℝ (↑⊤) f →
+        ∀ (c : ℝ),
+          0 < c →
+            ∃ p,
+              Hessian.Liouville.Euclidean.smooth k R p ∧
+                (∀ y ∈ Metric.sphere 0 R, p y = f y) ∧ ∀ y ∈ Metric.ball 0 R, Hessian.Liouville.Euclidean.op k p y = c
+'Hessian.Reg.ClassicalBall.dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Domain.canonical.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k n : ℕ} {Ω : Set (Hessian.Point n)}
+  (hk : 2 ≤ k) (hn : 2 * k ≤ n) (hd : Fintype.card (Unit ⊕ ι) = n) (ho : IsOpen Ω) :
+  ∃ I, Nonempty (Hessian.Domain.Chart I Ω)
+'Hessian.Domain.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.lemma_4_1.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} {x : Hessian.Conditional.Space ι}
+  {r : ℝ} {u v : Hessian.Conditional.Space ι → ℝ} {τ σ : MeasureTheory.Measure (Hessian.Conditional.Space ι)}
+  (hk : 2 ≤ k) (hn : 2 * k ≤ Fintype.card (Unit ⊕ ι)) (hr : 0 < r) (gu : Hessian.Reg.onBall k x r u τ)
+  (gv : Hessian.Reg.onBall k x r v σ) (hu : Measurable u) (hv : Measurable v)
+  (iu : MeasureTheory.LocallyIntegrable u MeasureTheory.volume)
+  (iv : MeasureTheory.LocallyIntegrable v MeasureTheory.volume) (nu : ∀ (y : Hessian.Conditional.Space ι), u y ≤ 0)
+  (nv : ∀ (y : Hessian.Conditional.Space ι), v y ≤ 0) {z : Hessian.Conditional.Space ι → EReal}
+  (hz : UpperSemicontinuousAt z x) (hp : z x = ⊥)
+  (he : ∀ᵐ (y : Hessian.Conditional.Space ι) ∂MeasureTheory.volume.restrict (Metric.ball x r), ↑(u y) = z y) :
+  ∃ W,
+    Hessian.Reg.realAdmissible k W.f ∧
+      Hessian.Reg.realAdmissible k W.g ∧
+        ∫ (y : Hessian.Conditional.Space ι), W.f y ∂Hessian.Zoom.balls MeasureTheory.volume 0 = 0 ∧
+          ∫ (y : Hessian.Conditional.Space ι), W.g y ∂Hessian.Zoom.balls MeasureTheory.volume 0 = 0 ∧
+            ∫ (y : Hessian.Conditional.Space ι), |W.f y| ∂Hessian.Zoom.balls MeasureTheory.volume 0 +
+                ∫ (y : Hessian.Conditional.Space ι), |W.g y| ∂Hessian.Zoom.balls MeasureTheory.volume 0 =
+              1
+'Hessian.Verified.lemma_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.lemma_4_2 {n k : ℕ} (hk : 2 ≤ k) (hkn : k ≤ n) {u : Hessian.FieldOn ↑Set.univ}
+  (hu : Hessian.PaperPhi k u) (hz : Hessian.hessianMeasure k u = 0)
+  (hg :
+    Filter.Tendsto
+      (fun R => Hessian.Liouville.mean MeasureTheory.volume (fun y => (u ((Hessian.Reg.whole n) y)).toReal) R / R)
+      Filter.atTop (nhds 0)) :
+  ∃ c, ∀ (y : ↑Set.univ), u y = ↑c
+'Hessian.Verified.lemma_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.lemma_4_3_limits.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ}
+  {x : Hessian.Conditional.Space ι} {r : ℝ} {u v : Hessian.Conditional.Space ι → ℝ}
+  {τ σ ν : MeasureTheory.Measure (Hessian.Conditional.Space ι)} (hk : 2 ≤ k) (hn : 2 * k ≤ Fintype.card (Unit ⊕ ι))
+  [MeasureTheory.IsLocallyFiniteMeasure ν] [MeasureTheory.IsLocallyFiniteMeasure τ]
+  [MeasureTheory.IsLocallyFiniteMeasure σ] (W : Hessian.Zoom.Profile MeasureTheory.volume x u v) (hr : 0 < r)
+  (gu : Hessian.Reg.onBall k x r u τ) (gv : Hessian.Reg.onBall k x r v σ) (hτ : Hessian.Tangent.Good τ ν x)
+  (hσ : Hessian.Tangent.Good σ ν x) (hle : ν ≤ τ) :
+  ∃ β,
+    MeasureTheory.IsLocallyFiniteMeasure β ∧
+      Hessian.Tangent.Vague (fun j => Hessian.Tangent.rescale x (W.s j) (W.c k j) ν) β ∧
+        Hessian.Reg.realMeasure k W.f = ENNReal.ofReal (Hessian.Tangent.density τ ν x) • β ∧
+          Hessian.Reg.realMeasure k W.g = ENNReal.ofReal (Hessian.Tangent.density σ ν x) • β ∧
+            ∀ (ζ : MeasureTheory.Measure (Hessian.Conditional.Space ι)),
+              MeasureTheory.IsLocallyFiniteMeasure ζ →
+                Hessian.Tangent.Good ζ ν x →
+                  Hessian.Tangent.Vague (fun j => Hessian.Tangent.rescale x (W.s j) (W.c k j) ζ)
+                    (ENNReal.ofReal (Hessian.Tangent.density ζ ν x) • β)
+'Hessian.Verified.lemma_4_3_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.lemma_4_3.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {k : ℕ} {x : Hessian.Conditional.Space ι}
+  {r : ℝ} {u v : Hessian.Conditional.Space ι → ℝ} {τ σ ν : MeasureTheory.Measure (Hessian.Conditional.Space ι)}
+  (hk : 2 ≤ k) (hn : 2 * k ≤ Fintype.card (Unit ⊕ ι)) [MeasureTheory.IsLocallyFiniteMeasure ν]
+  [MeasureTheory.IsLocallyFiniteMeasure τ] [MeasureTheory.IsLocallyFiniteMeasure σ]
+  (W : Hessian.Zoom.Profile MeasureTheory.volume x u v) (hr : 0 < r) (gu : Hessian.Reg.onBall k x r u τ)
+  (gv : Hessian.Reg.onBall k x r v σ) (hτ : Hessian.Tangent.Good τ ν x) (hσ : Hessian.Tangent.Good σ ν x)
+  (hle : ν ≤ τ) :
+  ∃ β,
+    MeasureTheory.IsLocallyFiniteMeasure β ∧
+      β ≠ 0 ∧
+        Hessian.Tangent.Vague (fun j => Hessian.Tangent.rescale x (W.s j) (W.c k j) ν) β ∧
+          Hessian.Reg.realMeasure k W.f = ENNReal.ofReal (Hessian.Tangent.density τ ν x) • β ∧
+            Hessian.Reg.realMeasure k W.g = ENNReal.ofReal (Hessian.Tangent.density σ ν x) • β ∧
+              ∀ (ζ : MeasureTheory.Measure (Hessian.Conditional.Space ι)),
+                MeasureTheory.IsLocallyFiniteMeasure ζ →
+                  Hessian.Tangent.Good ζ ν x →
+                    Hessian.Tangent.Vague (fun j => Hessian.Tangent.rescale x (W.s j) (W.c k j) ζ)
+                      (ENNReal.ofReal (Hessian.Tangent.density ζ ν x) • β)
+'Hessian.Verified.lemma_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.sharp_middle {k n : ℕ} {Ω : Set (Hessian.Point n)} {a b : Hessian.FieldOn ↑Ω}
+  {μ : MeasureTheory.Measure ↑Ω} (hk : 2 ≤ k) (hn : 2 * k ≤ n) (ho : IsOpen Ω) (ha : Hessian.Phi k a)
+  (hb : Hessian.Phi k b) (h₁ : μ ≤ Hessian.hessianMeasure k a) (h₂ : μ ≤ Hessian.hessianMeasure k b) :
+  ∀ᵐ (z : ↑Ω) ∂μ.restrict (Hessian.poles a b),
+    {i |
+        Hessian.Tangent.density (Hessian.hessianMeasure k (a ⊔ Hessian.multiplied b i)) μ z <
+          min (Hessian.Tangent.density (Hessian.hessianMeasure k a) μ z)
+            (Hessian.Rescaling.multiplier i ^ k *
+              Hessian.Tangent.density (Hessian.hessianMeasure k b) μ z)}.Subsingleton
+'Hessian.Verified.sharp_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.maximum_middle {k n : ℕ} {Ω : Set (Hessian.Point n)} {a b : Hessian.FieldOn ↑Ω}
+  {μ : MeasureTheory.Measure ↑Ω} (hk : 2 ≤ k) (hn : 2 * k ≤ n) (ho : IsOpen Ω) (ha : Hessian.Phi k a)
+  (hb : Hessian.Phi k b) (h₁ : μ ≤ Hessian.hessianMeasure k a) (h₂ : μ ≤ Hessian.hessianMeasure k b) :
+  μ ≤ Hessian.hessianMeasure k (a ⊔ b)
+'Hessian.Verified.maximum_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.maximum_one {n : ℕ} {Ω : Set (Hessian.Point n)} (hn : 1 ≤ n) (hΩ : IsOpen Ω) {u v : Hessian.FieldOn ↑Ω}
+  (hu : Hessian.Phi 1 u) (hv : Hessian.Phi 1 v) {ν : MeasureTheory.Measure ↑Ω} (a : ν ≤ Hessian.hessianMeasure 1 u)
+  (b : ν ≤ Hessian.hessianMeasure 1 v) : ν ≤ Hessian.hessianMeasure 1 (u ⊔ v)
+'Hessian.Verified.maximum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.maximum_large {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (hn : n < 2 * k) (hΩ : IsOpen Ω) (hu : Hessian.Phi k u) (hv : Hessian.Phi k v)
+  {ν : MeasureTheory.Measure ↑Ω} (a : ν ≤ Hessian.hessianMeasure k u) (b : ν ≤ Hessian.hessianMeasure k v) :
+  ν ≤ Hessian.hessianMeasure k (u ⊔ v)
+'Hessian.Verified.maximum_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.maximum_endpoints {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω}
+  {ν : MeasureTheory.Measure ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n) (_h : k = 1 ∨ n < 2 * k) (ho : IsOpen Ω)
+  (hu : Hessian.PaperPhi k u) (hv : Hessian.PaperPhi k v) (a : ν ≤ Hessian.hessianMeasure k u)
+  (b : ν ≤ Hessian.hessianMeasure k v) : ν ≤ Hessian.hessianMeasure k (u ⊔ v)
+'Hessian.Verified.maximum_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.theorem_1_1 {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω}
+  {ν : MeasureTheory.Measure ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n) (ho : IsOpen Ω) (hu : Hessian.PaperPhi k u)
+  (hv : Hessian.PaperPhi k v) (a : ν ≤ Hessian.hessianMeasure k u) (b : ν ≤ Hessian.hessianMeasure k v) :
+  ν ≤ Hessian.hessianMeasure k (u ⊔ v)
+'Hessian.Verified.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.corollary_1_2 {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (ho : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hu : Hessian.PaperPhi k u) (hv : Hessian.PaperPhi k v)
+  (hm : Hessian.hessianMeasure k v ≤ Hessian.hessianMeasure k u) (hc : Hessian.CollarOrder u v) : u ≤ v
+'Hessian.Verified.corollary_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.unique_trace {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (ho : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hu : Hessian.PaperPhi k u) (hv : Hessian.PaperPhi k v)
+  (he : Hessian.hessianMeasure k u = Hessian.hessianMeasure k v) {φ : ↑(frontier Ω) → ℝ}
+  (tu : ∀ (y : ↑(frontier Ω)), Filter.Tendsto u (Filter.comap (fun x => ↑x) (nhds ↑y)) (nhds ↑(φ y)))
+  (tv : ∀ (y : ↑(frontier Ω)), Filter.Tendsto v (Filter.comap (fun x => ↑x) (nhds ↑y)) (nhds ↑(φ y))) : u = v
+'Hessian.Verified.unique_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.unique_all {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : Hessian.Hyperconvex k Ω) (hu : Hessian.BoundaryClass k (Hessian.hessianMeasure k) u)
+  (hv : Hessian.BoundaryClass k (Hessian.hessianMeasure k) v)
+  (he : Hessian.hessianMeasure k u = Hessian.hessianMeasure k v) : u = v
+'Hessian.Verified.unique_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.unique_endpoints {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (_h : k = 1 ∨ n < 2 * k) (ho : Hessian.Hyperconvex k Ω)
+  (hu : Hessian.BoundaryClass k (Hessian.hessianMeasure k) u)
+  (hv : Hessian.BoundaryClass k (Hessian.hessianMeasure k) v)
+  (he : Hessian.hessianMeasure k u = Hessian.hessianMeasure k v) : u = v
+'Hessian.Verified.unique_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.TW10.ordered_data {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.Point n → ℝ} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hu : ContinuousOn u (closure Ω)) (hv : ContinuousOn v (closure Ω))
+  (hu₂ : ContDiffOn ℝ 2 u Ω) (hv₂ : ContDiffOn ℝ 2 v Ω) (ha : ∀ x ∈ Ω, Hessian.closedCone k (Hessian.hessian u x))
+  {f g φ ψ : Hessian.Point n → ℝ} (hfu : Set.EqOn (Hessian.F k u) f Ω) (hgv : Set.EqOn (Hessian.F k v) g Ω)
+  (hφ : Set.EqOn u φ (frontier Ω)) (hψ : Set.EqOn v ψ (frontier Ω)) (hfg : ∀ x ∈ Ω, g x ≤ f x)
+  (hφψ : ∀ x ∈ frontier Ω, φ x ≤ ψ x) (x : Hessian.Point n) : x ∈ closure Ω → u x ≤ v x
+'Hessian.TW10.ordered_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.TW10.uniqueness {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.Point n → ℝ} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hu : ContinuousOn u (closure Ω)) (hv : ContinuousOn v (closure Ω))
+  (hu₂ : ContDiffOn ℝ 2 u Ω) (hv₂ : ContDiffOn ℝ 2 v Ω) (ha : ∀ x ∈ Ω, Hessian.closedCone k (Hessian.hessian u x))
+  (hb' : ∀ x ∈ Ω, Hessian.closedCone k (Hessian.hessian v x)) {f φ : Hessian.Point n → ℝ}
+  (hfu : Set.EqOn (Hessian.F k u) f Ω) (hfv : Set.EqOn (Hessian.F k v) f Ω) (hφu : Set.EqOn u φ (frontier Ω))
+  (hφv : Set.EqOn v φ (frontier Ω)) : Set.EqOn u v (closure Ω)
+'Hessian.TW10.uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Hessian.ApproxComparison
+replaying Hessian.ApproxAverage
+replaying Hessian.ApproxBarrier
+replaying Hessian.ApproxAdmissible
+replaying Hessian.ApproxBound
+replaying Hessian.ApproxCutoff
+replaying Hessian.ApproxDecreasing
+replaying Hessian.ApproxFubini
+replaying Hessian.ApproxCone
+replaying Hessian.ApproxDecay
+replaying Hessian.ApproxGap
+replaying Hessian.ApproxIntegrability
+replaying Hessian.ApproxKernel
+replaying Hessian.ApproxHeat
+replaying Hessian.ApproxGaussian
+replaying Hessian.ApproxLocal
+replaying Hessian.ApproxLocalization
+replaying Hessian.ApproxLower
+replaying Hessian.ApproxMinorant
+replaying Hessian.ApproxOpen
+replaying Hessian.ApproxOrder
+replaying Hessian.ApproxPatch
+replaying Hessian.ApproxRestrict
+replaying Hessian.ApproxSelect
+replaying Hessian.ApproxSeparation
+replaying Hessian.ApproxSmoothPhi
+replaying Hessian.ApproxTest
+replaying Hessian.ApproxTrace
+replaying Hessian.ApproxUpper
+replaying Hessian.BallComparison
+replaying Hessian.BallLayer
+replaying Hessian.BallLiouville
+replaying Hessian.BallMass
+replaying Hessian.BallMollify
+replaying Hessian.BallStrong
+replaying Hessian.BallTail
+replaying Hessian.BallWeak
+replaying Hessian.Boundary
+replaying Hessian.BoundaryApprox
+replaying Hessian.BoundaryMass
+replaying Hessian.Capacity
+replaying Hessian.Chain
+replaying Hessian.ClassicalBounds
+replaying Hessian.Comparison
+replaying Hessian.Compose
+replaying Hessian.Conditional
+replaying Hessian.ConeAddition
+replaying Hessian.ConeIntegral
+replaying Hessian.ConvolvedCone
+replaying Hessian.Cutoff
+replaying Hessian.Descent
+replaying Hessian.DirectComparison
+replaying Hessian.Dirichlet
+replaying Hessian.Divergence
+replaying Hessian.Entire
+replaying Hessian.Domain
+replaying Hessian.Equivalence
+replaying Hessian.Error
+replaying Hessian.EstAbsorb
+replaying Hessian.EstAddition
+replaying Hessian.EstAdditionPhi
+replaying Hessian.EstApply
+replaying Hessian.EstBalls
+replaying Hessian.EstBoost
+replaying Hessian.EstBoostLimit
+replaying Hessian.EstBudget
+replaying Hessian.EstClassical
+replaying Hessian.EstClassicalMean
+replaying Hessian.EstCompare
+replaying Hessian.EstCompareWeight
+replaying Hessian.EstContinuous
+replaying Hessian.EstConverge
+replaying Hessian.EstConvex
+replaying Hessian.EstCorr
+replaying Hessian.EstCutoff
+replaying Hessian.EstEnergy
+replaying Hessian.EstFlux
+replaying Hessian.EstForm
+replaying Hessian.EstGap
+replaying Hessian.EstGraph
+replaying Hessian.EstIdentities
+replaying Hessian.EstInduct
+replaying Hessian.EstIntegrate
+replaying Hessian.EstIntegrable
+replaying Hessian.EstLift
+replaying Hessian.EstLimit
+replaying Hessian.EstLinearFlux
+replaying Hessian.EstLower
+replaying Hessian.EstLocal
+replaying Hessian.EstMatrix
+replaying Hessian.EstMeasure
+replaying Hessian.EstMix
+replaying Hessian.EstNorm
+replaying Hessian.EstNewton
+replaying Hessian.EstOne
+replaying Hessian.EstOrder
+replaying Hessian.EstOrderDef
+replaying Hessian.EstOrdered
+replaying Hessian.EstPair
+replaying Hessian.EstPaper
+replaying Hessian.EstParts
+replaying Hessian.EstPass
+replaying Hessian.EstPatch
+replaying Hessian.EstPhi
+replaying Hessian.EstPower
+replaying Hessian.EstPoincare
+replaying Hessian.EstRadon
+replaying Hessian.EstScalar
+replaying Hessian.EstScale
+replaying Hessian.EstSigned
+replaying Hessian.EstShift
+replaying Hessian.EstSeed
+replaying Hessian.EstStep
+replaying Hessian.EstSobolev
+replaying Hessian.EstTW3Port
+replaying Hessian.EstTW3Test
+replaying Hessian.EstTW3Reduce
+replaying Hessian.EstTW3Upper
+replaying Hessian.EstTensor
+replaying Hessian.EstTest
+replaying Hessian.EstTests
+replaying Hessian.EstTransfer
+replaying Hessian.EstUniform
+replaying Hessian.EstUniformBall
+replaying Hessian.EstUpper
+replaying Hessian.EstVector
+replaying Hessian.EstWeakDiv
+replaying Hessian.EstWeightTest
+replaying Hessian.EstWeighted
+replaying Hessian.Existence
+replaying Hessian.Extension
+replaying Hessian.Flux
+replaying Hessian.GoodDensity
+replaying Hessian.GradientBalance
+replaying Hessian.GradientCutoff
+replaying Hessian.GradientLinear
+replaying Hessian.GradientLocal
+replaying Hessian.GradientMatrix
+replaying Hessian.GradientMean
+replaying Hessian.GradientProduct
+replaying Hessian.GradientSelect
+replaying Hessian.GradientTransfer
+replaying Hessian.Growth
+replaying Hessian.Homogeneity
+replaying Hessian.Integration
+replaying Hessian.IntegrationLimit
+replaying Hessian.IntegrationPatch
+replaying Hessian.KernelIBP
+replaying Hessian.KernelLimit
+replaying Hessian.Levels
+replaying Hessian.LargeMaximum
+replaying Hessian.LinearKernel
+replaying Hessian.LinearMaximum
+replaying Hessian.LinearSmooth
+replaying Hessian.LipContinuous
+replaying Hessian.Liouville
+replaying Hessian.LipCost
+replaying Hessian.LipCover
+replaying Hessian.LipCurvature
+replaying Hessian.LipLimit
+replaying Hessian.LipDirect
+replaying Hessian.LipLocal
+replaying Hessian.LipLocalMean
+replaying Hessian.LipMajor
+replaying Hessian.LipMajorScalar
+replaying Hessian.LipMass
+replaying Hessian.LipMassLayer
+replaying Hessian.LipMassPhi
+replaying Hessian.LipProjected
+replaying Hessian.LipRoof
+replaying Hessian.LocalGrowth
+replaying Hessian.LocalLaws
+replaying Hessian.Locality
+replaying Hessian.Manuscript
+replaying Hessian.Maximum
+replaying Hessian.Matrix
+replaying Hessian.MaximumAll
+replaying Hessian.Mix
+replaying Hessian.MixedCone
+replaying Hessian.Model
+replaying Hessian.Mollification
+replaying Hessian.Multipliers
+replaying Hessian.Newton
+replaying Hessian.NewtonBase
+replaying Hessian.NewtonCancellation
+replaying Hessian.NewtonDiv
+replaying Hessian.NewtonFull
+replaying Hessian.NewtonPowers
+replaying Hessian.NewtonPositive
+replaying Hessian.NewtonQuadratic
+replaying Hessian.NewtonSection
+replaying Hessian.OpenGrowth
+replaying Hessian.Oscillation
+replaying Hessian.PairMass
+replaying Hessian.PairTail
+replaying Hessian.PaperLiouville
+replaying Hessian.PolarCone
+replaying Hessian.PoleLimit
+replaying Hessian.Quadratic
+replaying Hessian.Recovery
+replaying Hessian.RegChart
+replaying Hessian.RegChartSpace
+replaying Hessian.RegDescent
+replaying Hessian.RegEntire
+replaying Hessian.RegKernel
+replaying Hessian.RegKernelLocal
+replaying Hessian.RegLarge
+replaying Hessian.RegLemma
+replaying Hessian.RegMean
+replaying Hessian.RegMix
+replaying Hessian.RegOne
+replaying Hessian.RegPole
+replaying Hessian.RegPowerCone
+replaying Hessian.RegPower
+replaying Hessian.RegRadial
+replaying Hessian.RegSubmean
+replaying Hessian.RegUpper
+replaying Hessian.RegWeak
+replaying Hessian.RegZoom
+replaying Hessian.Rescaling
+replaying Hessian.Restriction
+replaying Hessian.Rigidity
+replaying Hessian.RootPath
+replaying Hessian.SectionFour
+replaying Hessian.Sigma
+replaying Hessian.SigmaRoots
+replaying Hessian.SigmaTube
+replaying Hessian.SmoothIBP
+replaying Hessian.SmoothIBPPath
+replaying Hessian.SpaceBackground
+replaying Hessian.SpaceDecreasing
+replaying Hessian.SpaceLaws
+replaying Hessian.SpaceLift
+replaying Hessian.SpaceMix
+replaying Hessian.SpaceRules
+replaying Hessian.StableLine
+replaying Hessian.SpaceScale
+replaying Hessian.StableSigma
+replaying Hessian.Step
+replaying Hessian.TW10General
+replaying Hessian.TW2Approximation
+replaying Hessian.TW2Application
+replaying Hessian.TW2Assembly
+replaying Hessian.TW2Bridge
+replaying Hessian.TW2Composition
+replaying Hessian.TW2Diagonal
+replaying Hessian.TW2Continuity
+replaying Hessian.TW2Density
+replaying Hessian.TW2Distribution
+replaying Hessian.TW2Differentiation
+replaying Hessian.TW2Extension
+replaying Hessian.TW2Ellipsoids
+replaying Hessian.TW2Energy
+replaying Hessian.TW2Goals
+replaying Hessian.TW2Gradient
+replaying Hessian.TW2Graph
+replaying Hessian.TW2Interleave
+replaying Hessian.TW2Green
+replaying Hessian.TW2LocalGraph
+replaying Hessian.TW2LinearLimit
+replaying Hessian.TW2Means
+replaying Hessian.TW2Mass
+replaying Hessian.TW2Mollification
+replaying Hessian.TW2Order
+replaying Hessian.TW2Operators
+replaying Hessian.TW2Patches
+replaying Hessian.TW2Representatives
+replaying Hessian.TW2SectionTwo
+replaying Hessian.TW2Transport
+replaying Hessian.TW2SmoothDual
+replaying Hessian.TW2WeakLimit
+replaying Hessian.Tangent
+replaying Hessian.TensorTrace
+replaying Hessian.TraceCollar
+replaying Hessian.Transport
+replaying Hessian.Truncation
+replaying Hessian.UnitBarrier
+replaying Hessian.UnitBarrierBound
+replaying Hessian.UnitBounds
+replaying Hessian.UnitBarrierShift
+replaying Hessian.UnitClassical
+replaying Hessian.UnitContact
+replaying Hessian.UnitDirichlet
+replaying Hessian.UnitPaste
+replaying Hessian.UnitPerron
+replaying Hessian.UnitProjection
+replaying Hessian.UnitProjectionMap
+replaying Hessian.UnitProjectionRatio
+replaying Hessian.UnitQuadratic
+replaying Hessian.UnitStable
+replaying Hessian.UnitSuper
+replaying Hessian.UnitTest
+replaying Hessian.UnitTranslate
+replaying Hessian.Verified
+replaying Hessian.Window
+replaying Hessian.WindowChart
+replaying Hessian.WindowClosure
+replaying Hessian.WindowCompact
+replaying Hessian.WindowError
+replaying Hessian.WindowLp
+replaying Hessian.WindowMeans
+replaying Hessian.WindowRelaxed
+replaying Hessian.WindowScale
+replaying Hessian.WindowSelect
+replaying Hessian.WindowSubmean
+replaying Hessian.WindowTest
+replaying Hessian.WindowTheory
+replaying Hessian.WindowTransfer
+replaying Hessian.WindowUpper
+replaying Hessian.WindowVague
+replaying Hessian.Zoom
+51e3161339895ba5f310aa563d7238ed60448050b7efbde28ea34b78d4b316cc  Hessian/ApproxAdmissible.lean
+1639e2dd537d28dda2b5acb8a7f2704914cca92179786e4d068e171c0ecac563  Hessian/ApproxAverage.lean
+7126193641e94cdec9aaec6a66909d0e219a617f7af3c0a7e8f6bb631d695b68  Hessian/ApproxBarrier.lean
+b70a0d28b81502cd45e72da6ae5d193e1bc7d251c4d6b693faaf165c5332cc45  Hessian/ApproxBound.lean
+3c2ff408c33b88c549b687de0642e071ab936237c247518a53618dee9f2ad073  Hessian/ApproxComparison.lean
+cc41e3299314f2a10f3808c29e2907d4e01580bb44d34f1537466dafb3025cf3  Hessian/ApproxCone.lean
+48b91912bc56514a06ec987964f8972f771ae767773a814702b1b8b8002682ec  Hessian/ApproxCutoff.lean
+12eed90fa69ffaf01512f9591df5a6c8342bf93394532e151087b06e229279cf  Hessian/ApproxDecay.lean
+2a49bb485d531804b2b1d96ede045c0e6f8ad0551824b7b3f159ae272de7ae1b  Hessian/ApproxDecreasing.lean
+00d12fd55d87e0b0f70056adc5591f92620bb51d13e739f9ada855043c8286bc  Hessian/ApproxFubini.lean
+7902bac67fd70f53483f5fc0c4ef3af08e1045b5f04ffd8f9ccc361723bbdad3  Hessian/ApproxGap.lean
+b4c850287308b6b8dc2fd5492a5b13396fe4a6ee60b1a41194918a84487cbf33  Hessian/ApproxGaussian.lean
+b72ff9049b311b0040d7910036114d20b243a8e5f20d654b3ff71d58b243a25f  Hessian/ApproxHeat.lean
+28ace92a3669988d0500177637a249e9e1cf159c6c02c326eba398ea5e829e27  Hessian/ApproxIntegrability.lean
+6a37e711f3b7d2e87a793e5b592d62fcb65ff1776c44cbb2891000c0831c2c1b  Hessian/ApproxKernel.lean
+905382dce539cb191ff031134587aa26648e1376f809ac4c1438f9bbc5d19615  Hessian/ApproxLocal.lean
+bd75f7cfaf9a15f6e4449f4aae31e32d9f78d7e4ec30af1ad9ee1d67b271d3fd  Hessian/ApproxLocalization.lean
+e81b3d8fa22f5c454c9a86d34d4d0be83b3ee8c3cab18ef795597a1234c0eb04  Hessian/ApproxLower.lean
+3936df86a3d874162627f645856118a99ce49a7919e588101daf78c34854627b  Hessian/ApproxMinorant.lean
+62b3830805b5f1c4697e19e7e8c77a0031e3cf29e60078a098657968f273dbe5  Hessian/ApproxOpen.lean
+c0489e88983c79eaba57ea9e6d94d48f409d876119de8674a8795daf46dc720a  Hessian/ApproxOrder.lean
+b41fa268b6a3f22ef83cc20e327cec27a506d37d1dbc499cf6d36134dff05580  Hessian/ApproxPatch.lean
+0d3154aa6705683000388057283ea276fea0e0bfca6a73d69d51e854d96ca039  Hessian/ApproxRestrict.lean
+3164d272376a18095fc0f392b0f1a0fee8dd77071851abb5b90ce316f2982268  Hessian/ApproxSelect.lean
+b21da35fa6583bd60be88b51f03503f0d4c5985f2d8daad8efade8ab746c02d8  Hessian/ApproxSeparation.lean
+1713eb6da2fd905567ba9ca7d173efa060398538627d247c4f57afab2a807b8e  Hessian/ApproxSmoothPhi.lean
+06d5b5a3a65c200a3f26c1b9d1db7dba0446073e617701ae6a236e3f4769418e  Hessian/ApproxTest.lean
+6455885cc3c3e95d942f676fbb3ce60c2d875c536288a91381bd87dcb4a59158  Hessian/ApproxTrace.lean
+7dfc9216cc81dda41fc58ca04b16424dce81078219f86709ba7cd3341d8474fb  Hessian/ApproxUpper.lean
+ee42ae9c2d69fb1b88b2a8e761eb8987a079890ab1ae2ca7c8eac191978ce8e8  Hessian/BallComparison.lean
+b0b23c2376309ba5d6ad70979a1e5071ce4bd4a300fba3ac936e93488a371cb6  Hessian/BallLayer.lean
+c0a77a5167da2bbddefe4acd17c26b08519672c5b011fd1bf7c59b66bdc5f214  Hessian/BallLiouville.lean
+3a00dc7df3a2899db51ad423bdd6986316c33669a2e44a08682350398705350f  Hessian/BallMass.lean
+17a49ceabfde64aedc97dc18e5e8c032f1e0037ee72b990a8dd5321a45e89f20  Hessian/BallMollify.lean
+2aafbde6c33faace1cfe79ed0e2cbd7a5beb5a88b694cc0dfc0182cd95a376a3  Hessian/BallStrong.lean
+ad13d232dda3d706e656a12a990ee2db200a9d28832035baf4f2261146329b98  Hessian/BallTail.lean
+dc4225e871ed530d07cb978aa62489e5448e2e253d26d61b04997d66df49f944  Hessian/BallWeak.lean
+83236f84d4e77bcfc9fbaf58167f92fa5ae2581a2ea7a0d7041d8bb9fba488c7  Hessian/Boundary.lean
+e209dfad8e62f3abdb20ef1bad6b5c8b0c94cf29ec36b7203fb682d8d8789da9  Hessian/BoundaryApprox.lean
+0cf2bdad69a3089723415345aa48c244322e93079364d041f483dbbc80ea79dd  Hessian/BoundaryMass.lean
+966da8e12137f911d59ebe856e9a842dc4326a43cc9a7f1cc36a0dcc621e85ee  Hessian/Capacity.lean
+e1da2ce418fcd69a813cd132e17389a1127f22535243f63b431f311ddfddc2f8  Hessian/Chain.lean
+7ff134f444ad7ed30d072d359fc1224b7033a3c3c556c34a60a990f0351d54be  Hessian/ClassicalBounds.lean
+f9a6137d4a14ee34b4a3a3d5a66e5769d6ea569300144f9cc491ff27c90ec722  Hessian/Comparison.lean
+bf9bd7d3c80ef6e9c9fab3949657dc7cee58d39dbe89c65edaa3c1fb93f7cb76  Hessian/Compose.lean
+e215cf00af8dbea150c1e659fbeff63ba5ac3939a74f8ef2a3c42d7f36f4b2ea  Hessian/Conditional.lean
+a3dcc3d5b6dd5ec45ee092a8d65e8417f335aa8ee42245df89a9f006e47c4375  Hessian/ConeAddition.lean
+ae79a1dbc4e9b117b036fc3e0c743f4ec9ac5ac31747b896e486ee8a671f5bf4  Hessian/ConeIntegral.lean
+903484af0bb5aa15feddc417e3dad58745b5896cb9101423894b8be0de5a0253  Hessian/ConvolvedCone.lean
+a879be8825da46c383a628ecb4654eace1db262b832c8ca58a0ebacd55be6248  Hessian/Cutoff.lean
+7024718afb919cf85ac0291a623f6a26a835fe62b47bdd6cb089fd3d33ee86f9  Hessian/Descent.lean
+b3396d4ad7123b49826ebbcf0687c4af6aac2595a0daf601885f4a006c2c0564  Hessian/DirectComparison.lean
+2b6898b4b23ade7e376ad5403d20b70492f4d97566da7d71d39b3bd410155673  Hessian/Dirichlet.lean
+78fd1c48ccca53bbf144ba2a8ba47f69524790a5b6ea9affc283c529df51bb8b  Hessian/Divergence.lean
+2786a798a080cf370649127930b505bc263169bf97b480e0aa3a802d18231136  Hessian/Domain.lean
+a741f04aca2b6d50a9f441f5689d3989967343c531445be9c55e2033cf51e7a1  Hessian/Entire.lean
+ab31a0471ecf5fa23c5e92406481b11060c3708e0f65d43c7843478cef3a5303  Hessian/Equivalence.lean
+871109f4ccb460a934248662446fac79cda4b1a2bfb9d6a6a0d6bdee0f372588  Hessian/Error.lean
+57c0082310645bcfad3bdaf862af1103b85955c91f9b1ec4d0cf9ca689c51493  Hessian/EstAbsorb.lean
+3b6d034c96052d49aaaea8a43eb18d6d8c809df1823307d4c9ea9f9d3591695f  Hessian/EstAddition.lean
+0a4870f45baebffbb57be0be7652da6907a350fae9953764b8be9d29ccbda1b1  Hessian/EstAdditionPhi.lean
+21f950dff3ad1c29872759693b385dcd8bc9a3f1e88771efb40cc6c98b454121  Hessian/EstApply.lean
+bdeba09dae959bc5400714b40afd45c1d483836300d1ce94641fe8464ef16916  Hessian/EstBalls.lean
+c555d084122cdfb6f03fa70ce38504974cb059810f378ab8fa07a52db87745bc  Hessian/EstBoost.lean
+3913177fbfab98819a1aad48e09c1901f94aa135fae9325070fa80ee2b83c810  Hessian/EstBoostLimit.lean
+e54cf4f136f3f5709a8ac5d05c179e54f660868b277d77ce2d7a3b525dea1ff2  Hessian/EstBudget.lean
+4440fe080f6c2612fe7be99128aafd2c838d9cb562b0a40ad47f11d1bb90f8af  Hessian/EstClassical.lean
+4620505ea397b863410f31f9e7fe2931e3e8cac74e0d3f3007c26bfa1263bd47  Hessian/EstClassicalMean.lean
+bb5fa88a197f038f6123bffa8e0f45b22d4b485b9d56e93331f3b5c346cd8c13  Hessian/EstCompare.lean
+38e42dccaeb0f7eef0647f1dc01ce6901baed2da988dc2d8371d379dee7f8092  Hessian/EstCompareWeight.lean
+de148b0a96adf187c3b500b2e56c6e08a537e78e58ae9fa8cfacf0b17579acc1  Hessian/EstContinuous.lean
+cb546ecf442147fc43150fe15f338f01220a6ea3e3c314c3b7a7852868730ed8  Hessian/EstConverge.lean
+e79fde8aeadbda0a7639f26ebbbb6a939040aa2a50a5d5e5847a8d59c6b2c509  Hessian/EstConvex.lean
+79717b00bf15af26cca8a09a32014c06ef5ac859bbaec914b93e6fcc6585372d  Hessian/EstCorr.lean
+8d9b1f881ee421cff4cc3dfbc73cd5b3289f0299d9e9bf803da9e0fa284dd8ad  Hessian/EstCutoff.lean
+7a813933316a78abe1626d58e35242eb5b21dcfea3661824aef64020e56cdcfa  Hessian/EstEnergy.lean
+292c98892ff9363b7ed2e1627834a74dd32c6e554570df2d8f15d37467de3c00  Hessian/EstFlux.lean
+be467e96d8c304638d844b9bf07071486490cc3b24e2009b9e0f3954543d40ee  Hessian/EstForm.lean
+51e520ff62fd1d4aeb85068705d75c31960473be2a69e8875c886420c50c4321  Hessian/EstGap.lean
+656cc019559d9b920ab0b3d640b3c5ab6de5c05e8fdf94cbab63e7a47330bec1  Hessian/EstGraph.lean
+a6f95be3a8843a076d634249d7637998ea61b783134a2374adaf77b8df88b863  Hessian/EstIdentities.lean
+961d01c70e45c7618a713b2ea8fcc7d0beb724b6aee763de70c8715940b4599b  Hessian/EstInduct.lean
+d9500099e8977eec3796bf068957145993fbc7e6c677a590a8f3a673e00d0e59  Hessian/EstIntegrable.lean
+34c71e3933751ff6dafcdc1b63d45362f5e665c8b223a2821d3463ab985f5023  Hessian/EstIntegrate.lean
+aa90426b720ecdb0ec517b9fded583d6c7925f88e5ec01e08f97b4b97f483fcf  Hessian/EstLift.lean
+3876ed741a42409e3ba6aa555c14cbf718ab031f6f06cd38de6d1aea7a174d17  Hessian/EstLimit.lean
+50420836bcc7b9139ce6144b42654bf43e70fe2f7d82d7106a277d58e0cf1dee  Hessian/EstLinearFlux.lean
+de0de952c167aa58704a4467bb47bdaafbcecc6120a6f62c8859d79523c745ce  Hessian/EstLocal.lean
+9a599b92d5b0292e3229860cbe334ae684d10dfd3bf280fbb62bf4947a24c0d8  Hessian/EstLower.lean
+1111f0ae6e0ee75360504648502a071dcc93e6ffd782c0c2ad39766d38ddc196  Hessian/EstMatrix.lean
+3bda277541bb1c6dabbb7fd8353ba0ece0c3f06212d1cbab634ab4f577b94fbe  Hessian/EstMeasure.lean
+6ae0f3a2f626426daf7d69c0724668853f0009e26dbb70b867d2dde98dc351bf  Hessian/EstMix.lean
+14342f13d9dc72ddb940b529271e3231b326d03aa91229b966326c056f0b67f5  Hessian/EstNewton.lean
+fd45114f8471f4557e059a54b01cd5142f919d87ce7b06161e393368dd1ab639  Hessian/EstNorm.lean
+ba7d8b09e91b4b3d27ac408a94e04dcb6615fb15fe9d7361c73c07b77745bd67  Hessian/EstOne.lean
+425dabaa5b37b9cb15beddb8799368985c92f047fa863e98773c18238abab9a1  Hessian/EstOrder.lean
+ce8063433f3dac8f8fbfc355f47f91a035defc8264b5db47b7f1a5940984bf60  Hessian/EstOrderDef.lean
+e917b697df936e3ed0417a2ca8e7eeb506351f5f82d73d6d3c0f484d72dd5ce5  Hessian/EstOrdered.lean
+7fc4a1a85b0999f7e1d145d5378bd46b7c86bcede01049f1604958be2744e9fc  Hessian/EstPair.lean
+a9687ca3bda3a5a54a94511db54d6e7ea3650893cb5cb4657f50cffc87eb99d3  Hessian/EstPaper.lean
+7f6951825398c4ceb804c32b435378765e4c143eb7ae306dfe9887dca7b2f1f4  Hessian/EstParts.lean
+fae07010ccaaf849adefce262d63b45b55018d6733871a116fb1ed516b187290  Hessian/EstPass.lean
+f2b439fd27b56a6f107baa96d907e1011dcfb818f13f96fd94a007c4d7d14fd9  Hessian/EstPatch.lean
+81f0e0682f4d1bb669c1f5e6ce905839dc7a1a8a5ae57ed70bef7cda9b8324d4  Hessian/EstPhi.lean
+18b765c44234896808e6824035bf5a37ee050ec76f8ef6f8f8cdb2482d03f17a  Hessian/EstPoincare.lean
+1602a691b932d1eb66237923bd7cf24a41ad1f56e7873531d3ddfd6f782d1e93  Hessian/EstPower.lean
+b1a7e9b84f4688fe364556675665315f4e407e47e883f38d468aae5423b3a083  Hessian/EstRadon.lean
+1f45f454d17a9cca6ab6ea9768ff59cfcca4ea88603c359f6ca6b50d4b9d8575  Hessian/EstScalar.lean
+3811e7e1b8cd13ca4f97baff3d1949f450414ea29469b1cb9717983045c05a3a  Hessian/EstScale.lean
+e47cec435609b4bd8fcadad912976c1c19d27d3af144e6de5af6e07d19283ea2  Hessian/EstSeed.lean
+0be4aa481df80c6f9b52ee6bf98fc64fbcabcf731ca9c089a44fff27efc3f542  Hessian/EstShift.lean
+58cfe6aaa2929dc411647f5d05099526a00b6d2e4c5e9fccd6b6afaef5c6eec6  Hessian/EstSigned.lean
+2a23eb70c9680c3c5ee96302724fb12c9445a19f85771e7032f0cadfd48724c8  Hessian/EstSobolev.lean
+481e522df109e0bb683a23dbadd98ed772cc77256178d382a1eeed4c92579f55  Hessian/EstStep.lean
+12eefc6b30509713767f246122e12b4824c6a90ad4389ce575b01db8e2a41e5b  Hessian/EstTW3Port.lean
+534de87923464bd3efd5a7ff4fd9fcecc264f6cf5cb02476193a690bef686e6b  Hessian/EstTW3Reduce.lean
+f908defcc557a7f5cea41c42423994403756577c7eef06e3fab047d42bf32036  Hessian/EstTW3Test.lean
+9db31502135c6590f35fe8f24ac3e6f761af31ac780a8cdd436f88497a13d997  Hessian/EstTW3Upper.lean
+a4bba6235944b642241b7d5485a6f3a0608d9d15ddef647397dc0fa9d260ea6a  Hessian/EstTensor.lean
+627551d699413c9ff88b5384ac7fd4517f04e569ecb33818694da781ec4d331f  Hessian/EstTest.lean
+25b232f6abe1ca6a9bc13930eb59efbd30bedfbeb5987899438073bc3532274f  Hessian/EstTests.lean
+8f09b21a0ecb6ca48266ddff9e7e2025b0228169203fa19578d5ac0dce929191  Hessian/EstTransfer.lean
+f71bb38036ffb34255f1d31f7eb7d8df84f91fa1d4aa5d6f60baf3d67cba801f  Hessian/EstUniform.lean
+0a4340392849796b3bb84098a0d5bffaf6f94a96bd44e402e3b3879f1ed40329  Hessian/EstUniformBall.lean
+73a383852bb38f376b3f71da1029cf66e9dc9aaea1a67b5dbe8a480bdef0efda  Hessian/EstUpper.lean
+32162b0219bf0f9f4382cba94fd0fd097d56d419c99b80a2ed8b7d4b716a71f4  Hessian/EstVector.lean
+3c9691816759f78d1c3497d46bd6b05a598d8e8c4444c2bd4176ded652d6a8be  Hessian/EstWeakDiv.lean
+4fc1fa124e11c61294155dc91ebb0a0bc7bb9d48eb3dc289b9db98d8214b0a28  Hessian/EstWeightTest.lean
+5cbcd45569115f442b19cd239ad23b87e44d47aea1b084d04a6d694e921e6b8b  Hessian/EstWeighted.lean
+1269f461586891bf196b5d2b9f5e37b1068167720049cdff54a59dfa2059958f  Hessian/Existence.lean
+05374d7a3450e896e293379f3ebf4ce2350f00b69aa6f2bbe0bca568c06fea17  Hessian/Extension.lean
+b8f010f419b3e441d02e08200d4c8f60f0d6895dae33dcae5d1956e881fe9571  Hessian/Flux.lean
+9fa059a38bf6e0a0aa5de39fa0d627f48f5b2998fcd27217a9a4d598518b6065  Hessian/GoodDensity.lean
+e4cbcb66186c04b7215d8095a840be5a19d8a5108a75c97ccb39f1437105b1b6  Hessian/GradientBalance.lean
+042f67777723a4830e746f3a348d81d05e6b48fd28b5b9bda5f018713f1a9347  Hessian/GradientCutoff.lean
+37bbf6b91b26751434039e210f70e6c0fcb8c04933a3b0409cdafdb7a311abe7  Hessian/GradientLinear.lean
+3b7b0da4257871964760c102eb54620b2aa776b5afc2d4eef20f7340a14635cb  Hessian/GradientLocal.lean
+914d6f4841e2b4dd169e1a85004cc28c1e288dd2e7dae09e4e21f1bf57ebdced  Hessian/GradientMatrix.lean
+df3cef9ffd7f6bc22ca30883926a7e6f23586a3d69bade67083926a9b4fc4b8c  Hessian/GradientMean.lean
+d3c3130e1fdf890cef1f42bce2d8d91baf1fb6deec8b27479a29127ed7f8bcd7  Hessian/GradientProduct.lean
+235668fcd1e933c99ce0f081e8a338ac0d3a3759a693750964fba7ef1f39b858  Hessian/GradientSelect.lean
+01a0e9d58f0991b44e007945c918b83b313ad54eacebf188bb216c2a9e0113f5  Hessian/GradientTransfer.lean
+d08f8e6409b94450d4bb75566d9fbcdc73932ec768efa6861737782a464c6adf  Hessian/Growth.lean
+4df2f40c24a1364090a8990a051366889931bc9e9480b736a3209c7ccb858b42  Hessian/Homogeneity.lean
+e671ef86dc0028c2d58d9d29d87760463a69fa86e0b1b4d380144d549856c801  Hessian/Integration.lean
+5b0a2061a0ad9b5caef132ba55f50fcef822c50042f04105d76f0cd74ff9af74  Hessian/IntegrationLimit.lean
+090a8bef7dbccf2c70fb5d5509ab74cf227c4b3f73ce196aa07cf1d4eebaf6c2  Hessian/IntegrationPatch.lean
+481bf9f898d552df4840b4446f6490a6976747b97fffd0bd2c9efda1aa36c119  Hessian/KernelIBP.lean
+2e727891381903c61b20f7b95a3eceee1c7a5d6319f46d100890a6c07dcfabcc  Hessian/KernelLimit.lean
+97b42b31efd91d85af6331e508596218fe902909fc050b05d7df5d8de6687a81  Hessian/LargeMaximum.lean
+3602c5bbd77db6f02f4a6399dac79438e593eadb55f4d590189493a03b5bc685  Hessian/Levels.lean
+0ee56a27b6dd11f7d2483a6be4eebf9ce5c66a759eb3ead6c73bbfd94398be79  Hessian/LinearKernel.lean
+0827969858bfe561276edc6001a0ddc6e16037fbe50b05ebe5adbadb840f6d8b  Hessian/LinearMaximum.lean
+56aa2e7c7a4dd4704b5e534e09b2671bbe96a3879afc693d8039b14b7db6474f  Hessian/LinearSmooth.lean
+1e990e06d45648a55e89251535a9fafa8b643464b024359c85c43c212f2fde98  Hessian/Liouville.lean
+b43075fe4f543879ede4c4bc2da84a4c9da97f0bf993e13bc3f68d0ef3f50a0f  Hessian/LipContinuous.lean
+d65494106ef1ddcecce4bbe904aabcaa0a51d33eb980ac6631d08c8624d4241d  Hessian/LipCost.lean
+a7553b26d99951b3e77ae0101d9222a3bfad8e0ed69b96adae63d90c66b389e9  Hessian/LipCover.lean
+d30747300432c9b028f428deadf93dfd67b0689d69586c522ad1b6d36ed19909  Hessian/LipCurvature.lean
+4361fc6e160864dd2b9cdd8e8920d528f5557d69166d6b93efa06e8959fe5bce  Hessian/LipDirect.lean
+92f4ffed3edac9b8270fcb16bba9d270124b578e9737f20b9f3e3de4d63316c5  Hessian/LipLimit.lean
+bc58ebb8b4169478c009a576a4f1646fe45318b3eb78b4e888cd28fed4af2dc4  Hessian/LipLocal.lean
+22b91a3809e8bc91495ddc312a196b923bb69cd9b6970f04898a03aece1132a8  Hessian/LipLocalMean.lean
+4c05313337cb86661bebe924c5232e0f2511f31a0720fff833db68be543cd52c  Hessian/LipMajor.lean
+4311d6f325b0035bcfe565665f9081bd156670e893e15d03dbe10bd62c95691f  Hessian/LipMajorScalar.lean
+b2913420a9822be2c06fe1d6f6693f9cec514e3f3e81a5a4d0d4e76fd4c4e86b  Hessian/LipMass.lean
+853094e0e8cbce92785ba4bb3311d432f8d06323ddcc3dd8995dd66c8e35db6c  Hessian/LipMassLayer.lean
+ca30366dc26ac7b44b13857be317e75b057e853fc3b85eb08d4e8d1264964638  Hessian/LipMassPhi.lean
+3baae533a2cac26e739929ef1e2684e4c0d868117113e1501fd855fba9dde5f5  Hessian/LipProjected.lean
+7c1e7e4018bb0fda95a32b7e7e5480cf3e788ede3584501d1cee6915fca326a1  Hessian/LipRoof.lean
+355c26601906a588cfead517740a38b63bce9fbeeb048d906c29c2e26d47a4cb  Hessian/LocalGrowth.lean
+b374257ac025b1f14af7e173d5af98e505d5f35682863130d7dedaf8bffee555  Hessian/LocalLaws.lean
+e5731a46cc4ad73c9f9ceaf7729789b735140ceaf758d51ed32a5b9339b2e39f  Hessian/Locality.lean
+007511a14f0b2ed5ef78089ea443d87627bc7188953c23fd305fc63a1eabb48c  Hessian/Manuscript.lean
+1dfb2b99dda2d0a1fed07054c75be8b3ad3324046e6592b961e528c94e619984  Hessian/Matrix.lean
+19e9e15d9f05e7941278a1d0ec2e43650d251831c8713408d82b45a1b4fe2be1  Hessian/Maximum.lean
+1689b55e7c531a412ef134a88ca994d118d838d45a9975e20e560776db8dba55  Hessian/MaximumAll.lean
+5a98f4e72c5ac7ba3f41676a0f3c1e0b1327bdbd2dd2d7ee21ea9ce292a9e074  Hessian/Mix.lean
+db875cfa39bbca05779783ac978da809358634926d42715221e4f06ee0798310  Hessian/MixedCone.lean
+8dba274620c79e52541cfafc57c62b5974470d4d2e42d325c840bf9c43986a95  Hessian/Model.lean
+dde90380071b6f989bf0f18e424f0a250d4c7a88cf0eec1630711cb5b6d3086e  Hessian/Mollification.lean
+5cc68631f79e156169544166f4895b1392945e7ab4a306c15bb1eae7da568418  Hessian/Multipliers.lean
+6ab8f16b51d71798322f181b47a1168f1c8c40eb7b21ceedb4ce043b3438596c  Hessian/Newton.lean
+de63dfcdf59418e43ab9b9be9cd13b43bd8ecdd1ea28ff21c190d0170a8129f8  Hessian/NewtonBase.lean
+27331baa50aba222e87fe39ed0a099e6a2ccf3c40a483a0c2c50bf89e7768b25  Hessian/NewtonCancellation.lean
+b6a1e532596d5314dbc8667e587724f8647166dd54aeb82044d9e0ccdc0a142b  Hessian/NewtonDiv.lean
+4626ee7d58e9bcf20718c9c66ef28520c3af6984003db05bec7c921b4e4f7ee2  Hessian/NewtonFull.lean
+a892ea46ef202a71c0fd8d6efb457369f65041758ea1b1191da6bbd682ba1f4b  Hessian/NewtonPositive.lean
+09f17026da8a13b15a2760bbdbf0a20eec9ccf4aff04046e028528026b327a07  Hessian/NewtonPowers.lean
+256006741c7ec42cea5dec978a63d290bdffdfff674ba7fec04aaf8962537875  Hessian/NewtonQuadratic.lean
+83e621d30f7cdf96556bc5635a97100116d7f10493a9ceae9791b151ab78a1cf  Hessian/NewtonSection.lean
+55080ff377de723559997d811746a019a9bc0c446753c7292f0e9d0c53edf3a2  Hessian/OpenGrowth.lean
+a623a6855fbaa1ac6ff49c0265354f98223ecaf73b5f345663c855254413505e  Hessian/Oscillation.lean
+457cbc139cd6d4eaf4522fcbfb106b8407ca51b3a448bb63d81ecf20ac41e44f  Hessian/PairMass.lean
+3a6c782b2143758925bb467a1faa02ef57daa12f4f8afcbcf8dc0af3e6a91a59  Hessian/PairTail.lean
+0dcb7f71a4d5e78584cc2526dae4cc61bcf8be6d9b2c2046f40d623f11c92b4d  Hessian/PaperLiouville.lean
+b34727d507313c73649f2aa1eadf55225d9f1ab29027aac4ba413f08a8f0f3ec  Hessian/PolarCone.lean
+29a25612ebefe966cf265bd1b444a7b2c0d8bac0ba22901d6988872dbe7dea8e  Hessian/PoleLimit.lean
+4d9678fae9ec45f428399878bda2da769aeded9ec57757a2f8e718ce3cba2427  Hessian/Quadratic.lean
+7aaec334cf94f92e69fd272891eedbac131ba9a5957dd4bc399b35d9e9b9b837  Hessian/Recovery.lean
+71a7e6dc54cfab1e7686b2efbe893b8f6f9323226827373c4a174f432e3f957a  Hessian/RegChart.lean
+1c7e14b16b38f0ef91d908fb01a0baaa91a884a399adb8e90386b94e9f11550e  Hessian/RegChartSpace.lean
+0877bdd0f4ba893bf2ce80a8e038f6a38ccaeb4211f0e3e0f75a494d3561de64  Hessian/RegDescent.lean
+b2f15c8f78ea87d34db3af92ba672fa0e62e18edd52a514f4fe984fe43f433b6  Hessian/RegEntire.lean
+10f6aa28f2986476a1e0bae8c235a169fc6db22d353785d14199e9a8853e8b7c  Hessian/RegKernel.lean
+00247bd8b0dc10f9adb1e4baa6d90b8cdbd5f8efa5fe5d9e6f805b34534d7c20  Hessian/RegKernelLocal.lean
+cedb7ffe7bc16cfe5210d1bc78d4100f04c5f1cea060446098a16e146f63780a  Hessian/RegLarge.lean
+b9d1228aa54bcf9a31154bc807b3a1f31e43dc101b00ce32afec2ec954a85685  Hessian/RegLemma.lean
+3bb66a7d141a2d7c5900ff98a3eb14b7b10c53c85d3d94fe2cc3ef1cd76bd5fc  Hessian/RegMean.lean
+90150d83468f692a3fe1f80e6b522dfa016177210e1dc142a6b673f865ef58d8  Hessian/RegMix.lean
+567d4e694016f0b3022edd242cc6a5d2ea8bc3b0abe87949f7fe0d5f7887f253  Hessian/RegOne.lean
+3e84c6cf89de6d4d6976b84479298c1e85fd09b6fd0a0c197c62dfa57f128bfd  Hessian/RegPole.lean
+7f69b7f56f482fd4ffdce1e94200af6447566a5847dc26e79a04de04b01b605c  Hessian/RegPower.lean
+ad2d9894c981ff10c5bfb910d1fe73d348620b3447ef1b955aa2f2206d1d0836  Hessian/RegPowerCone.lean
+2e767667df759b879e15e3d5b5a4cc9b329bd4a6ebb4c1909766a85aee8c5e70  Hessian/RegRadial.lean
+8d990c0bd9b87471453caca653fa52df816e5e27c7a91c208c98e31cbed1a777  Hessian/RegSubmean.lean
+6a2607998203f3be709255caa5784e851b5000147a7a2e3910d1a9a15bec88ce  Hessian/RegUpper.lean
+7ed967accae4f06b3d4f3c5c923c898d44280cdf5788aeff0d8ef118df75dea5  Hessian/RegWeak.lean
+8f22c6bdb841ddce2a0038a0e2568ab6469cd4a39cd2dce479913142f6171345  Hessian/RegZoom.lean
+e4e8320c2531a0edc2ba10f17190bcfc279be9444f4d96a38436b9c25bdd9053  Hessian/Rescaling.lean
+51cfa3f638488f5f5c363db18d404e2115f2e6175f0565904070880b50d328f8  Hessian/Restriction.lean
+a9559ff839f9b37557c0e380f4a0efad5be6cb778918e6ad7248df73d6a60fca  Hessian/Rigidity.lean
+6f33c3746431331a8a61789bdcebd191dfcd275e6580105bec351d350ac2e929  Hessian/RootPath.lean
+55794f55936d0cb2409d788e9a6ddc91d8da32a22bc1a606963e01f8bf31dd07  Hessian/SectionFour.lean
+fccdecd48acd6271f97d149ac3dc16a382087bb236d42a3a45277ef93cdf1c12  Hessian/Sigma.lean
+8e5482e24e90cf777ae4822fb9c37b3dfcd23a38fb48c61d8fdd5a31a3a38794  Hessian/SigmaRoots.lean
+61d822b2e097f98dfa6e7fc0cb5a26b44694e8da65baae686e999396639935a5  Hessian/SigmaTube.lean
+744b9870e4a03abacbbc80f05da5d019b24a32306b93983a2a84c1c63a6f6d94  Hessian/SmoothIBP.lean
+765a343071e4263b9495a61824b2b0e7fad76d094d4b93070b0644d3b67195d0  Hessian/SmoothIBPPath.lean
+d3e90cfc419a62e5a27f812cb233179cf7a10ab885958c8b26008fcd0f4d67bf  Hessian/SpaceBackground.lean
+f06081eab71f118eb5c47341d65ad70c1318a0a37952c7a0098b6d010d5bb005  Hessian/SpaceDecreasing.lean
+8502caaee7506d5ff7c0cd226c632921c2ae3fa03ef3287f81886fe54fb113d7  Hessian/SpaceLaws.lean
+c8348b820261f34686f37a8e34bf2a6a6119010be1ce003bc5d60021a969ed2a  Hessian/SpaceLift.lean
+5bd95b44fa73f4d144c54fe98636fcd133329c3cb406955e42fecec79d2927c4  Hessian/SpaceMix.lean
+b3668bb4bbc85ed43469aa1c0f6410a98b2333e4e7c0c74043d58f330f5c1165  Hessian/SpaceRules.lean
+8afcbd926ec899a536baa17e10c0664cfc7a08fee16c875230d6ada12d14df73  Hessian/SpaceScale.lean
+463814bd77030c4013ade085cc43fb8d0702075b3c1743e8ead1f6a79364a84f  Hessian/StableLine.lean
+1708e9167e75b9fe952d63742d50e39e140e2c2a2bafd181b9b59b65b127a785  Hessian/StableSigma.lean
+8a6445e156564f8559e510ddce27441797a68a27b4c207e5e10f53e0e1150748  Hessian/Step.lean
+e433db85933c2d46c2631adabfbddec9245cfe277b0a17dd57fcaeed9c675ab0  Hessian/TW10General.lean
+77b0dfdb52f4febd91117803a84ca361e7a590cd0dd3b3b98f738c5dda7992b0  Hessian/TW2Application.lean
+c2328d15423600efa5706a3675330580d9c93dc16c81d975a4b506effbcef2e6  Hessian/TW2Approximation.lean
+3f50d34bde1971da3016ab55f765649f28f4bed42fa9bda348486daffa1cfe0c  Hessian/TW2Assembly.lean
+c4929633e25ec75a6a62e2daa5ce7c95f893e17447e409ccc7c1964f00d7603b  Hessian/TW2Bridge.lean
+64f4b6850a31117b6cb5410007371a8c55a84e01f7f5322234bccdf06392604b  Hessian/TW2Composition.lean
+75aa79d481a45855bab5d527eea4b2b7713ed8636b0f93f3764e1c60cc26cc56  Hessian/TW2Continuity.lean
+2fee1757d14277760e62d12528652e2774409e4e96402856cc40a186c0e78cc6  Hessian/TW2Density.lean
+0756f51fcb609394df1a06619031cb9926ecf9ee232580ef90b91d0b4a25d0f1  Hessian/TW2Diagonal.lean
+eff7e24852306684c6d387b1ed46b251869fda7003c729b5f18eda3d35d974fd  Hessian/TW2Differentiation.lean
+53852df5b32d56d42af80e37eb1955f833652a093ed930d924a96c03936b58fa  Hessian/TW2Distribution.lean
+10991ebf69ba2e0a5edd01c86cc46d8683097220902ce43826e7ffa07b96efcd  Hessian/TW2Ellipsoids.lean
+25add09938702d1d90442a527edcf0bb90a27c0088a010aa09330515a06b099b  Hessian/TW2Energy.lean
+591d2b5d0344c86a88e2d91751ac5ee2cfbdac71b58a122cedde32dbb002e7ea  Hessian/TW2Extension.lean
+edb6001c2c510408527548a09a5b2f9430b9cd570e8d36fe428fe4d4c9ff2c87  Hessian/TW2Goals.lean
+9201917e217105201a3a08784bcb797838d91d60b710e064802a1dd3c6b198bb  Hessian/TW2Gradient.lean
+dadb05003923e505f31d8338ff0db40ac09bb9ec7b825621b6596d269c20bcb7  Hessian/TW2Graph.lean
+ce457eebce2a49dd8ba80131671a40f039f37a4cd48da8cb9c8412512615f8c3  Hessian/TW2Green.lean
+541ae1356f63e5faaa94b0276ed90a587ad17ff902e2a13cf9ba9a0ce03dda82  Hessian/TW2Interleave.lean
+16516ae302c4dd532fba44e2d7c79066575e55562624a65601ccf2897145eace  Hessian/TW2LinearLimit.lean
+1add80d323cc28e1988dee240a7decac3a40994289838283662d366abc20f71e  Hessian/TW2LocalGraph.lean
+eda5551068382b7c33f9d0d9d79de98de3d2f9cf0b20a93287ccac260e065e87  Hessian/TW2Mass.lean
+d1f73f7d94cbea15086b405fc2c7cf018e23bba0d55daa2ba26b48c4c5d338fa  Hessian/TW2Means.lean
+4ab3b06e0b5ff091a5ce01d4ea152a5d07ac0ef8a6a7fc0da908713d85cfcdc5  Hessian/TW2Mollification.lean
+725bbc1e83a57660bf0af7b20ce53ff3674c8b1db24b376096afdb10fcec85d1  Hessian/TW2Operators.lean
+4e88935efdebb20439637c3f2e21f8b00cc880625418ead123c475fa0b042bab  Hessian/TW2Order.lean
+47bf59c44d0d2736eaf4bd0d8bba0eec00b118e2fdcd362c5234e3a8701b5517  Hessian/TW2Patches.lean
+7e3aae807ccb594034ada02a577d029d62d07ed4ab466818036d0da673110041  Hessian/TW2Representatives.lean
+6d0880984df9b5c5adb9a08bd05026142201a1f189ae9f5cb5909f7ea0d6a954  Hessian/TW2SectionTwo.lean
+1f7e74dfa7a40135e55a6a5aeac4113f0d66e98791215d0d7b2b30444193e273  Hessian/TW2SmoothDual.lean
+01ffcb1139b08aef44f8802f89a53da9f2e19607563e02a4dbf766bbba3678d6  Hessian/TW2Transport.lean
+e3de39487a6d9e4689d6c5e53e3f623c14388fe2e2fcb32e5f008101cf185b6e  Hessian/TW2WeakLimit.lean
+8ef9bbd75d10ed18b8de711fd5451e2fe00461be0b4f53fae2f45d656055631e  Hessian/Tangent.lean
+b909d3d563f072efe62c30f136b3497e3e0df218d459aa54c1238422c8f9d2cd  Hessian/TensorTrace.lean
+328dfade1609c0221e889fe5046a89392372c7a292093a7c3ea740e6c7db26eb  Hessian/TraceCollar.lean
+0f85f908f92aeebfece3395eb881b7250725315e5390bc8e99ab044525a5a8a4  Hessian/Transport.lean
+aa8b8e9fea3a3a61826f3f4dd87107ce03e133714abece390dafef1025c0f025  Hessian/Truncation.lean
+fc1af12f440fbac2c3d40c3c333cb6b2e308cecee71473ca742462a0500c85bc  Hessian/UnitBarrier.lean
+ba26b7f51d279376657f9e7d2fff3792302dd730593615a1dec11e4c2e59514f  Hessian/UnitBarrierBound.lean
+d8d341c9e649142de6e6a74a78052e81837a20cd2653e957c3ae9ba3fa0460b0  Hessian/UnitBarrierShift.lean
+ca304a079e0c8a66b100e5aec944fa431a6d01254e41613c09963fc738ae400c  Hessian/UnitBounds.lean
+bc24503d7348ee0c146ede1ebfe2adb9ede965bcc73c1597654e41cd3abd32c3  Hessian/UnitClassical.lean
+5f5bcb124f70689392befe3faaeb11170cb13067134efb3104c5bbd26dd9b538  Hessian/UnitContact.lean
+2ab2d05ec45422a3e2049160f8fc1e490f3a9bff00cb1594f8234b433c0c0fd1  Hessian/UnitDirichlet.lean
+d8270e29d0ee0e4f9fd81092e5c577e1da4b543d4f83ebd502fb2fc012b85a3c  Hessian/UnitPaste.lean
+1a3b9e6796a3579c97c27fdf4f9fc69aadcdecbc34b1c19bfd77d46a0bec8c8f  Hessian/UnitPerron.lean
+8c41196e521f5d5aa5ae605e09a0b17998e00a65a7d9a03945b4dc4b401fbc94  Hessian/UnitProjection.lean
+155fc1c0924d12a8018a5339a769c497ff641f65a36d5a7f4f662e60794d7e48  Hessian/UnitProjectionMap.lean
+b16df2b335d8ef68c25aba563590134dc01ba7738cdae3ddfb8e970dbd0f5a44  Hessian/UnitProjectionRatio.lean
+25e3c0d11fed77bace6ab89020d6111c27abb285b20f07b228cfaa084bcbc698  Hessian/UnitQuadratic.lean
+bc95ac606ad61d57c140cc77cbe5ba9118f004716cb483dcd16cf60753a1070b  Hessian/UnitStable.lean
+6c7763f59cd5e9476da0fcba7fc0aed41f16422f4355917e224a67ff1cd8b107  Hessian/UnitSuper.lean
+11b6402bf7f07e219834464557c392ecaa346e29fcaf2f110d3a48d572a641a0  Hessian/UnitTest.lean
+25334cb4fb2ea73b0e8fe3c1e48daba0cc6b4fa7b611a4fb49ae82dc249dbc5b  Hessian/UnitTranslate.lean
+f23c0ac7335b05c708e687a7156f47543cc669b421c480d61b130a62b13cd367  Hessian/Verified.lean
+51707b3afd60ade5bc52d36f34f0c97c8f02909122d14613ac7d229867cc793b  Hessian/Window.lean
+7e6ee5251f253b090d00e9478f6a991a31f05517b655467159a5b9df15e119b0  Hessian/WindowChart.lean
+2d1daa61f04e356b943a385d29277dcb21b2f73a5e46f1ac626a833f8cc3b49c  Hessian/WindowClosure.lean
+de5b2f9d543dd452b47b8453b1892f6da805adb61b326c80f7d152c06c84b3ff  Hessian/WindowCompact.lean
+fcafa2a5a84d86f30fe054e1de3db78842fa1d03af4514ca2bc6bf1a1e2a8f09  Hessian/WindowError.lean
+f970bc2e468c87e768f5acfd72974aa250468905d7e8a60ee9e000e2bb5ed319  Hessian/WindowLp.lean
+a82bbcc17aeeda54f0ac75f3df5e068ccb84306836b0acc2fb666dfa63995970  Hessian/WindowMeans.lean
+5029e66c4d66234f49e5cb432b14ce9be8e93a00e6b9510fa6689c4633baf9c5  Hessian/WindowRelaxed.lean
+506405c5dbf8643cf10cfbbcb02f652d095b676033948320b6cf6dec2f6c32fc  Hessian/WindowScale.lean
+492ca522e5bb96d84de04f38705f0934cf53a394b8b4c955742ea4bcd254e589  Hessian/WindowSelect.lean
+6f5e48abd925f7665bad8641e2c2d1bf6cbe706e9f3ce7fedceeb0b9f1a35a92  Hessian/WindowSubmean.lean
+04fe02c7a8a33321255571f3683dd387d4566cd940c7c70fc59b3aae1c5130bd  Hessian/WindowTest.lean
+a1a189128ae59e21a1749f78bd167ae9697ec121642a25c4b2ce774100723fe4  Hessian/WindowTheory.lean
+424e186988bc1bcf3ef8af772390cd42e27021ccbcf5634963343c1c968de690  Hessian/WindowTransfer.lean
+e4ef56c2aa85e3d7f0cb743f62043ab708eb1c71c1aa4a6a241ff6ee14e250a3  Hessian/WindowUpper.lean
+b67eed5a4937ff3bcaebed81ee212833a2078dbe9f9c6e985a4bdd6c7a2b32be  Hessian/WindowVague.lean
+6903bd68e30f047d592642e118394cfff7ee7b50a165cce2dc05d749d1fec7f6  Hessian/Zoom.lean
+4bb39d8ba8f1f7beb00973e53145b9b659b6bf84570ce2ccc98503a89faf711b  Hessian.lean
+bbd5ab38169d1ca3889775d92ef5aea122738f0d06be2d2e91f0eca5f6dfdf16  Audit.lean
+a0a76dcd5a6b09b27624c8303a566cd77f83a8620a98d5c7bcab047094c5a21b  ../output/pdf/hessian-uniqueness.tex
+PASS  Fresh build, axiom audit and kernel replay for every local proof module.
+Theorem 1.1 and uniqueness use the direct Liouville argument. See README.md for outstanding proof obligations.

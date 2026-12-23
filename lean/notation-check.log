@@ -1,0 +1,31 @@
+Theorem 1.3 and manuscript check  2026-12-21T22:07:12.857123+00:00
+PASS  All 354 Lean source hashes match existence.log, including the four audit sources.
+PASS  Targeted run used the earlier 327 compiled modules, rebuilt and individually replayed 23 new modules with Lean 4.36.0.
+PASS  AuditSectionFive, AuditStability and AuditExistence, including 139 existence theorem declarations with auxiliaries.
+Only propext, Classical.choice and Quot.sound are allowed. Explicit theorem hypotheses remain in force.
+Theorem 1.3(i) and the estimate (5.4) hold for all orders. Stability is independent of a separate existence theorem.
+Theorem 1.3(ii) is proved for k=1. For k>=2 the proof uses PolynomialUnit n k as an explicit hypothesis.
+The printed proof cites [10, Theorem 3.2] for this local result. See EXISTENCE.md.
+The new proof of Theorem 1.3 uses the original domain throughout. Both editions use scaling in the linear estimate.
+Verified.lemma_4_2 uses the direct proof, included as the second proof in the review edition. The main edition keeps the short proof.
+PASS  main, 24 pages. All 108 retained labels agree in number and all 87 notation entries agree in page reference. All rendered pages match the checked build.
+PASS  review, 26 pages. All 115 retained labels agree in number and all 92 notation entries agree in page reference. All rendered pages match the checked build.
+The checksums identify the editions and local proof records. Lean checks formal statements. Agreement with the text requires separate mathematical review.
+1ae82bb3f368a5f6fe8b4b0393026c711ca8c0b5764d4ef0e07e2e291abb3c47  ../output/pdf/hessian-uniqueness.tex
+7601fee17e8a00f0dff85eb016b97b0d0b6b76870280731c4128a2e047ee61cc  ../output/pdf/hessian-uniqueness.pdf
+33756c0dc1605e53d96d5b54e94255f747a0a8930e7811aa2f850c0ba4126bbc  ../output/pdf/hessian-uniqueness.md
+84e62c3985e44d3dab2fcb7aa8692522afe91685417dd0afc65ea7b96e95d155  ../output/pdf/hessian-uniqueness-review.tex
+c4bc789e0b199667841e01d18b980372239e1cac2b97c15fc25e3285893ba7b8  ../output/pdf/hessian-uniqueness-review.pdf
+1de0f65e61587fd19b4cb1514d2fa723600138c61d212dd8c25bbb66fe5a58bd  ../output/pdf/hessian-uniqueness-review.md
+5a0bb7395b732fbec6c83101884d79b942c9c85da7ef72e433396f4f437d0d6b  ../output/pdf/liouville-direct.tex
+878b671a4bb301304dc9c502250038be2322d8591fc0562a4bbe399eef01e8d2  ../output/pdf/liouville-direct.pdf
+a83f97acb338e4bf6f4091c9cba14675b3ca5dc966437e8a6ed7affd1710024f  stability.log
+df26b2d884424fd47c94d5c134991c13d002090256cc84b4c17af044e549a6a7  verify-stability
+b9fcb5effefc3ec253f6d3b3bba754389c2df7ed5287e9c7436bc1340b3ca841  verify
+50a4bd58fb4327ffb7928d8304ac2f18371dff9acad3d39a8b1d17f23c0f31bc  existence.log
+f873839a1787578af661d055f39c1fa257d8b624dd19789fe067708e5f9778a5  verify-existence
+637f571f6faf66491c1d3f147886358043a84bc24ea05b67df6d2d8147ae2876  EXISTENCE.md
+30b43f03c52af33bb2b704c89771254a01f3b2821367bbe1e20adcdc8c2c67e2  README.md
+53c23f6c3cc517407a39b910168c001f9599a51c6a56865d835350b3d4ceac1c  PLAN.md
+1ecaef36f4342d38768fe81fd25d946e03c17e9ac5124db9a5ccc4f381268959  STABILITY.md
+3e28bc01e8b12b87d4c044cfba9201cdc71576ac00c3088245f82ff44347216b  SECTION-4.md

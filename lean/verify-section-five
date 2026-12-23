@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Offline Section 5.2 build, axiom audit and replay using the checked existence baseline."""
+import datetime
+import hashlib
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import tempfile
+
+root = Path(__file__).resolve().parent
+os.chdir(root)
+cache = root / '.build'
+report = Path('section-five-current.log')
+previous = report.stat().st_mtime_ns if report.exists() else None
+baseline = Path('existence.log')
+update = Path('reference-update.log')
+# Git checkouts do not preserve the original verification dates.
+if update.is_file():
+    baseline = update
+record = baseline.read_text()
+entries = re.findall(r'^([a-f0-9]{64})  (.*\.lean)$', record, re.M)
+originals = {Path(p): h for h, p in entries}
+marker = 'Reference update' if baseline == update else 'Fresh build and kernel replay'
+if not re.search('^PASS  ' + marker, record, re.M) or len(entries) != len(originals):
+    raise SystemExit(f'Incomplete or duplicate verification record in {baseline}')
+audit = Path('AuditTruncations.lean')
+sources = set(Path('.').glob('SectionFive*.lean')) - {Path('SectionFive.lean')}
+all_sources = set(Path('.').glob('*.lean')) | set(Path('Hessian').glob('*.lean'))
+if len(originals) != 380 or set(originals) != all_sources - sources - {audit}:
+    raise SystemExit(f'The original source list differs from the 380 entries in {baseline}.')
+if len(sources) != 6:
+    raise SystemExit('Expected the six Section 5.2 modules.')
+
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def ensure(manifest):
+    for path, expected in manifest.items():
+        if digest(path) != expected:
+            raise SystemExit('Source differs from the checked version: ' + str(path))
+
+
+def imports(path):
+    return re.findall(r'^import (SectionFive\w+)\s*$', path.read_text(), re.M)
+
+
+ensure(originals)
+manifest = {**originals, **{p: digest(p) for p in sources | {audit}}}
+core = [p for p in originals if not p.name.startswith('Audit')]
+with tempfile.TemporaryDirectory(dir=cache, prefix='section-five-') as temp:
+    out = Path(temp)
+    env = dict(os.environ, HESSIAN_BUILD=str(out))
+    # Copy only the original objects. No current Section 5.2 object can be reused.
+    for path in core:
+        obj = path.with_suffix('.olean')
+        (out / obj).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(cache / obj, out / obj)
+
+    with (out / 'progress.log').open('w') as log:
+        def emit(line):
+            print(line, flush=True)
+            print(line, file=log, flush=True)
+
+        def run(*args):
+            result = subprocess.run(['./check', *args], env=env, text=True,
+                                    stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+            if result.stdout.strip():
+                emit(result.stdout.rstrip())
+            result.check_returncode()
+
+        emit('Section 5.2 verification  ' + datetime.datetime.now(datetime.timezone.utc).isoformat())
+        run('--version')
+        emit(f'{len(originals)} sources match {baseline}. Reusing {len(core)} compiled modules.')
+        built = set()
+
+        def build(name):
+            if name in built:
+                return
+            path = Path(name + '.lean')
+            for dep in imports(path):
+                build(dep)
+            emit('Building ' + name)
+            run('-o', str(out / path.with_suffix('.olean')), str(path))
+            built.add(name)
+
+        for name in imports(audit):
+            build(name)
+        if built != {p.stem for p in sources}:
+            raise SystemExit('AuditTruncations.lean does not import all six Section 5.2 modules.')
+        emit('Running ' + str(audit))
+        run(str(audit))
+        for name in sorted(built):
+            run('--replay', name)
+        ensure(manifest)
+        for path in sorted(manifest):
+            emit(manifest[path] + '  ' + str(path))
+        emit(f'PASS  Fresh build, axiom audit and kernel replay of {len(built)} Section 5.2 modules.')
+    if (report.stat().st_mtime_ns if report.exists() else None) != previous:
+        raise SystemExit(f'{report} changed during verification. Keeping the newer record.')
+    os.replace(out / 'progress.log', report)

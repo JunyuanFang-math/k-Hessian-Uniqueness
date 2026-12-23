@@ -1,0 +1,22 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+lib="${MATHLIB_ROOT:-$PWD/.mathlib}"
+bin="${LEAN_BIN:-$HOME/.elan/toolchains/leanprover--lean4---v4.36.0/bin}"
+out="${HESSIAN_BUILD:-$PWD/.build}"
+if [[ ! -x "$bin/lean" || ! -x "$bin/leanchecker" || ! -d "$lib/.lake/build/lib/lean/Mathlib" ]]; then
+  echo "Missing Lean 4.36.0, leanchecker or built mathlib. See the repository README for setup." >&2
+  exit 1
+fi
+export PATH="$bin:$PATH"
+export LEAN_PATH="$out:$lib/.lake/build/lib/lean"
+for dep in "$lib"/.lake/packages/*/.lake/build/lib/lean; do
+  export LEAN_PATH="$LEAN_PATH:$dep"
+done
+mkdir -p "$out/Hessian"
+export LEAN_NUM_THREADS=2
+if [[ "${1:-}" == "--replay" ]]; then
+  shift
+  exec "$bin/leanchecker" --verbose "$@"
+fi
+exec "$bin/lean" -j2 -DwarningAsError=true -DautoImplicit=false "$@"

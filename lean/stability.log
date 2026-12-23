@@ -1,0 +1,478 @@
+Stability check  2026-12-21T21:14:38.096602+00:00
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+315 earlier Lean sources match section-5.log. Reusing 312 compiled core modules.
+Building SectionFive
+Building StabilityCompact
+Building StabilityClosureTest
+Building StabilityClosureLimit
+Building StabilityClosure
+Building StabilityLimit
+Building StabilityInterior
+Building StabilityLinearPair
+Building StabilityRadial
+Building StabilityLinearSmooth
+Building StabilityLinearPoint
+Building StabilityLinearField
+Building StabilityTail
+Building StabilityLinear
+Building Stability
+Audited 5 theorem declarations including auxiliaries in SectionFive.
+The second uniqueness proof uses (5.3), including the quadratic capacity test.
+Hessian.Verified.lemma_5_1 {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : Hessian.Hyperconvex k Ω) (hu : Hessian.BoundaryClass k (Hessian.hessianMeasure k) u) (hv : Hessian.PaperPhi k v)
+  (huv : u ≤ v) (hv0 : v ≤ 0) :
+  Hessian.BoundaryClass k (Hessian.hessianMeasure k) v ∧
+    (Hessian.hessianMeasure k v) Set.univ ≤ (Hessian.hessianMeasure k u) Set.univ
+'Hessian.Verified.lemma_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.boundary_nonpositive {n k : ℕ} {Ω : Set (Hessian.Point n)} {u : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (ho : Hessian.Hyperconvex k Ω) (hu : Hessian.BoundaryClass k (Hessian.hessianMeasure k) u) : u ≤ 0
+'Hessian.Verified.boundary_nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.proposition_5_2 {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (ho : Hessian.Hyperconvex k Ω) (hu : Hessian.PaperPhi k u) (hu0 : u ≤ 0)
+  (hv : Hessian.BoundaryClass k (Hessian.hessianMeasure k) v) {t : ℝ} (ht : 0 < t) :
+  ENNReal.ofReal t ^ k * Hessian.cap k (Hessian.hessianMeasure k) (Hessian.gapSet u v t) ≤
+    (Hessian.hessianMeasure k v - Hessian.hessianMeasure k u) Set.univ
+'Hessian.Verified.proposition_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.comparison_5_2 {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (ho : Hessian.Hyperconvex k Ω) (hu : Hessian.PaperPhi k u) (hu0 : u ≤ 0)
+  (hv : Hessian.BoundaryClass k (Hessian.hessianMeasure k) v)
+  (order : Hessian.hessianMeasure k v ≤ Hessian.hessianMeasure k u) : u ≤ v
+'Hessian.Verified.comparison_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.unique_via_capacity {n k : ℕ} {Ω : Set (Hessian.Point n)} {u v : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (ho : Hessian.Hyperconvex k Ω) (hu : Hessian.BoundaryClass k (Hessian.hessianMeasure k) u)
+  (hv : Hessian.BoundaryClass k (Hessian.hessianMeasure k) v)
+  (he : Hessian.hessianMeasure k u = Hessian.hessianMeasure k v) : u = v
+'Hessian.Verified.unique_via_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audited 87 theorem declarations including auxiliaries in 14 stability modules.
+Stability uses local compactness, both small-set estimates, the fixed barriers and uniqueness.
+It is independent of the enclosing-ball majorants, exhaustion data and classical smooth solvability.
+Hessian.Verified.stability_integral {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 2 ≤ k) (hkn : k ≤ n)
+  (ho : Hessian.Hyperconvex k Ω) {d : ENNReal} (hd : d ≠ ⊤) :
+  ∃ M,
+    0 ≤ M ∧
+      ∀ (v : Hessian.FieldOn ↑Ω),
+        Hessian.BoundaryClass k (Hessian.hessianMeasure k) v →
+          (Hessian.hessianMeasure k v) Set.univ ≤ d →
+            ∀ (E : Set ↑Ω) (a : ℝ),
+              0 < a →
+                ∫⁻ (x : ↑Ω) in E, ENNReal.ofReal |(v x).toReal| ∂Hessian.dx Ω ≤
+                  ENNReal.ofReal (a * (Hessian.dx Ω).real E + 4 * M / a ^ (k - 1))
+Hessian.Verified.stability_uniform_integrability {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 2 ≤ k) (hkn : k ≤ n)
+  (ho : Hessian.Hyperconvex k Ω) {d : ENNReal} (hd : d ≠ ⊤) {ε : ENNReal} (hε : 0 < ε) :
+  ∃ δ,
+    0 < δ ∧
+      ∀ (E : Set ↑Ω),
+        (Hessian.dx Ω) E ≤ δ →
+          ∀ (v : Hessian.FieldOn ↑Ω),
+            Hessian.BoundaryClass k (Hessian.hessianMeasure k) v →
+              (Hessian.hessianMeasure k v) Set.univ ≤ d →
+                ∫⁻ (x : ↑Ω) in E, ENNReal.ofReal |(v x).toReal| ∂Hessian.dx Ω ≤ ε
+Hessian.Verified.linear_integral {n : ℕ} {Ω : Set (Hessian.Point n)} (hn : 1 ≤ n) (ho : Hessian.Hyperconvex 1 Ω)
+  {d : ENNReal} (hd : d ≠ ⊤) {ε : ℝ} (he : 0 < ε) :
+  ∃ C,
+    0 ≤ C ∧
+      ∀ (v : Hessian.FieldOn ↑Ω),
+        Hessian.BoundaryClass 1 (Hessian.hessianMeasure 1) v →
+          (Hessian.hessianMeasure 1 v) Set.univ ≤ d →
+            ∀ (E : Set ↑Ω),
+              ∫⁻ (x : ↑Ω) in E, ENNReal.ofReal |(v x).toReal| ∂Hessian.dx Ω ≤
+                ENNReal.ofReal (ε + C * (Hessian.dx Ω).real E)
+Hessian.Verified.smooth_local_compactness {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : IsOpen Ω) {p : ℕ → Hessian.Point n → ℝ}
+  (hp :
+    ∀ (K : Set (Hessian.Point n)),
+      IsCompact K →
+        K ⊆ Ω →
+          ∀ᶠ (i : ℕ) in Filter.atTop, ∀ x ∈ K, ContDiffAt ℝ 2 (p i) x ∧ Hessian.closedCone k (Hessian.hessian (p i) x))
+  (hb :
+    ∀ (K : Set (Hessian.Point n)),
+      IsCompact K → K ⊆ Ω → ∃ C, ∀ᶠ (i : ℕ) in Filter.atTop, ∫ (x : Hessian.Point n) in K, |p i x| ≤ C) :
+  ∃ φ, StrictMono φ ∧ ∃ v, Hessian.Phi k v ∧ Hessian.LocalL1 (Hessian.dx Ω) (fun i x => ↑(p (φ i) ↑x)) v
+Hessian.Verified.local_compactness {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (ho : IsOpen Ω)
+  {s : ℕ → Hessian.FieldOn ↑Ω} (hs : ∀ (i : ℕ), Hessian.Phi k (s i))
+  (hb :
+    ∀ (K : Set ↑Ω),
+      IsCompact K → ∃ C, C ≠ ⊤ ∧ ∀ (i : ℕ), ∫⁻ (x : ↑Ω) in K, ENNReal.ofReal |(s i x).toReal| ∂Hessian.dx Ω ≤ C) :
+  ∃ φ, StrictMono φ ∧ ∃ v, Hessian.Phi k v ∧ Hessian.LocalL1 (Hessian.dx Ω) (s ∘ φ) v
+Hessian.Verified.boundary_compactness {n k : ℕ} {Ω : Set (Hessian.Point n)} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : Hessian.Hyperconvex k Ω) : Hessian.Compactness k Ω (Hessian.hessianMeasure k)
+Hessian.Verified.stability_1_3 {n k : ℕ} {Ω : Set (Hessian.Point n)} {s : ℕ → Hessian.FieldOn ↑Ω}
+  {μ : MeasureTheory.Measure ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hessian.Hyperconvex k Ω)
+  (hs : ∀ (i : ℕ), Hessian.BoundaryClass k (Hessian.hessianMeasure k) (s i))
+  (hb : Hessian.MassBound fun i => Hessian.hessianMeasure k (s i)) [MeasureTheory.IsFiniteMeasure μ]
+  (hl :
+    ∀ (ψ : ↑Ω → ℝ),
+      Continuous ψ →
+        HasCompactSupport ψ →
+          Filter.Tendsto (fun i => ∫ (x : ↑Ω), ψ x ∂Hessian.hessianMeasure k (s i)) Filter.atTop
+            (nhds (∫ (x : ↑Ω), ψ x ∂μ))) :
+  ∃ u,
+    Hessian.BoundaryClass k (Hessian.hessianMeasure k) u ∧
+      Hessian.hessianMeasure k u = μ ∧
+        (∀ (v : Hessian.FieldOn ↑Ω),
+            Hessian.BoundaryClass k (Hessian.hessianMeasure k) v → Hessian.hessianMeasure k v = μ → v = u) ∧
+          Hessian.GlobalL1 (Hessian.dx Ω) s u
+'Hessian.Verified.stability_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.stability_all {n k : ℕ} {Ω : Set (Hessian.Point n)} {s : ℕ → Hessian.FieldOn ↑Ω}
+  {u : Hessian.FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hessian.Hyperconvex k Ω)
+  (hs : ∀ (i : ℕ), Hessian.BoundaryClass k (Hessian.hessianMeasure k) (s i))
+  (hu : Hessian.BoundaryClass k (Hessian.hessianMeasure k) u)
+  (hb : Hessian.MassBound fun i => Hessian.hessianMeasure k (s i))
+  (hl : Hessian.LocalWeak (fun i => Hessian.hessianMeasure k (s i)) (Hessian.hessianMeasure k u)) :
+  Hessian.GlobalL1 (Hessian.dx Ω) s u
+'Hessian.Verified.stability_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Hessian.Verified.lemma_4_2 {n k : ℕ} (hk : 2 ≤ k) (hkn : k ≤ n) {u : Hessian.FieldOn ↑Set.univ}
+  (hu : Hessian.PaperPhi k u) (hz : Hessian.hessianMeasure k u = 0)
+  (hg :
+    Filter.Tendsto
+      (fun R => Hessian.Liouville.mean MeasureTheory.volume (fun y => (u ((Hessian.Reg.whole n) y)).toReal) R / R)
+      Filter.atTop (nhds 0)) :
+  ∃ c, ∀ (y : ↑Set.univ), u y = ↑c
+'Hessian.Verified.lemma_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SectionFive
+replaying Stability
+replaying StabilityClosure
+replaying StabilityClosureLimit
+replaying StabilityClosureTest
+replaying StabilityCompact
+replaying StabilityInterior
+replaying StabilityLimit
+replaying StabilityLinear
+replaying StabilityLinearField
+replaying StabilityLinearPair
+replaying StabilityLinearPoint
+replaying StabilityLinearSmooth
+replaying StabilityRadial
+replaying StabilityTail
+bbd5ab38169d1ca3889775d92ef5aea122738f0d06be2d2e91f0eca5f6dfdf16  Audit.lean
+ed17540a9d418a14371034577cc17ea732aadb86347ba29fe0ba6af95f3d3edd  AuditSectionFive.lean
+92da8e9a10f49a3d1d84db16c20a77462cc9a50a8fdf3de3a464f4cba83079fb  AuditStability.lean
+51e3161339895ba5f310aa563d7238ed60448050b7efbde28ea34b78d4b316cc  Hessian/ApproxAdmissible.lean
+1639e2dd537d28dda2b5acb8a7f2704914cca92179786e4d068e171c0ecac563  Hessian/ApproxAverage.lean
+7126193641e94cdec9aaec6a66909d0e219a617f7af3c0a7e8f6bb631d695b68  Hessian/ApproxBarrier.lean
+b70a0d28b81502cd45e72da6ae5d193e1bc7d251c4d6b693faaf165c5332cc45  Hessian/ApproxBound.lean
+3c2ff408c33b88c549b687de0642e071ab936237c247518a53618dee9f2ad073  Hessian/ApproxComparison.lean
+cc41e3299314f2a10f3808c29e2907d4e01580bb44d34f1537466dafb3025cf3  Hessian/ApproxCone.lean
+48b91912bc56514a06ec987964f8972f771ae767773a814702b1b8b8002682ec  Hessian/ApproxCutoff.lean
+12eed90fa69ffaf01512f9591df5a6c8342bf93394532e151087b06e229279cf  Hessian/ApproxDecay.lean
+2a49bb485d531804b2b1d96ede045c0e6f8ad0551824b7b3f159ae272de7ae1b  Hessian/ApproxDecreasing.lean
+00d12fd55d87e0b0f70056adc5591f92620bb51d13e739f9ada855043c8286bc  Hessian/ApproxFubini.lean
+7902bac67fd70f53483f5fc0c4ef3af08e1045b5f04ffd8f9ccc361723bbdad3  Hessian/ApproxGap.lean
+b4c850287308b6b8dc2fd5492a5b13396fe4a6ee60b1a41194918a84487cbf33  Hessian/ApproxGaussian.lean
+b72ff9049b311b0040d7910036114d20b243a8e5f20d654b3ff71d58b243a25f  Hessian/ApproxHeat.lean
+28ace92a3669988d0500177637a249e9e1cf159c6c02c326eba398ea5e829e27  Hessian/ApproxIntegrability.lean
+6a37e711f3b7d2e87a793e5b592d62fcb65ff1776c44cbb2891000c0831c2c1b  Hessian/ApproxKernel.lean
+905382dce539cb191ff031134587aa26648e1376f809ac4c1438f9bbc5d19615  Hessian/ApproxLocal.lean
+bd75f7cfaf9a15f6e4449f4aae31e32d9f78d7e4ec30af1ad9ee1d67b271d3fd  Hessian/ApproxLocalization.lean
+e81b3d8fa22f5c454c9a86d34d4d0be83b3ee8c3cab18ef795597a1234c0eb04  Hessian/ApproxLower.lean
+3936df86a3d874162627f645856118a99ce49a7919e588101daf78c34854627b  Hessian/ApproxMinorant.lean
+62b3830805b5f1c4697e19e7e8c77a0031e3cf29e60078a098657968f273dbe5  Hessian/ApproxOpen.lean
+c0489e88983c79eaba57ea9e6d94d48f409d876119de8674a8795daf46dc720a  Hessian/ApproxOrder.lean
+b41fa268b6a3f22ef83cc20e327cec27a506d37d1dbc499cf6d36134dff05580  Hessian/ApproxPatch.lean
+0d3154aa6705683000388057283ea276fea0e0bfca6a73d69d51e854d96ca039  Hessian/ApproxRestrict.lean
+3164d272376a18095fc0f392b0f1a0fee8dd77071851abb5b90ce316f2982268  Hessian/ApproxSelect.lean
+b21da35fa6583bd60be88b51f03503f0d4c5985f2d8daad8efade8ab746c02d8  Hessian/ApproxSeparation.lean
+1713eb6da2fd905567ba9ca7d173efa060398538627d247c4f57afab2a807b8e  Hessian/ApproxSmoothPhi.lean
+06d5b5a3a65c200a3f26c1b9d1db7dba0446073e617701ae6a236e3f4769418e  Hessian/ApproxTest.lean
+6455885cc3c3e95d942f676fbb3ce60c2d875c536288a91381bd87dcb4a59158  Hessian/ApproxTrace.lean
+7dfc9216cc81dda41fc58ca04b16424dce81078219f86709ba7cd3341d8474fb  Hessian/ApproxUpper.lean
+ee42ae9c2d69fb1b88b2a8e761eb8987a079890ab1ae2ca7c8eac191978ce8e8  Hessian/BallComparison.lean
+b0b23c2376309ba5d6ad70979a1e5071ce4bd4a300fba3ac936e93488a371cb6  Hessian/BallLayer.lean
+c0a77a5167da2bbddefe4acd17c26b08519672c5b011fd1bf7c59b66bdc5f214  Hessian/BallLiouville.lean
+3a00dc7df3a2899db51ad423bdd6986316c33669a2e44a08682350398705350f  Hessian/BallMass.lean
+17a49ceabfde64aedc97dc18e5e8c032f1e0037ee72b990a8dd5321a45e89f20  Hessian/BallMollify.lean
+2aafbde6c33faace1cfe79ed0e2cbd7a5beb5a88b694cc0dfc0182cd95a376a3  Hessian/BallStrong.lean
+ad13d232dda3d706e656a12a990ee2db200a9d28832035baf4f2261146329b98  Hessian/BallTail.lean
+dc4225e871ed530d07cb978aa62489e5448e2e253d26d61b04997d66df49f944  Hessian/BallWeak.lean
+83236f84d4e77bcfc9fbaf58167f92fa5ae2581a2ea7a0d7041d8bb9fba488c7  Hessian/Boundary.lean
+e209dfad8e62f3abdb20ef1bad6b5c8b0c94cf29ec36b7203fb682d8d8789da9  Hessian/BoundaryApprox.lean
+0cf2bdad69a3089723415345aa48c244322e93079364d041f483dbbc80ea79dd  Hessian/BoundaryMass.lean
+966da8e12137f911d59ebe856e9a842dc4326a43cc9a7f1cc36a0dcc621e85ee  Hessian/Capacity.lean
+e1da2ce418fcd69a813cd132e17389a1127f22535243f63b431f311ddfddc2f8  Hessian/Chain.lean
+7ff134f444ad7ed30d072d359fc1224b7033a3c3c556c34a60a990f0351d54be  Hessian/ClassicalBounds.lean
+f9a6137d4a14ee34b4a3a3d5a66e5769d6ea569300144f9cc491ff27c90ec722  Hessian/Comparison.lean
+bf9bd7d3c80ef6e9c9fab3949657dc7cee58d39dbe89c65edaa3c1fb93f7cb76  Hessian/Compose.lean
+e215cf00af8dbea150c1e659fbeff63ba5ac3939a74f8ef2a3c42d7f36f4b2ea  Hessian/Conditional.lean
+a3dcc3d5b6dd5ec45ee092a8d65e8417f335aa8ee42245df89a9f006e47c4375  Hessian/ConeAddition.lean
+ae79a1dbc4e9b117b036fc3e0c743f4ec9ac5ac31747b896e486ee8a671f5bf4  Hessian/ConeIntegral.lean
+903484af0bb5aa15feddc417e3dad58745b5896cb9101423894b8be0de5a0253  Hessian/ConvolvedCone.lean
+a879be8825da46c383a628ecb4654eace1db262b832c8ca58a0ebacd55be6248  Hessian/Cutoff.lean
+7024718afb919cf85ac0291a623f6a26a835fe62b47bdd6cb089fd3d33ee86f9  Hessian/Descent.lean
+b3396d4ad7123b49826ebbcf0687c4af6aac2595a0daf601885f4a006c2c0564  Hessian/DirectComparison.lean
+2b6898b4b23ade7e376ad5403d20b70492f4d97566da7d71d39b3bd410155673  Hessian/Dirichlet.lean
+78fd1c48ccca53bbf144ba2a8ba47f69524790a5b6ea9affc283c529df51bb8b  Hessian/Divergence.lean
+2786a798a080cf370649127930b505bc263169bf97b480e0aa3a802d18231136  Hessian/Domain.lean
+a741f04aca2b6d50a9f441f5689d3989967343c531445be9c55e2033cf51e7a1  Hessian/Entire.lean
+ab31a0471ecf5fa23c5e92406481b11060c3708e0f65d43c7843478cef3a5303  Hessian/Equivalence.lean
+871109f4ccb460a934248662446fac79cda4b1a2bfb9d6a6a0d6bdee0f372588  Hessian/Error.lean
+57c0082310645bcfad3bdaf862af1103b85955c91f9b1ec4d0cf9ca689c51493  Hessian/EstAbsorb.lean
+3b6d034c96052d49aaaea8a43eb18d6d8c809df1823307d4c9ea9f9d3591695f  Hessian/EstAddition.lean
+0a4870f45baebffbb57be0be7652da6907a350fae9953764b8be9d29ccbda1b1  Hessian/EstAdditionPhi.lean
+21f950dff3ad1c29872759693b385dcd8bc9a3f1e88771efb40cc6c98b454121  Hessian/EstApply.lean
+bdeba09dae959bc5400714b40afd45c1d483836300d1ce94641fe8464ef16916  Hessian/EstBalls.lean
+c555d084122cdfb6f03fa70ce38504974cb059810f378ab8fa07a52db87745bc  Hessian/EstBoost.lean
+3913177fbfab98819a1aad48e09c1901f94aa135fae9325070fa80ee2b83c810  Hessian/EstBoostLimit.lean
+e54cf4f136f3f5709a8ac5d05c179e54f660868b277d77ce2d7a3b525dea1ff2  Hessian/EstBudget.lean
+4440fe080f6c2612fe7be99128aafd2c838d9cb562b0a40ad47f11d1bb90f8af  Hessian/EstClassical.lean
+4620505ea397b863410f31f9e7fe2931e3e8cac74e0d3f3007c26bfa1263bd47  Hessian/EstClassicalMean.lean
+bb5fa88a197f038f6123bffa8e0f45b22d4b485b9d56e93331f3b5c346cd8c13  Hessian/EstCompare.lean
+38e42dccaeb0f7eef0647f1dc01ce6901baed2da988dc2d8371d379dee7f8092  Hessian/EstCompareWeight.lean
+de148b0a96adf187c3b500b2e56c6e08a537e78e58ae9fa8cfacf0b17579acc1  Hessian/EstContinuous.lean
+cb546ecf442147fc43150fe15f338f01220a6ea3e3c314c3b7a7852868730ed8  Hessian/EstConverge.lean
+e79fde8aeadbda0a7639f26ebbbb6a939040aa2a50a5d5e5847a8d59c6b2c509  Hessian/EstConvex.lean
+79717b00bf15af26cca8a09a32014c06ef5ac859bbaec914b93e6fcc6585372d  Hessian/EstCorr.lean
+8d9b1f881ee421cff4cc3dfbc73cd5b3289f0299d9e9bf803da9e0fa284dd8ad  Hessian/EstCutoff.lean
+7a813933316a78abe1626d58e35242eb5b21dcfea3661824aef64020e56cdcfa  Hessian/EstEnergy.lean
+292c98892ff9363b7ed2e1627834a74dd32c6e554570df2d8f15d37467de3c00  Hessian/EstFlux.lean
+be467e96d8c304638d844b9bf07071486490cc3b24e2009b9e0f3954543d40ee  Hessian/EstForm.lean
+51e520ff62fd1d4aeb85068705d75c31960473be2a69e8875c886420c50c4321  Hessian/EstGap.lean
+656cc019559d9b920ab0b3d640b3c5ab6de5c05e8fdf94cbab63e7a47330bec1  Hessian/EstGraph.lean
+a6f95be3a8843a076d634249d7637998ea61b783134a2374adaf77b8df88b863  Hessian/EstIdentities.lean
+961d01c70e45c7618a713b2ea8fcc7d0beb724b6aee763de70c8715940b4599b  Hessian/EstInduct.lean
+d9500099e8977eec3796bf068957145993fbc7e6c677a590a8f3a673e00d0e59  Hessian/EstIntegrable.lean
+34c71e3933751ff6dafcdc1b63d45362f5e665c8b223a2821d3463ab985f5023  Hessian/EstIntegrate.lean
+aa90426b720ecdb0ec517b9fded583d6c7925f88e5ec01e08f97b4b97f483fcf  Hessian/EstLift.lean
+3876ed741a42409e3ba6aa555c14cbf718ab031f6f06cd38de6d1aea7a174d17  Hessian/EstLimit.lean
+50420836bcc7b9139ce6144b42654bf43e70fe2f7d82d7106a277d58e0cf1dee  Hessian/EstLinearFlux.lean
+de0de952c167aa58704a4467bb47bdaafbcecc6120a6f62c8859d79523c745ce  Hessian/EstLocal.lean
+9a599b92d5b0292e3229860cbe334ae684d10dfd3bf280fbb62bf4947a24c0d8  Hessian/EstLower.lean
+1111f0ae6e0ee75360504648502a071dcc93e6ffd782c0c2ad39766d38ddc196  Hessian/EstMatrix.lean
+3bda277541bb1c6dabbb7fd8353ba0ece0c3f06212d1cbab634ab4f577b94fbe  Hessian/EstMeasure.lean
+6ae0f3a2f626426daf7d69c0724668853f0009e26dbb70b867d2dde98dc351bf  Hessian/EstMix.lean
+14342f13d9dc72ddb940b529271e3231b326d03aa91229b966326c056f0b67f5  Hessian/EstNewton.lean
+fd45114f8471f4557e059a54b01cd5142f919d87ce7b06161e393368dd1ab639  Hessian/EstNorm.lean
+ba7d8b09e91b4b3d27ac408a94e04dcb6615fb15fe9d7361c73c07b77745bd67  Hessian/EstOne.lean
+425dabaa5b37b9cb15beddb8799368985c92f047fa863e98773c18238abab9a1  Hessian/EstOrder.lean
+ce8063433f3dac8f8fbfc355f47f91a035defc8264b5db47b7f1a5940984bf60  Hessian/EstOrderDef.lean
+e917b697df936e3ed0417a2ca8e7eeb506351f5f82d73d6d3c0f484d72dd5ce5  Hessian/EstOrdered.lean
+7fc4a1a85b0999f7e1d145d5378bd46b7c86bcede01049f1604958be2744e9fc  Hessian/EstPair.lean
+a9687ca3bda3a5a54a94511db54d6e7ea3650893cb5cb4657f50cffc87eb99d3  Hessian/EstPaper.lean
+7f6951825398c4ceb804c32b435378765e4c143eb7ae306dfe9887dca7b2f1f4  Hessian/EstParts.lean
+fae07010ccaaf849adefce262d63b45b55018d6733871a116fb1ed516b187290  Hessian/EstPass.lean
+f2b439fd27b56a6f107baa96d907e1011dcfb818f13f96fd94a007c4d7d14fd9  Hessian/EstPatch.lean
+81f0e0682f4d1bb669c1f5e6ce905839dc7a1a8a5ae57ed70bef7cda9b8324d4  Hessian/EstPhi.lean
+18b765c44234896808e6824035bf5a37ee050ec76f8ef6f8f8cdb2482d03f17a  Hessian/EstPoincare.lean
+1602a691b932d1eb66237923bd7cf24a41ad1f56e7873531d3ddfd6f782d1e93  Hessian/EstPower.lean
+b1a7e9b84f4688fe364556675665315f4e407e47e883f38d468aae5423b3a083  Hessian/EstRadon.lean
+1f45f454d17a9cca6ab6ea9768ff59cfcca4ea88603c359f6ca6b50d4b9d8575  Hessian/EstScalar.lean
+3811e7e1b8cd13ca4f97baff3d1949f450414ea29469b1cb9717983045c05a3a  Hessian/EstScale.lean
+e47cec435609b4bd8fcadad912976c1c19d27d3af144e6de5af6e07d19283ea2  Hessian/EstSeed.lean
+0be4aa481df80c6f9b52ee6bf98fc64fbcabcf731ca9c089a44fff27efc3f542  Hessian/EstShift.lean
+58cfe6aaa2929dc411647f5d05099526a00b6d2e4c5e9fccd6b6afaef5c6eec6  Hessian/EstSigned.lean
+2a23eb70c9680c3c5ee96302724fb12c9445a19f85771e7032f0cadfd48724c8  Hessian/EstSobolev.lean
+481e522df109e0bb683a23dbadd98ed772cc77256178d382a1eeed4c92579f55  Hessian/EstStep.lean
+12eefc6b30509713767f246122e12b4824c6a90ad4389ce575b01db8e2a41e5b  Hessian/EstTW3Port.lean
+534de87923464bd3efd5a7ff4fd9fcecc264f6cf5cb02476193a690bef686e6b  Hessian/EstTW3Reduce.lean
+f908defcc557a7f5cea41c42423994403756577c7eef06e3fab047d42bf32036  Hessian/EstTW3Test.lean
+9db31502135c6590f35fe8f24ac3e6f761af31ac780a8cdd436f88497a13d997  Hessian/EstTW3Upper.lean
+a4bba6235944b642241b7d5485a6f3a0608d9d15ddef647397dc0fa9d260ea6a  Hessian/EstTensor.lean
+627551d699413c9ff88b5384ac7fd4517f04e569ecb33818694da781ec4d331f  Hessian/EstTest.lean
+25b232f6abe1ca6a9bc13930eb59efbd30bedfbeb5987899438073bc3532274f  Hessian/EstTests.lean
+8f09b21a0ecb6ca48266ddff9e7e2025b0228169203fa19578d5ac0dce929191  Hessian/EstTransfer.lean
+f71bb38036ffb34255f1d31f7eb7d8df84f91fa1d4aa5d6f60baf3d67cba801f  Hessian/EstUniform.lean
+0a4340392849796b3bb84098a0d5bffaf6f94a96bd44e402e3b3879f1ed40329  Hessian/EstUniformBall.lean
+73a383852bb38f376b3f71da1029cf66e9dc9aaea1a67b5dbe8a480bdef0efda  Hessian/EstUpper.lean
+32162b0219bf0f9f4382cba94fd0fd097d56d419c99b80a2ed8b7d4b716a71f4  Hessian/EstVector.lean
+3c9691816759f78d1c3497d46bd6b05a598d8e8c4444c2bd4176ded652d6a8be  Hessian/EstWeakDiv.lean
+4fc1fa124e11c61294155dc91ebb0a0bc7bb9d48eb3dc289b9db98d8214b0a28  Hessian/EstWeightTest.lean
+5cbcd45569115f442b19cd239ad23b87e44d47aea1b084d04a6d694e921e6b8b  Hessian/EstWeighted.lean
+1269f461586891bf196b5d2b9f5e37b1068167720049cdff54a59dfa2059958f  Hessian/Existence.lean
+05374d7a3450e896e293379f3ebf4ce2350f00b69aa6f2bbe0bca568c06fea17  Hessian/Extension.lean
+b8f010f419b3e441d02e08200d4c8f60f0d6895dae33dcae5d1956e881fe9571  Hessian/Flux.lean
+9fa059a38bf6e0a0aa5de39fa0d627f48f5b2998fcd27217a9a4d598518b6065  Hessian/GoodDensity.lean
+e4cbcb66186c04b7215d8095a840be5a19d8a5108a75c97ccb39f1437105b1b6  Hessian/GradientBalance.lean
+042f67777723a4830e746f3a348d81d05e6b48fd28b5b9bda5f018713f1a9347  Hessian/GradientCutoff.lean
+37bbf6b91b26751434039e210f70e6c0fcb8c04933a3b0409cdafdb7a311abe7  Hessian/GradientLinear.lean
+3b7b0da4257871964760c102eb54620b2aa776b5afc2d4eef20f7340a14635cb  Hessian/GradientLocal.lean
+914d6f4841e2b4dd169e1a85004cc28c1e288dd2e7dae09e4e21f1bf57ebdced  Hessian/GradientMatrix.lean
+df3cef9ffd7f6bc22ca30883926a7e6f23586a3d69bade67083926a9b4fc4b8c  Hessian/GradientMean.lean
+d3c3130e1fdf890cef1f42bce2d8d91baf1fb6deec8b27479a29127ed7f8bcd7  Hessian/GradientProduct.lean
+235668fcd1e933c99ce0f081e8a338ac0d3a3759a693750964fba7ef1f39b858  Hessian/GradientSelect.lean
+01a0e9d58f0991b44e007945c918b83b313ad54eacebf188bb216c2a9e0113f5  Hessian/GradientTransfer.lean
+d08f8e6409b94450d4bb75566d9fbcdc73932ec768efa6861737782a464c6adf  Hessian/Growth.lean
+4df2f40c24a1364090a8990a051366889931bc9e9480b736a3209c7ccb858b42  Hessian/Homogeneity.lean
+e671ef86dc0028c2d58d9d29d87760463a69fa86e0b1b4d380144d549856c801  Hessian/Integration.lean
+5b0a2061a0ad9b5caef132ba55f50fcef822c50042f04105d76f0cd74ff9af74  Hessian/IntegrationLimit.lean
+090a8bef7dbccf2c70fb5d5509ab74cf227c4b3f73ce196aa07cf1d4eebaf6c2  Hessian/IntegrationPatch.lean
+481bf9f898d552df4840b4446f6490a6976747b97fffd0bd2c9efda1aa36c119  Hessian/KernelIBP.lean
+2e727891381903c61b20f7b95a3eceee1c7a5d6319f46d100890a6c07dcfabcc  Hessian/KernelLimit.lean
+97b42b31efd91d85af6331e508596218fe902909fc050b05d7df5d8de6687a81  Hessian/LargeMaximum.lean
+3602c5bbd77db6f02f4a6399dac79438e593eadb55f4d590189493a03b5bc685  Hessian/Levels.lean
+0ee56a27b6dd11f7d2483a6be4eebf9ce5c66a759eb3ead6c73bbfd94398be79  Hessian/LinearKernel.lean
+0827969858bfe561276edc6001a0ddc6e16037fbe50b05ebe5adbadb840f6d8b  Hessian/LinearMaximum.lean
+56aa2e7c7a4dd4704b5e534e09b2671bbe96a3879afc693d8039b14b7db6474f  Hessian/LinearSmooth.lean
+1e990e06d45648a55e89251535a9fafa8b643464b024359c85c43c212f2fde98  Hessian/Liouville.lean
+b43075fe4f543879ede4c4bc2da84a4c9da97f0bf993e13bc3f68d0ef3f50a0f  Hessian/LipContinuous.lean
+d65494106ef1ddcecce4bbe904aabcaa0a51d33eb980ac6631d08c8624d4241d  Hessian/LipCost.lean
+a7553b26d99951b3e77ae0101d9222a3bfad8e0ed69b96adae63d90c66b389e9  Hessian/LipCover.lean
+d30747300432c9b028f428deadf93dfd67b0689d69586c522ad1b6d36ed19909  Hessian/LipCurvature.lean
+4361fc6e160864dd2b9cdd8e8920d528f5557d69166d6b93efa06e8959fe5bce  Hessian/LipDirect.lean
+92f4ffed3edac9b8270fcb16bba9d270124b578e9737f20b9f3e3de4d63316c5  Hessian/LipLimit.lean
+bc58ebb8b4169478c009a576a4f1646fe45318b3eb78b4e888cd28fed4af2dc4  Hessian/LipLocal.lean
+22b91a3809e8bc91495ddc312a196b923bb69cd9b6970f04898a03aece1132a8  Hessian/LipLocalMean.lean
+4c05313337cb86661bebe924c5232e0f2511f31a0720fff833db68be543cd52c  Hessian/LipMajor.lean
+4311d6f325b0035bcfe565665f9081bd156670e893e15d03dbe10bd62c95691f  Hessian/LipMajorScalar.lean
+b2913420a9822be2c06fe1d6f6693f9cec514e3f3e81a5a4d0d4e76fd4c4e86b  Hessian/LipMass.lean
+853094e0e8cbce92785ba4bb3311d432f8d06323ddcc3dd8995dd66c8e35db6c  Hessian/LipMassLayer.lean
+ca30366dc26ac7b44b13857be317e75b057e853fc3b85eb08d4e8d1264964638  Hessian/LipMassPhi.lean
+3baae533a2cac26e739929ef1e2684e4c0d868117113e1501fd855fba9dde5f5  Hessian/LipProjected.lean
+7c1e7e4018bb0fda95a32b7e7e5480cf3e788ede3584501d1cee6915fca326a1  Hessian/LipRoof.lean
+355c26601906a588cfead517740a38b63bce9fbeeb048d906c29c2e26d47a4cb  Hessian/LocalGrowth.lean
+b374257ac025b1f14af7e173d5af98e505d5f35682863130d7dedaf8bffee555  Hessian/LocalLaws.lean
+e5731a46cc4ad73c9f9ceaf7729789b735140ceaf758d51ed32a5b9339b2e39f  Hessian/Locality.lean
+007511a14f0b2ed5ef78089ea443d87627bc7188953c23fd305fc63a1eabb48c  Hessian/Manuscript.lean
+1dfb2b99dda2d0a1fed07054c75be8b3ad3324046e6592b961e528c94e619984  Hessian/Matrix.lean
+19e9e15d9f05e7941278a1d0ec2e43650d251831c8713408d82b45a1b4fe2be1  Hessian/Maximum.lean
+1689b55e7c531a412ef134a88ca994d118d838d45a9975e20e560776db8dba55  Hessian/MaximumAll.lean
+5a98f4e72c5ac7ba3f41676a0f3c1e0b1327bdbd2dd2d7ee21ea9ce292a9e074  Hessian/Mix.lean
+db875cfa39bbca05779783ac978da809358634926d42715221e4f06ee0798310  Hessian/MixedCone.lean
+8dba274620c79e52541cfafc57c62b5974470d4d2e42d325c840bf9c43986a95  Hessian/Model.lean
+dde90380071b6f989bf0f18e424f0a250d4c7a88cf0eec1630711cb5b6d3086e  Hessian/Mollification.lean
+5cc68631f79e156169544166f4895b1392945e7ab4a306c15bb1eae7da568418  Hessian/Multipliers.lean
+6ab8f16b51d71798322f181b47a1168f1c8c40eb7b21ceedb4ce043b3438596c  Hessian/Newton.lean
+de63dfcdf59418e43ab9b9be9cd13b43bd8ecdd1ea28ff21c190d0170a8129f8  Hessian/NewtonBase.lean
+27331baa50aba222e87fe39ed0a099e6a2ccf3c40a483a0c2c50bf89e7768b25  Hessian/NewtonCancellation.lean
+b6a1e532596d5314dbc8667e587724f8647166dd54aeb82044d9e0ccdc0a142b  Hessian/NewtonDiv.lean
+4626ee7d58e9bcf20718c9c66ef28520c3af6984003db05bec7c921b4e4f7ee2  Hessian/NewtonFull.lean
+a892ea46ef202a71c0fd8d6efb457369f65041758ea1b1191da6bbd682ba1f4b  Hessian/NewtonPositive.lean
+09f17026da8a13b15a2760bbdbf0a20eec9ccf4aff04046e028528026b327a07  Hessian/NewtonPowers.lean
+256006741c7ec42cea5dec978a63d290bdffdfff674ba7fec04aaf8962537875  Hessian/NewtonQuadratic.lean
+83e621d30f7cdf96556bc5635a97100116d7f10493a9ceae9791b151ab78a1cf  Hessian/NewtonSection.lean
+55080ff377de723559997d811746a019a9bc0c446753c7292f0e9d0c53edf3a2  Hessian/OpenGrowth.lean
+a623a6855fbaa1ac6ff49c0265354f98223ecaf73b5f345663c855254413505e  Hessian/Oscillation.lean
+457cbc139cd6d4eaf4522fcbfb106b8407ca51b3a448bb63d81ecf20ac41e44f  Hessian/PairMass.lean
+3a6c782b2143758925bb467a1faa02ef57daa12f4f8afcbcf8dc0af3e6a91a59  Hessian/PairTail.lean
+0dcb7f71a4d5e78584cc2526dae4cc61bcf8be6d9b2c2046f40d623f11c92b4d  Hessian/PaperLiouville.lean
+b34727d507313c73649f2aa1eadf55225d9f1ab29027aac4ba413f08a8f0f3ec  Hessian/PolarCone.lean
+29a25612ebefe966cf265bd1b444a7b2c0d8bac0ba22901d6988872dbe7dea8e  Hessian/PoleLimit.lean
+4d9678fae9ec45f428399878bda2da769aeded9ec57757a2f8e718ce3cba2427  Hessian/Quadratic.lean
+7aaec334cf94f92e69fd272891eedbac131ba9a5957dd4bc399b35d9e9b9b837  Hessian/Recovery.lean
+71a7e6dc54cfab1e7686b2efbe893b8f6f9323226827373c4a174f432e3f957a  Hessian/RegChart.lean
+1c7e14b16b38f0ef91d908fb01a0baaa91a884a399adb8e90386b94e9f11550e  Hessian/RegChartSpace.lean
+0877bdd0f4ba893bf2ce80a8e038f6a38ccaeb4211f0e3e0f75a494d3561de64  Hessian/RegDescent.lean
+b2f15c8f78ea87d34db3af92ba672fa0e62e18edd52a514f4fe984fe43f433b6  Hessian/RegEntire.lean
+10f6aa28f2986476a1e0bae8c235a169fc6db22d353785d14199e9a8853e8b7c  Hessian/RegKernel.lean
+00247bd8b0dc10f9adb1e4baa6d90b8cdbd5f8efa5fe5d9e6f805b34534d7c20  Hessian/RegKernelLocal.lean
+cedb7ffe7bc16cfe5210d1bc78d4100f04c5f1cea060446098a16e146f63780a  Hessian/RegLarge.lean
+b9d1228aa54bcf9a31154bc807b3a1f31e43dc101b00ce32afec2ec954a85685  Hessian/RegLemma.lean
+3bb66a7d141a2d7c5900ff98a3eb14b7b10c53c85d3d94fe2cc3ef1cd76bd5fc  Hessian/RegMean.lean
+90150d83468f692a3fe1f80e6b522dfa016177210e1dc142a6b673f865ef58d8  Hessian/RegMix.lean
+567d4e694016f0b3022edd242cc6a5d2ea8bc3b0abe87949f7fe0d5f7887f253  Hessian/RegOne.lean
+3e84c6cf89de6d4d6976b84479298c1e85fd09b6fd0a0c197c62dfa57f128bfd  Hessian/RegPole.lean
+7f69b7f56f482fd4ffdce1e94200af6447566a5847dc26e79a04de04b01b605c  Hessian/RegPower.lean
+ad2d9894c981ff10c5bfb910d1fe73d348620b3447ef1b955aa2f2206d1d0836  Hessian/RegPowerCone.lean
+2e767667df759b879e15e3d5b5a4cc9b329bd4a6ebb4c1909766a85aee8c5e70  Hessian/RegRadial.lean
+8d990c0bd9b87471453caca653fa52df816e5e27c7a91c208c98e31cbed1a777  Hessian/RegSubmean.lean
+6a2607998203f3be709255caa5784e851b5000147a7a2e3910d1a9a15bec88ce  Hessian/RegUpper.lean
+7ed967accae4f06b3d4f3c5c923c898d44280cdf5788aeff0d8ef118df75dea5  Hessian/RegWeak.lean
+8f22c6bdb841ddce2a0038a0e2568ab6469cd4a39cd2dce479913142f6171345  Hessian/RegZoom.lean
+e4e8320c2531a0edc2ba10f17190bcfc279be9444f4d96a38436b9c25bdd9053  Hessian/Rescaling.lean
+51cfa3f638488f5f5c363db18d404e2115f2e6175f0565904070880b50d328f8  Hessian/Restriction.lean
+a9559ff839f9b37557c0e380f4a0efad5be6cb778918e6ad7248df73d6a60fca  Hessian/Rigidity.lean
+6f33c3746431331a8a61789bdcebd191dfcd275e6580105bec351d350ac2e929  Hessian/RootPath.lean
+55794f55936d0cb2409d788e9a6ddc91d8da32a22bc1a606963e01f8bf31dd07  Hessian/SectionFour.lean
+fccdecd48acd6271f97d149ac3dc16a382087bb236d42a3a45277ef93cdf1c12  Hessian/Sigma.lean
+8e5482e24e90cf777ae4822fb9c37b3dfcd23a38fb48c61d8fdd5a31a3a38794  Hessian/SigmaRoots.lean
+61d822b2e097f98dfa6e7fc0cb5a26b44694e8da65baae686e999396639935a5  Hessian/SigmaTube.lean
+744b9870e4a03abacbbc80f05da5d019b24a32306b93983a2a84c1c63a6f6d94  Hessian/SmoothIBP.lean
+765a343071e4263b9495a61824b2b0e7fad76d094d4b93070b0644d3b67195d0  Hessian/SmoothIBPPath.lean
+d3e90cfc419a62e5a27f812cb233179cf7a10ab885958c8b26008fcd0f4d67bf  Hessian/SpaceBackground.lean
+f06081eab71f118eb5c47341d65ad70c1318a0a37952c7a0098b6d010d5bb005  Hessian/SpaceDecreasing.lean
+8502caaee7506d5ff7c0cd226c632921c2ae3fa03ef3287f81886fe54fb113d7  Hessian/SpaceLaws.lean
+c8348b820261f34686f37a8e34bf2a6a6119010be1ce003bc5d60021a969ed2a  Hessian/SpaceLift.lean
+5bd95b44fa73f4d144c54fe98636fcd133329c3cb406955e42fecec79d2927c4  Hessian/SpaceMix.lean
+b3668bb4bbc85ed43469aa1c0f6410a98b2333e4e7c0c74043d58f330f5c1165  Hessian/SpaceRules.lean
+8afcbd926ec899a536baa17e10c0664cfc7a08fee16c875230d6ada12d14df73  Hessian/SpaceScale.lean
+463814bd77030c4013ade085cc43fb8d0702075b3c1743e8ead1f6a79364a84f  Hessian/StableLine.lean
+1708e9167e75b9fe952d63742d50e39e140e2c2a2bafd181b9b59b65b127a785  Hessian/StableSigma.lean
+8a6445e156564f8559e510ddce27441797a68a27b4c207e5e10f53e0e1150748  Hessian/Step.lean
+e433db85933c2d46c2631adabfbddec9245cfe277b0a17dd57fcaeed9c675ab0  Hessian/TW10General.lean
+77b0dfdb52f4febd91117803a84ca361e7a590cd0dd3b3b98f738c5dda7992b0  Hessian/TW2Application.lean
+c2328d15423600efa5706a3675330580d9c93dc16c81d975a4b506effbcef2e6  Hessian/TW2Approximation.lean
+3f50d34bde1971da3016ab55f765649f28f4bed42fa9bda348486daffa1cfe0c  Hessian/TW2Assembly.lean
+c4929633e25ec75a6a62e2daa5ce7c95f893e17447e409ccc7c1964f00d7603b  Hessian/TW2Bridge.lean
+64f4b6850a31117b6cb5410007371a8c55a84e01f7f5322234bccdf06392604b  Hessian/TW2Composition.lean
+75aa79d481a45855bab5d527eea4b2b7713ed8636b0f93f3764e1c60cc26cc56  Hessian/TW2Continuity.lean
+2fee1757d14277760e62d12528652e2774409e4e96402856cc40a186c0e78cc6  Hessian/TW2Density.lean
+0756f51fcb609394df1a06619031cb9926ecf9ee232580ef90b91d0b4a25d0f1  Hessian/TW2Diagonal.lean
+eff7e24852306684c6d387b1ed46b251869fda7003c729b5f18eda3d35d974fd  Hessian/TW2Differentiation.lean
+53852df5b32d56d42af80e37eb1955f833652a093ed930d924a96c03936b58fa  Hessian/TW2Distribution.lean
+10991ebf69ba2e0a5edd01c86cc46d8683097220902ce43826e7ffa07b96efcd  Hessian/TW2Ellipsoids.lean
+25add09938702d1d90442a527edcf0bb90a27c0088a010aa09330515a06b099b  Hessian/TW2Energy.lean
+591d2b5d0344c86a88e2d91751ac5ee2cfbdac71b58a122cedde32dbb002e7ea  Hessian/TW2Extension.lean
+edb6001c2c510408527548a09a5b2f9430b9cd570e8d36fe428fe4d4c9ff2c87  Hessian/TW2Goals.lean
+9201917e217105201a3a08784bcb797838d91d60b710e064802a1dd3c6b198bb  Hessian/TW2Gradient.lean
+dadb05003923e505f31d8338ff0db40ac09bb9ec7b825621b6596d269c20bcb7  Hessian/TW2Graph.lean
+ce457eebce2a49dd8ba80131671a40f039f37a4cd48da8cb9c8412512615f8c3  Hessian/TW2Green.lean
+541ae1356f63e5faaa94b0276ed90a587ad17ff902e2a13cf9ba9a0ce03dda82  Hessian/TW2Interleave.lean
+16516ae302c4dd532fba44e2d7c79066575e55562624a65601ccf2897145eace  Hessian/TW2LinearLimit.lean
+1add80d323cc28e1988dee240a7decac3a40994289838283662d366abc20f71e  Hessian/TW2LocalGraph.lean
+eda5551068382b7c33f9d0d9d79de98de3d2f9cf0b20a93287ccac260e065e87  Hessian/TW2Mass.lean
+d1f73f7d94cbea15086b405fc2c7cf018e23bba0d55daa2ba26b48c4c5d338fa  Hessian/TW2Means.lean
+4ab3b06e0b5ff091a5ce01d4ea152a5d07ac0ef8a6a7fc0da908713d85cfcdc5  Hessian/TW2Mollification.lean
+725bbc1e83a57660bf0af7b20ce53ff3674c8b1db24b376096afdb10fcec85d1  Hessian/TW2Operators.lean
+4e88935efdebb20439637c3f2e21f8b00cc880625418ead123c475fa0b042bab  Hessian/TW2Order.lean
+47bf59c44d0d2736eaf4bd0d8bba0eec00b118e2fdcd362c5234e3a8701b5517  Hessian/TW2Patches.lean
+7e3aae807ccb594034ada02a577d029d62d07ed4ab466818036d0da673110041  Hessian/TW2Representatives.lean
+6d0880984df9b5c5adb9a08bd05026142201a1f189ae9f5cb5909f7ea0d6a954  Hessian/TW2SectionTwo.lean
+1f7e74dfa7a40135e55a6a5aeac4113f0d66e98791215d0d7b2b30444193e273  Hessian/TW2SmoothDual.lean
+01ffcb1139b08aef44f8802f89a53da9f2e19607563e02a4dbf766bbba3678d6  Hessian/TW2Transport.lean
+e3de39487a6d9e4689d6c5e53e3f623c14388fe2e2fcb32e5f008101cf185b6e  Hessian/TW2WeakLimit.lean
+8ef9bbd75d10ed18b8de711fd5451e2fe00461be0b4f53fae2f45d656055631e  Hessian/Tangent.lean
+b909d3d563f072efe62c30f136b3497e3e0df218d459aa54c1238422c8f9d2cd  Hessian/TensorTrace.lean
+328dfade1609c0221e889fe5046a89392372c7a292093a7c3ea740e6c7db26eb  Hessian/TraceCollar.lean
+0f85f908f92aeebfece3395eb881b7250725315e5390bc8e99ab044525a5a8a4  Hessian/Transport.lean
+aa8b8e9fea3a3a61826f3f4dd87107ce03e133714abece390dafef1025c0f025  Hessian/Truncation.lean
+fc1af12f440fbac2c3d40c3c333cb6b2e308cecee71473ca742462a0500c85bc  Hessian/UnitBarrier.lean
+ba26b7f51d279376657f9e7d2fff3792302dd730593615a1dec11e4c2e59514f  Hessian/UnitBarrierBound.lean
+d8d341c9e649142de6e6a74a78052e81837a20cd2653e957c3ae9ba3fa0460b0  Hessian/UnitBarrierShift.lean
+ca304a079e0c8a66b100e5aec944fa431a6d01254e41613c09963fc738ae400c  Hessian/UnitBounds.lean
+bc24503d7348ee0c146ede1ebfe2adb9ede965bcc73c1597654e41cd3abd32c3  Hessian/UnitClassical.lean
+5f5bcb124f70689392befe3faaeb11170cb13067134efb3104c5bbd26dd9b538  Hessian/UnitContact.lean
+2ab2d05ec45422a3e2049160f8fc1e490f3a9bff00cb1594f8234b433c0c0fd1  Hessian/UnitDirichlet.lean
+d8270e29d0ee0e4f9fd81092e5c577e1da4b543d4f83ebd502fb2fc012b85a3c  Hessian/UnitPaste.lean
+1a3b9e6796a3579c97c27fdf4f9fc69aadcdecbc34b1c19bfd77d46a0bec8c8f  Hessian/UnitPerron.lean
+8c41196e521f5d5aa5ae605e09a0b17998e00a65a7d9a03945b4dc4b401fbc94  Hessian/UnitProjection.lean
+155fc1c0924d12a8018a5339a769c497ff641f65a36d5a7f4f662e60794d7e48  Hessian/UnitProjectionMap.lean
+b16df2b335d8ef68c25aba563590134dc01ba7738cdae3ddfb8e970dbd0f5a44  Hessian/UnitProjectionRatio.lean
+25e3c0d11fed77bace6ab89020d6111c27abb285b20f07b228cfaa084bcbc698  Hessian/UnitQuadratic.lean
+bc95ac606ad61d57c140cc77cbe5ba9118f004716cb483dcd16cf60753a1070b  Hessian/UnitStable.lean
+6c7763f59cd5e9476da0fcba7fc0aed41f16422f4355917e224a67ff1cd8b107  Hessian/UnitSuper.lean
+11b6402bf7f07e219834464557c392ecaa346e29fcaf2f110d3a48d572a641a0  Hessian/UnitTest.lean
+25334cb4fb2ea73b0e8fe3c1e48daba0cc6b4fa7b611a4fb49ae82dc249dbc5b  Hessian/UnitTranslate.lean
+f23c0ac7335b05c708e687a7156f47543cc669b421c480d61b130a62b13cd367  Hessian/Verified.lean
+51707b3afd60ade5bc52d36f34f0c97c8f02909122d14613ac7d229867cc793b  Hessian/Window.lean
+7e6ee5251f253b090d00e9478f6a991a31f05517b655467159a5b9df15e119b0  Hessian/WindowChart.lean
+2d1daa61f04e356b943a385d29277dcb21b2f73a5e46f1ac626a833f8cc3b49c  Hessian/WindowClosure.lean
+de5b2f9d543dd452b47b8453b1892f6da805adb61b326c80f7d152c06c84b3ff  Hessian/WindowCompact.lean
+fcafa2a5a84d86f30fe054e1de3db78842fa1d03af4514ca2bc6bf1a1e2a8f09  Hessian/WindowError.lean
+f970bc2e468c87e768f5acfd72974aa250468905d7e8a60ee9e000e2bb5ed319  Hessian/WindowLp.lean
+a82bbcc17aeeda54f0ac75f3df5e068ccb84306836b0acc2fb666dfa63995970  Hessian/WindowMeans.lean
+5029e66c4d66234f49e5cb432b14ce9be8e93a00e6b9510fa6689c4633baf9c5  Hessian/WindowRelaxed.lean
+506405c5dbf8643cf10cfbbcb02f652d095b676033948320b6cf6dec2f6c32fc  Hessian/WindowScale.lean
+492ca522e5bb96d84de04f38705f0934cf53a394b8b4c955742ea4bcd254e589  Hessian/WindowSelect.lean
+6f5e48abd925f7665bad8641e2c2d1bf6cbe706e9f3ce7fedceeb0b9f1a35a92  Hessian/WindowSubmean.lean
+04fe02c7a8a33321255571f3683dd387d4566cd940c7c70fc59b3aae1c5130bd  Hessian/WindowTest.lean
+a1a189128ae59e21a1749f78bd167ae9697ec121642a25c4b2ce774100723fe4  Hessian/WindowTheory.lean
+424e186988bc1bcf3ef8af772390cd42e27021ccbcf5634963343c1c968de690  Hessian/WindowTransfer.lean
+e4ef56c2aa85e3d7f0cb743f62043ab708eb1c71c1aa4a6a241ff6ee14e250a3  Hessian/WindowUpper.lean
+b67eed5a4937ff3bcaebed81ee212833a2078dbe9f9c6e985a4bdd6c7a2b32be  Hessian/WindowVague.lean
+6903bd68e30f047d592642e118394cfff7ee7b50a165cce2dc05d749d1fec7f6  Hessian/Zoom.lean
+4bb39d8ba8f1f7beb00973e53145b9b659b6bf84570ce2ccc98503a89faf711b  Hessian.lean
+caf320fa514082343208cb8702f7c887e45545216c399630a2d715e7e5e9a9f8  SectionFive.lean
+8274469b22051e9c4210014c29aef1e2c02491e5a567e58b87311cf353b36d20  Stability.lean
+2ab257563ee97b3d0683f68bf053665bd69e92cfe2332ce47f9b5b896e97c615  StabilityClosure.lean
+72b3de7dfc8026b88f646d0a4b84b00f0264e3c784e430dd0958d83ffcbddfe3  StabilityClosureLimit.lean
+a8c980b7b7a7e86385ee747f3515c61f1d964c2d162ae3adc4190cb94d240f24  StabilityClosureTest.lean
+b4f3bf3a5f58525eb5d480368a68fdacb6ed782bebe96450959d1b9e60d4015d  StabilityCompact.lean
+82540c62e1e3847f16fb0ce4ebd4ab96cda24384bcc05bd21d62953324f3828f  StabilityInterior.lean
+9ea74b92dd509fffa057ea19b07df5311a6b27144ddb21f3619f789aaa768fd3  StabilityLimit.lean
+6dff5c5085d101428817947f684acd7db3264f030065e7206d59645459bd5fe4  StabilityLinear.lean
+731812929976730a3cc1737fac2ef9144293c363e1a7d3e81fcdbf68335ec246  StabilityLinearField.lean
+126eecf6a8d83077a04d198f81a9bcacb0c57d2154c5ad47b0e3ca80b41506a7  StabilityLinearPair.lean
+084a2e38adb3e396eb2fc2314b11affcfd16c7884cdd7496b9573f06db698159  StabilityLinearPoint.lean
+cc0131af0b3f38971aea9088f5aecf274f77c9c68be14d7bfbc433ba3416b76c  StabilityLinearSmooth.lean
+3e5becc734b2d52c74ff106e862e047169d2d5c991f89ac3c5fc991241b2b29d  StabilityRadial.lean
+62490ad6b1b926ffcc0ded8ba6fe7f769faba20d61817b392038cd51821bd478  StabilityTail.lean
+PASS  Fresh build and kernel replay of 15 application modules and both dependency audits.
+This checks stability for limits of bounded-mass sequences. Existence for arbitrary data is separate.

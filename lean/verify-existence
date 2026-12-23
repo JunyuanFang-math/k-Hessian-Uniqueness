@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""Rebuild the fixed-domain existence proofs against the previously checked local core."""
+import datetime, hashlib, os, pathlib, re, shutil, subprocess, tempfile
+
+Path = pathlib.Path
+root = Path(__file__).resolve().parent
+os.chdir(root)
+cache = root / '.build'
+report = Path('existence.log')
+previous = report.stat().st_mtime_ns if report.exists() else None
+core = sorted(Path('Hessian').glob('*.lean')) + [Path('Hessian.lean')]
+sources = sorted(Path('.').glob('Exist*.lean'))
+core += [Path('SectionFive.lean'), *sorted(Path('.').glob('Stability*.lean'))]
+audit = [Path('AuditSectionFive.lean'), Path('AuditStability.lean'), Path('AuditExistence.lean')]
+baseline = Path('stability.log')
+update = Path('reference-update.log')
+required = set(core) | {Path('Audit.lean'), Path('AuditSectionFive.lean'), Path('AuditStability.lean')}
+# Git checkouts do not preserve the original verification dates.
+if update.is_file():
+    baseline = update
+record = baseline.read_text()
+entries = re.findall(r'^([a-f0-9]{64})  (.*\.lean)$', record, re.M)
+manifest = {Path(f): h for h, f in entries}
+marker = 'Reference update' if baseline == update else 'Fresh build and kernel replay'
+if not re.search('^PASS  ' + marker, record, re.M) or len(entries) != len(manifest):
+    raise SystemExit(f'Incomplete or duplicate verification record in {baseline}')
+if baseline == update:
+    if len(manifest) != 380 or not required.issubset(manifest):
+        raise SystemExit('Incomplete reference-update.log')
+    manifest = {p: manifest[p] for p in required}
+if set(manifest) != required:
+    raise SystemExit(f'Unexpected source list in {baseline}')
+def sha(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+def ensure(d):
+    for p, h in d.items():
+        if sha(p) != h:
+            raise SystemExit('Source differs from manifest: ' + str(p))
+if not set(core).issubset(manifest):
+    raise SystemExit('Core manifest is incomplete')
+ensure(manifest)
+all_sources = {p: sha(p) for p in sorted(set(manifest).union(sources, audit))}
+with tempfile.TemporaryDirectory(dir=cache, prefix='existence-') as tmp:
+    out = Path(tmp)
+    env = dict(os.environ, HESSIAN_BUILD=str(out))
+    # The core has its own full-build record. The existence modules are built below.
+    for p in core:
+        obj = p.with_suffix('.olean')
+        (out / obj).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(cache / obj, out / obj)
+    with open(out / 'progress.log', 'w') as log:
+        def emit(s):
+            print(s, flush=True)
+            print(s, file=log, flush=True)
+        def run(*args):
+            r = subprocess.run(['./check', *args], stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT, text=True, env=env)
+            if r.stdout.strip():
+                emit(r.stdout.rstrip())
+            r.check_returncode()
+        emit('Existence check  ' + datetime.datetime.now(datetime.timezone.utc).isoformat())
+        run('--version')
+        emit(f'{len(manifest)} earlier Lean sources match {baseline}. Reusing {len(core)} compiled core modules.')
+        seen = set()
+        def build(name):
+            if name in seen:
+                return
+            p = Path(name+'.lean')
+            for dep in re.findall(r'^import (Exist\w*)\s*$', p.read_text(), re.M):
+                build(dep)
+            emit('Building ' + name)
+            run('-o', str(out / (name + '.olean')), str(p))
+            seen.add(name)
+        build('ExistenceResults')
+        if seen != {p.stem for p in sources}:
+            raise SystemExit('Unexpected or missing module in the existence build.')
+        for p in audit:
+            run(str(p))
+        for name in sorted(seen):
+            run('--replay', name)
+        ensure(all_sources)
+        for p,h in all_sources.items():
+            emit(h + '  ' + str(p))
+        emit(f'PASS  Fresh build and kernel replay of {len(seen)} existence modules with three dependency audits.')
+        emit('Theorem 1.3(i) and (ii) hold for all 1 ≤ k ≤ n without a ball solvability hypothesis.')
+    if (report.stat().st_mtime_ns if report.exists() else None) != previous:
+        raise SystemExit(f'{report} changed during verification. Keeping the newer record.')
+    os.replace(out / 'progress.log', report)

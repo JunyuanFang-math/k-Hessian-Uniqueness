@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Offline rebuild, axiom audit and Lean kernel replay of all local modules."""
+import os, shutil, sys, pathlib, subprocess, hashlib, re, tempfile, datetime
+root = pathlib.Path(__file__).resolve().parent
+os.chdir(root)
+(root / '.build').mkdir(exist_ok=True)
+sources = sorted(pathlib.Path('Hessian').glob('*.lean')) + [pathlib.Path('Hessian.lean')]
+applications = [*sorted(pathlib.Path('.').glob('SectionFive*.lean')),
+                *sorted(pathlib.Path('.').glob('Stability*.lean')),
+                *sorted(pathlib.Path('.').glob('Exist*.lean'))]
+def module(p):
+    return '.'.join(p.with_suffix('').parts)
+def digest(p):
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+def dependencies(p):
+    return re.findall(r'^import (Hessian(?:\.\w+)*|SectionFive\w*|Stability\w*|Exist\w*)\s*$', p.read_text(), re.M)
+def emit(line):
+    print(line, flush=True)
+    print(line, file=log, flush=True)
+def run(*args):
+    p = subprocess.run(['./check', *args], stdout=subprocess.PIPE,
+                       stderr=subprocess.STDOUT, text=True, env=env)
+    if p.stdout.strip():
+        emit(p.stdout.rstrip())
+    if p.returncode:
+        emit(f'Failure in {args} with status {p.returncode}')
+        sys.exit(1)
+with tempfile.TemporaryDirectory(prefix='verify-',dir=root/'.build') as temp, open('.build/progress.log','w') as log:
+    env = dict(os.environ, HESSIAN_BUILD=temp)
+    emit('Offline Lean verification  ' + datetime.datetime.now(datetime.timezone.utc).isoformat())
+    run('--version')
+    audits = [pathlib.Path('Audit.lean'), pathlib.Path('AuditSectionFive.lean'),
+              pathlib.Path('AuditStability.lean'), pathlib.Path('AuditExistence.lean'),
+              pathlib.Path('AuditTruncations.lean')]
+    manifest = {p:digest(p) for p in [*sources, *applications, *audits]}
+    byname = {module(p):p for p in sources}
+    done = set()
+    def build(name):
+        if name in done:
+            return
+        p = byname[name]
+        for dep in dependencies(p):
+            build(dep)
+        emit('Building ' + name)
+        run('-o', str(pathlib.Path(temp)/p.with_suffix('.olean')), str(p))
+        done.add(name)
+    build('Hessian')
+    if done != set(byname):
+        raise SystemExit('Some local sources are not imported by Hessian.lean')
+    run('Audit.lean')
+    byname.update({module(p):p for p in applications})
+    build('ExistenceResults')
+    for name in dependencies(pathlib.Path('AuditTruncations.lean')):
+        build(name)
+    if done != set(byname):
+        raise SystemExit('Some application modules are missing from the audited imports.')
+    for audit in audits[1:]:
+        run(str(audit))
+    for name in sorted(done):
+        if name != 'Hessian':
+            run('--replay',name)
+    for p, old in manifest.items():
+        if digest(p) != old:
+            raise SystemExit('Changed during verification: ' + str(p))
+        emit(old+'  '+str(p))
+    # Cache only the objects from the completed build for the focused checks.
+    for artifact in pathlib.Path(temp).rglob('*.olean'):
+        target = root / '.build' / artifact.relative_to(temp)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(artifact, target)
+    emit('PASS  Fresh build, axiom audit and kernel replay for every local proof module.')
+    emit('The PDE theorems have explicit hypotheses. See README.md for outstanding proof obligations.')
+    log.flush()
+    os.replace('.build/progress.log','verification.log')
