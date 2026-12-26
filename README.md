@@ -1,6 +1,13 @@
-# Uniqueness for the real k-Hessian equation with measure data
+# Uniqueness for the k-Hessian equation with measure data
 
-**Start with [Verification.txt](lean/Verification.txt)** for a summary of the Lean checks. [Statements.txt](lean/Statements.txt) gives the hypotheses, conclusions and axiom dependencies of the main results in manuscript order.
+**Junyuan Fang and Nguyen Cong Phuc**<br>
+Department of Mathematics, Louisiana State University
+
+This repository contains the Lean 4 formalization of the main results of our paper *Uniqueness for the k-Hessian equation with measure data*.
+
+**Theorems 1.1, 1.2 and 1.4 have been formally verified in Lean for all $1 \leq k \leq n$.** All five verification audits have passed. The proofs of these results depend only on the standard Lean axioms.
+
+For a summary of the verification, see [Verification.txt](lean/Verification.txt). For the precise mathematical statements and their hypotheses as printed by Lean, see [Statements.txt](lean/Statements.txt).
 
 The [verification plan](lean/PLAN.md) matches each result with its Lean declaration and explains where the proofs differ. The [proof guide](lean/README.md) describes the modules and their dependencies.
 
@@ -8,14 +15,14 @@ The [verification plan](lean/PLAN.md) matches each result with its Lean declarat
 
 The table follows the current manuscript. Each statement links to its original declaration. The aliases in the last column belong to the namespace `Hessian.Verified.Paper`.
 
-| Manuscript | Lean statement | Current alias |
-|---|---|---|
-| Theorem 1.1, p. 2 | [Comparison](lean/Hessian/MaximumAll.lean#L42) and [uniqueness for prescribed boundary values](lean/Hessian/MaximumAll.lean#L50) | [theorem_1_1](lean/Hessian/MaximumAll.lean#L76) and [unique_trace](lean/Hessian/MaximumAll.lean#L77) |
-| Theorem 1.2, p. 2 | [Maximum inequality (1.3)](lean/Hessian/MaximumAll.lean#L29) | [theorem_1_2](lean/Hessian/MaximumAll.lean#L78) |
-| Definition 1.3, p. 3 | [Weak zero boundary data (1.4)](lean/Hessian/Model.lean#L151) | Defined as `Hessian.BoundaryClass` |
-| Theorem 1.4(i), p. 3 | [Stability under (1.5)](lean/Stability.lean#L92) | [stability_1_4](lean/Stability.lean#L129) |
-| Theorem 1.4(ii), p. 3 | [Existence and uniqueness](lean/ExistDirect.lean#L32) | [theorem_1_4_ii](lean/ExistDirect.lean#L38) |
-| Theorem 1.4, p. 3 | [Both parts together](lean/ExistenceResults.lean#L52) | [theorem_1_4](lean/ExistenceResults.lean#L68) |
+| Manuscript | Verification status | Lean statement | Current alias |
+|---|---|---|---|
+| Theorem 1.1, p. 2 | **Verified** | [Comparison](lean/Hessian/MaximumAll.lean#L42) and [uniqueness for prescribed boundary values](lean/Hessian/MaximumAll.lean#L50) | [theorem_1_1](lean/Hessian/MaximumAll.lean#L76) and [unique_trace](lean/Hessian/MaximumAll.lean#L77) |
+| Theorem 1.2, p. 2 | **Verified** | [Maximum inequality (1.3)](lean/Hessian/MaximumAll.lean#L29) | [theorem_1_2](lean/Hessian/MaximumAll.lean#L78) |
+| Definition 1.3, p. 3 | **Defined** | [Weak zero boundary data (1.4)](lean/Hessian/Model.lean#L151) | `Hessian.BoundaryClass` |
+| Theorem 1.4(i), p. 3 | **Verified** | [Stability under (1.5)](lean/Stability.lean#L92) | [stability_1_4](lean/Stability.lean#L129) |
+| Theorem 1.4(ii), p. 3 | **Verified** | [Existence and uniqueness](lean/ExistDirect.lean#L32) | [theorem_1_4_ii](lean/ExistDirect.lean#L38) |
+| Theorem 1.4, p. 3 | **Verified** | [Both parts together](lean/ExistenceResults.lean#L52) | [theorem_1_4](lean/ExistenceResults.lean#L68) |
 
 The original names remain available. In particular, `Hessian.Verified.theorem_1_1` proves the maximum inequality in Theorem 1.2, while `Hessian.Verified.corollary_1_2` proves comparison in Theorem 1.1.
 
