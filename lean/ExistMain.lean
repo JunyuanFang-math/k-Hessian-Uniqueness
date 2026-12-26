@@ -2,7 +2,7 @@ import ExistSmooth
 import ExistBall
 import ExistLocal
 
-/-! Theorem 1.3(ii) from the smooth Dirichlet theorem on balls. -/
+/-! Theorem 1.4(ii) from the smooth Dirichlet theorem on balls. -/
 open MeasureTheory Set Filter Topology
 noncomputable section
 namespace Hessian.Verified

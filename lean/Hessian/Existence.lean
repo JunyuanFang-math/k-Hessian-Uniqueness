@@ -6,7 +6,7 @@ noncomputable section
 namespace Hessian
 variable {n k : ℕ} {Ω : Set (Point n)} {M : FieldOn Ω → Measure Ω} {u v : FieldOn Ω}
 
-/-- The barrier (j+1)ζ in (5.3). -/
+/-- The barrier (j+1)ζ used in Remark 5.2 for (5.3) and (5.4). -/
 def barrier (r : Ω → ℝ) (j : ℕ) : FieldOn Ω :=
   liftField (fun x => (j+1 : ℝ) * r x)
 
@@ -261,7 +261,7 @@ theorem ExhaustionData.clip_mass (D : ExhaustionData k Ω M μ)
     _ ≤ r y := hmax (subset_closure hx)
     _ ≤ D.f i x := hcollar x hx hnx
 
-/-- The existence part of Theorem 1.3, conditional on the classical
+/-- The existence part of Theorem 1.4, conditional on the classical
 domain-exhaustion data and the stated calculus. -/
 theorem existence (C : Calculus k Ω M) (hΩ : Hyperconvex k Ω) (hμ : Radon μ)
     (D : ExhaustionData k Ω M μ) : ∃ u, BoundaryClass k M u ∧ M u = μ := by

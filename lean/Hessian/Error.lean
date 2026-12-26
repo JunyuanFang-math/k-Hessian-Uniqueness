@@ -84,12 +84,12 @@ theorem scaled_hermitian (A : Matrix ι ι ℝ) (p : ι → ℝ) (z : ℝ) (j : 
 /-- d = n - j as a real number. -/
 noncomputable def gap (ι : Type*) [Fintype ι] (j : ℕ) : ℝ := (Fintype.card ι : ℝ) - j
 
-/-- The error in (3.12) divided by n − j for the radial comparison. -/
+/-- The error in (3.13) divided by n − j for the radial comparison. -/
 noncomputable def error [Nonempty ι] (A : Matrix ι ι ℝ) (p : ι → ℝ) (z : ℝ) (j : ℕ) : ℝ :=
   max (largestEigenvalue (scaled_hermitian A p z j) - (scaled A p z j).trace / gap ι j) 0 /
     gap ι j
 
-/-- The unscaled mixed gradient density in (3.17). -/
+/-- The unscaled mixed gradient density in (3.18). -/
 noncomputable def weight (A : Matrix ι ι ℝ) (p : ι → ℝ) (k : ℕ) :=
   (p ⬝ᵥ p) * (sigma A k + sigma A (k+1))
 
@@ -100,7 +100,7 @@ theorem gap_ge_one {j : ℕ} (hj : j < Fintype.card ι) :
   rw [le_sub_iff_add_le, add_comm]
   exact_mod_cast hj
 
-/-- The trace identity in (3.13), with j = k + 1. -/
+/-- The trace identity in (3.14), with j = k + 1. -/
 theorem scaled_trace {A : Matrix (Unit ⊕ ι) (Unit ⊕ ι) ℝ} (hs : Aᵀ = A)
     (p : Unit ⊕ ι → ℝ) (z : ℝ) (k : ℕ) :
     (scaled A p z (k+1)).trace = gap (Unit ⊕ ι) (k+1) * energy A p z k := by
@@ -210,7 +210,7 @@ variable {X : Type*} [MeasurableSpace X] {μ : Measure X}
 
 /-- ProductBound for the spectral part of a descent step.
 The required analytic inputs are a uniform integral bound on the energy,
-the mixed gradient bound of (3.17), and measurability of the error. -/
+the mixed gradient bound of (3.18), and measurability of the error. -/
 theorem spectralProductBound
     (A : ℕ → X → Matrix (Unit ⊕ ι) (Unit ⊕ ι) ℝ) (p : ℕ → X → Unit ⊕ ι → ℝ)
     (Z : ℕ → X → ℝ) (k : ℕ) (hk : k+1 < Fintype.card ι)
@@ -355,7 +355,7 @@ theorem continuous_weight {A : X → Matrix ι ι ℝ} {p : X → ι → ℝ}
 
 /-- The spectral hypothesis of integralDescent for continuous data on a
 nonempty compact set. The two bounds ha and hb are on the energy
-integral and the mixed gradients of (3.17). -/
+integral and the mixed gradients of (3.18). -/
 theorem spectral_compact [T2Space X]
     (A : ℕ → X → Matrix (Unit ⊕ ι) (Unit ⊕ ι) ℝ) (p : ℕ → X → Unit ⊕ ι → ℝ)
     (Z : ℕ → X → ℝ) (k : ℕ) (hk : k+1 < Fintype.card ι)

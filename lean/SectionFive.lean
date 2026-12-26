@@ -1,6 +1,6 @@
 import Hessian
 
-/-! Applications of the complete maximum inequality to (1.3).
+/-! Applications of the complete maximum inequality to (1.4).
 This file uses the constructed Hessian measure for all 1 ≤ k ≤ n.
 The order of the total masses and the capacity inequality are both
 specialized to the manuscript's class. -/
@@ -19,7 +19,7 @@ theorem lemma_5_1 (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
   obtain ⟨L,W⟩ := local_laws hk hkn ho.1
   exact Boundary.order (L.calculus ho.1) ho hk W hu ((paperPhi_iff hk hkn ho.1).mp hv) huv hv0
 
-/-- Apply Corollary 1.2 to the approximants in (1.3), then pass to
+/-- Apply Theorem 1.1 to the approximants in (1.4), then pass to
 the limit by local L¹ convergence and pointwise recovery. -/
 theorem boundary_nonpositive (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
     (hu : BoundaryClass k (hessianMeasure k) u) : u ≤ 0 := by
@@ -51,7 +51,7 @@ theorem boundary_nonpositive (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k 
   exact (EReal.coe_toReal (ha.noTop x) hfin).symm.le.trans
     (EReal.coe_nonpos.mpr (ENNReal.ofReal_eq_zero.mp hx))
 
-/-- Proposition 5.2, estimate (5.5). Measure subtraction denotes the
+/-- Proposition 5.3, estimate (5.6). Measure subtraction denotes the
 positive part. Only the measure of v needs to be finite. -/
 theorem proposition_5_2 (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
     (hu : PaperPhi k u) (hu0 : u ≤ 0) (hv : BoundaryClass k (hessianMeasure k) v)
@@ -96,7 +96,7 @@ theorem proposition_5_2 (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
   exact (ENNReal.le_sub_of_add_le_left (measure_ne_top ν univ) total).trans
     (mass_defect (hessianMeasure k v) (hessianMeasure k u))
 
-/-- The last assertion of Proposition 5.2 follows from (5.5). -/
+/-- The last assertion of Proposition 5.3 follows from (5.6). -/
 theorem comparison_5_2 (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
     (hu : PaperPhi k u) (hu0 : u ≤ 0) (hv : BoundaryClass k (hessianMeasure k) v)
     (order : hessianMeasure k v ≤ hessianMeasure k u) : u ≤ v := by
@@ -119,7 +119,7 @@ theorem comparison_5_2 (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
   intro x hx
   exact mem_iUnion.mpr (shift_exists (h.noTop x) (lt_of_not_ge hx))
 
-/-- Theorem 1.3, uniqueness by two applications of Proposition 5.2. -/
+/-- Theorem 1.4, uniqueness by two applications of Proposition 5.3. -/
 theorem unique_via_capacity (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
     (hu : BoundaryClass k (hessianMeasure k) u) (hv : BoundaryClass k (hessianMeasure k) v)
     (he : hessianMeasure k u = hessianMeasure k v) : u = v :=

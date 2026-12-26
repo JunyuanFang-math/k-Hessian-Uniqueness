@@ -2,8 +2,8 @@ import SectionFiveBounds
 import SectionFiveNarrow
 import SectionFiveParts
 
-/-! Proposition 5.3 for the concrete Hessian measure. The arguments in
-Hessian.Equivalence apply with the pole estimate (5.8) for all 1 ≤ k ≤ n.
+/-! Proposition 5.4 for the concrete Hessian measure. The arguments in
+Hessian.Equivalence apply with the pole estimate (5.10) for all 1 ≤ k ≤ n.
 We construct the decomposition and use bounded continuous test functions
 for the convergence of the family of level measures. -/
 open MeasureTheory Filter Set
@@ -14,8 +14,8 @@ variable {n k : ℕ} {Ω : Set (Point n)} {u : FieldOn Ω} {d s : Measure Ω}
 variable (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
 include hk hkn ho
 
-/-- The solution determines the level measures in (5.10). Both identities
-in (5.11) hold, the second for any measure satisfying the level equation. -/
+/-- The solution determines the level measures in (5.12). Both identities
+in (5.13) hold, the second for any measure satisfying the level equation. -/
 private theorem truncations_of_solution [IsFiniteMeasure d] [IsFiniteMeasure s]
     (dec : Decomposes k (hessianMeasure k) d s)
     (h : BoundaryClass k (hessianMeasure k) u) (eqn : hessianMeasure k u = d + s) :
@@ -101,8 +101,8 @@ private theorem solution_of_truncations [IsFiniteMeasure d] [IsFiniteMeasure s]
   exact ⟨mem, (C.continuity (fun i => cut_phi N hu (t i)) hu hl).unique
     weak (C.graph hu).radon rad⟩
 
-/-- Proposition 5.3. The pair d,s is the unique decomposition (5.9) of μ.
-The two conditions are equivalent, and either implies both identities (5.11). -/
+/-- Proposition 5.4. The pair d,s is the unique decomposition (5.11) of μ.
+The two conditions are equivalent, and either implies both identities (5.13). -/
 theorem proposition_5_3 (hu : PaperPhi k u) (hu0 : u ≤ 0)
     (μ : Measure Ω) [IsFiniteMeasure μ] :
     ∃ d s : Measure Ω, μ = d + s ∧ BorelDecomposes k (hessianMeasure k) d s ∧

@@ -1,6 +1,6 @@
 import ExistenceResults
 
-/-! The strong maximum principle used in the converse of Corollary 5.4.
+/-! The strong maximum principle used in the converse of Corollary 5.5.
 At a zero of u, every smooth decreasing approximant has nonnegative
 average on a fixed interior ball. Its positive part tends to zero there,
 while its negative part increases. Thus all the approximants are

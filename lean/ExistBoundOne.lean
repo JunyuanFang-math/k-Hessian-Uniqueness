@@ -1,6 +1,6 @@
 import Stability
 
-/-! The linear case of (5.6). The translated quadratic and the scaling
+/-! The linear case of (5.7). The translated quadratic and the scaling
 of the two fields keep the constant explicit in the argument of
 StabilityLinearSmooth and StabilityLinearField. -/
 open MeasureTheory Filter Topology Set
@@ -182,7 +182,7 @@ end Hessian.Verified.BoundOne
 
 namespace Hessian.Verified
 
-/-- The bound in (5.6) at k = 1 for an arbitrary containing ball. -/
+/-- The bound in (5.7) at k = 1 for an arbitrary containing ball. -/
 theorem bound_one {n : ℕ} {Ω : Set (Point n)} (hn : 1 ≤ n) (ho : Hyperconvex 1 Ω)
     (v : FieldOn Ω) (hv : BoundaryClass 1 (hessianMeasure 1) v)
     (a : Point n) (d : ℝ) (hd : 0 < d) (ha : ∀ x : Ω, Quadratic.normSq (x.val - a) ≤ d^2) :

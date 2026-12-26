@@ -124,6 +124,10 @@ open Hessian.Verified
 #print axioms one_unit
 #check smooth_dirichlet
 #print axioms smooth_dirichlet
+#check Paper.theorem_1_4_ii
+#print axioms Paper.theorem_1_4_ii
+#check Paper.theorem_1_4
+#print axioms Paper.theorem_1_4
 #check theorem_1_3_ii
 #print axioms theorem_1_3_ii
 #check theorem_1_3

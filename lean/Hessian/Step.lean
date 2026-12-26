@@ -100,8 +100,8 @@ theorem radial {i : ℕ} (hi : i < Fintype.card ι)
     rw [← gap_eq hi]
     exact radial_upper (closure_symmetric (hc m x)) (T.p m x) w (T.Z m x) i hi hw
 
-/-- Inputs for one step. The uniform bounds are (3.19), local masses
-from (2.5), and (3.17) for the two relevant orders if j ≥ 2. -/
+/-- Inputs for one step. The uniform bounds are (3.20), local masses
+from (2.5), and (3.18) for the two relevant orders if j ≥ 2. -/
 structure Bounds (i : ℕ) : Prop where
   dim : i < Fintype.card ι
   cone_mem : ∀ m x, T.A m x ∈ closure {M | cone (i+2) M}
@@ -148,7 +148,7 @@ theorem inputs {i : ℕ} (b : T.Bounds i) :
       ProductBound 1 (volume.restrict (closedBall 0 R)) S (T.E (i+1)) g :=
   ⟨_, _, T.radial b.dim b.cone_mem b.smooth b.growth, fun _ hR => T.products b hR⟩
 
-/-- Lemma 3.4 on every ball, assuming (3.14) and the inputs above. -/
+/-- Lemma 3.4 on every ball, assuming (3.15) and the inputs above. -/
 theorem lower_decay {i : ℕ} (b : T.Bounds i)
     (hlow : ∀ R > 0, ∀ L ≥ (1 : ℝ), Tendsto (fun m =>
        ∫ x in {x | -L ≤ T.Z m x}, T.E (i+1) m x ∂(volume.restrict (closedBall 0 R)))

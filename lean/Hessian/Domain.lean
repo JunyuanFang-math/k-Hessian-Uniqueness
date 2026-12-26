@@ -257,7 +257,7 @@ theorem construct : PoleConstruction k Ω M := by
   exact ⟨_,_,hx.1,hx.2.1,hx.2.2⟩
 
 include J C hu hv hΩ hk a b in
-/-- Theorem 1.1, without a tangent or proportionality hypothesis. -/
+/-- Theorem 1.2, without a tangent or proportionality hypothesis. -/
 theorem maximum : ν ≤ M (u ⊔ v) :=
   Hessian.maximum C (construct hk J C hΩ) hu hv a b
 

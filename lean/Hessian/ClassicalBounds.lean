@@ -393,7 +393,7 @@ theorem mix_int (h : Estimates ι k) (l m : ℕ) (R : ℝ) :
   ((((P.T h).cp m).dotProduct ((P.T h).cp m)).mul
     ((P.gz h m).cF l)).continuousOn.integrableOn_compact (isCompact_closedBall _ _)
 
-/-- Mixed estimate (3.17). The two applications of TW2 are to U+Z and Z, with Z denoting W in the manuscript. -/
+/-- Mixed estimate (3.18). The two applications of TW2 are to U+Z and Z, with Z denoting W in the manuscript. -/
 theorem mixed (h : Estimates ι k) (l : ℕ) (hl : l+2 ≤ k) {R : ℝ} (hr : 0 < R) :
     ∃ C : ℝ, ∀ m, (∫ x in closedBall 0 R, P.mixF h l m x) ≤ C := by
   obtain ⟨C,hC,hW⟩ := h.weighted l hl
@@ -443,7 +443,7 @@ theorem energy_dom (h : Estimates ι k) (j : ℕ) (hj : j+1 ≤ k) (m : ℕ)
   exact integral_mono ((P.energy_int h j m hK).const_mul _)
     (((P.gw h m).cF _).continuousOn.integrableOn_compact hK) (P.top h m j hj)
 
-/-- The upper growth (3.19) is uniform in the approximation index. -/
+/-- The upper growth (3.20) is uniform in the approximation index. -/
 theorem growth (h : Estimates ι k) (i : ℕ) (hi : i+1 ≤ k) :
     ∃ C : ℝ, ∀ m R, 1 ≤ R →
       mass volume (closedBall 0) ((P.T h).E i) m R ≤ C * R ^ (N - 2*(i+1)) := by

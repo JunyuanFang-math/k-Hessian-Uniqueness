@@ -37,7 +37,7 @@ run_cmd do
   for banned in [`Hessian.Reg.ClassicalBall, `Hessian.Reg.Perron.Regular,
       `Hessian.Verified.unique_all, `Hessian.Verified.weak_order_from_max] do
     if reached.contains banned then throwError "unexpected dependency {banned}"
-  logInfo "The second uniqueness proof uses (5.5), including the quadratic capacity test."
+  logInfo "The second uniqueness proof uses (5.6), including the quadratic capacity test."
 
 #check Hessian.Verified.lemma_5_1
 #print axioms Hessian.Verified.lemma_5_1

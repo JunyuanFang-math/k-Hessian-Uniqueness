@@ -56,6 +56,8 @@ run_cmd do
 #check Hessian.Verified.smooth_local_compactness
 #check Hessian.Verified.local_compactness
 #check Hessian.Verified.boundary_compactness
+#check Hessian.Verified.Paper.stability_1_4
+#print axioms Hessian.Verified.Paper.stability_1_4
 #check Hessian.Verified.stability_1_3
 #print axioms Hessian.Verified.stability_1_3
 #check Hessian.Verified.stability_all

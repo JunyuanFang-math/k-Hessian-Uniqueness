@@ -1,6 +1,6 @@
 import ExistenceResults
 
-/-! The decomposition (5.9) into diffuse and singular parts. A countable
+/-! The decomposition (5.11) into diffuse and singular parts. A countable
 union of Borel sets of zero capacity attains the supremum of their masses. -/
 open MeasureTheory Filter Set
 open scoped ENNReal Topology
@@ -9,7 +9,7 @@ namespace Hessian.Verified
 variable {n k : ℕ} {Ω : Set (Point n)} {M : FieldOn Ω → Measure Ω}
   {d s d' s' : Measure Ω}
 
-/-- The two conditions on Borel sets in (5.9). -/
+/-- The two conditions on Borel sets in (5.11). -/
 structure BorelDecomposes (k : ℕ) (M : FieldOn Ω → Measure Ω) (d s : Measure Ω) : Prop where
   diffuse : ∀ E, MeasurableSet E → cap k M E = 0 → d E = 0
   singular : ∃ S, MeasurableSet S ∧ cap k M S = 0 ∧ s Sᶜ = 0
@@ -77,8 +77,8 @@ theorem parts_unique (h : BorelDecomposes k M d s) (h' : BorelDecomposes k M d' 
   exact ⟨a.1.symm.trans b.1, a.2.symm.trans b.2⟩
 
 /-- The auxiliary truncation lemmas use diffuseness on arbitrary sets.
-Solve for the diffuse part by Theorem 1.3(ii). The pole set is Borel and
-has zero capacity by (5.8). Elsewhere the Hessian measures of the bounded
+Solve for the diffuse part by Theorem 1.4(ii). The pole set is Borel and
+has zero capacity by (5.10). Elsewhere the Hessian measures of the bounded
 truncations control even the outer measure of a set of zero capacity. -/
 theorem BorelDecomposes.toDecomposes [IsFiniteMeasure d]
     (h : BorelDecomposes k (hessianMeasure k) d s)

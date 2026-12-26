@@ -494,7 +494,7 @@ run_cmd do
 #print axioms Hessian.Reg.rigidity
 
 
--- Hessian measures II [12] on the ball and the direct proof in Section 4.
+-- Hessian measures II [46] on the ball and the direct proof in Section 4.
 #print Hessian.Reg.ClassicalBall
 #print Hessian.Reg.Perron.Solution
 #check Hessian.Reg.Perron.dirichlet
@@ -538,6 +538,13 @@ run_cmd do
 #print axioms Hessian.Verified.maximum_large
 #check Hessian.Verified.maximum_endpoints
 #print axioms Hessian.Verified.maximum_endpoints
+-- Current paper numbering, followed by the original declarations.
+#check Hessian.Verified.Paper.theorem_1_1
+#print axioms Hessian.Verified.Paper.theorem_1_1
+#check Hessian.Verified.Paper.unique_trace
+#print axioms Hessian.Verified.Paper.unique_trace
+#check Hessian.Verified.Paper.theorem_1_2
+#print axioms Hessian.Verified.Paper.theorem_1_2
 #check Hessian.Verified.theorem_1_1
 #print axioms Hessian.Verified.theorem_1_1
 #check Hessian.Verified.corollary_1_2
@@ -556,7 +563,7 @@ run_cmd do
 section
 open Matrix Hessian.MatrixPart Hessian.Error
 
-/-- Both assertions of (3.13) at a point, with j = i + 1 and z = Wₘ. -/
+/-- Both assertions of (3.14) at a point, with j = i + 1 and z = Wₘ. -/
 theorem fieldtrace_3_13 {ι : Type*} [Fintype ι] [DecidableEq ι]
     {A : Matrix (Unit ⊕ ι) (Unit ⊕ ι) ℝ} (p : Unit ⊕ ι → ℝ) (z : ℝ)
     (i : ℕ) (h : A ∈ closure {B | cone (i+2) B}) :

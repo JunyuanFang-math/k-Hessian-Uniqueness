@@ -1,6 +1,6 @@
 import Hessian.EstLocal
 
-/-! Corollary 1.2 and uniqueness for every order 1 ≤ k ≤ n, with
+/-! Theorem 1.1 and uniqueness for every order 1 ≤ k ≤ n, with
 the maximum inequality as the sole remaining analytic input. -/
 open MeasureTheory Set Filter Topology
 open scoped ENNReal
@@ -62,7 +62,7 @@ private theorem comparison_step (C : Calculus k Ω (hessianMeasure k))
   exact C.reps hu hv ((ae_all_iff.mpr step).mono fun x hx =>
     le_of_tendsto (hlim x) (Eventually.of_forall hx))
 
-/-- Corollary 1.2. The strict perturbation changes the maximum only
+/-- Theorem 1.1. The strict perturbation changes the maximum only
 on a compact subset. The integration identity applies on that subset. -/
 theorem compare_from_max (hk : 1 ≤ k) (hkn : k ≤ n) (ho : IsOpen Ω)
     (hb : Bornology.IsBounded Ω)
@@ -116,7 +116,7 @@ private theorem sign_from_max (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k
   have hx' := ENNReal.ofReal_eq_zero.mp hx
   exact (EReal.coe_toReal (ha.noTop x) hfin).symm.le.trans (EReal.coe_nonpos.mpr hx')
 
-/-- The same perturbation works for the weak boundary condition (1.3).
+/-- The same perturbation works for the weak boundary condition (1.4).
 Here the order of total masses replaces the compact perturbation identity. -/
 theorem weak_order_from_max (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
     (hmax : ∀ {u v : FieldOn Ω} {ν : Measure Ω}, Phi k u → Phi k v →
@@ -136,7 +136,7 @@ theorem weak_order_from_max (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k �
   exact ⟨univ,subset_univ _,measure_ne_top _ _,
     (Boundary.order C ho hk W hv (hw.maximum hv.1) le_sup_right (sup_le hw0 hv0)).2⟩
 
-/-- The uniqueness assertion of Theorem 1.3 follows from Theorem 1.1. -/
+/-- The uniqueness assertion of Theorem 1.4 follows from Theorem 1.2. -/
 theorem unique_from_max (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
     (hmax : ∀ {u v : FieldOn Ω} {ν : Measure Ω}, Phi k u → Phi k v →
       ν ≤ hessianMeasure k u → ν ≤ hessianMeasure k v → ν ≤ hessianMeasure k (u ⊔ v))

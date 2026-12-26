@@ -290,7 +290,7 @@ theorem dominated_regular (hΩ : IsOpen Ω) (C : Calculus k Ω M)
     ⟨fun _ hK => (Measure.le_iff'.mp a _).trans_lt hK.measure_lt_top⟩
   infer_instance
 
-/-- Conditional Theorem 1.1 using (4.10) and the actual Radon–Nikodym
+/-- Conditional Theorem 1.2 using (4.10) and the actual Radon–Nikodym
 derivatives. Only the background calculus and tangent construction remain. -/
 theorem maximum_multipliers (hΩ : IsOpen Ω) (C : Calculus k Ω M)
     (hu : Phi k u) (hv : Phi k v) {ν : Measure Ω} (a : ν ≤ M u) (b : ν ≤ M v)

@@ -3,7 +3,7 @@ import Hessian.WindowTest
 import Hessian.BallMass
 
 /-! Compatibility of the Hessian graph on an open coordinate domain
-with the local test formulation used in Lemmas 4.1 and 4.3. -/
+with the local test formulation used in Lemmas 4.1 and 4.2. -/
 open MeasureTheory Set Filter Topology Metric
 open scoped ENNReal
 noncomputable section

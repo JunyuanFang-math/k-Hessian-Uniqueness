@@ -10,7 +10,7 @@ noncomputable section
 namespace Hessian.Verified
 variable {n k : ℕ} {Ω : Set (Point n)}
 
-/-- The intermediate lemma used in Theorem 1.3(ii). -/
+/-- The intermediate lemma used in Theorem 1.4(ii). -/
 theorem smooth_of_local (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
     (hl : PatchDirichlet k Ω) : SmoothDirichlet k Ω := by
   intro f hf hc ht hp

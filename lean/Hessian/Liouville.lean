@@ -405,8 +405,8 @@ volume representatives of entire k-convex functions. The measure H is the
 associated Hessian measure. The two are parameters, as in the tangent argument.
 The comparison principle is for smooth admissible functions. The smooth
 Dirichlet theorem, zero-boundary estimate, and interior gradient bound are
-the ball cases of [12, Theorem 3.2, (6.3), Corollary 3.4]. The last two fields
-are the mollification and weak continuity results of [12, §§1–2]. -/
+the ball cases of [46, Theorem 3.2, (6.3), Corollary 3.4]. The last two fields
+are the mollification and weak continuity results of [46, §§1–2]. -/
 structure BallInputs (k : ℕ) (H : (X → ℝ) → Measure X) (A : (X → ℝ) → Prop) : Prop where
   comparison : ∀ R : ℝ, 0 < R → ∀ p q : X → ℝ, smooth k R p → smooth k R q →
     (∀ y ∈ sphere 0 R, p y ≤ q y) → (∀ y ∈ ball 0 R, op k q y ≤ op k p y) →

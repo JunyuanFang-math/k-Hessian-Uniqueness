@@ -1,7 +1,7 @@
 import StabilityInterior
 import StabilityLinear
 
-/-! Stability in Theorem 1.3 on bounded k-hyperconvex domains.
+/-! Stability in Theorem 1.4 on bounded k-hyperconvex domains.
 We construct the solution for a datum obtained as the local weak limit
 of a sequence of Hessian measures with bounded masses. The theorem
 about existence for a prescribed arbitrary datum is separate. -/
@@ -87,7 +87,7 @@ theorem stability_subsequence (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k
     ψ.continuous ψ.hasCompactSupport)
     ((hl ψ ψ.continuous ψ.hasCompactSupport).comp hφ.tendsto_atTop)
 
-/-- The stability assertion of Theorem 1.3 with local weak convergence
+/-- The stability assertion of Theorem 1.4 with local weak convergence
 expressed by real continuous compactly supported test functions. -/
 theorem stability_1_3 (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
     (hs : ∀ i, BoundaryClass k (hessianMeasure k) (s i))
@@ -124,5 +124,8 @@ theorem stability_all (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
   obtain ⟨v,_,_,uniq,ht⟩ := stability_1_3 hk hkn ho hs hb (μ := hessianMeasure k u)
     (fun _ hc hs' => hl.tendsto_signed (fun i => (C.graph (hs i).1).radon.1) hc hs')
   rwa [uniq u hu rfl]
+
+-- Current manuscript number, with the original declaration retained.
+alias Paper.stability_1_4 := stability_1_3
 
 end Hessian.Verified

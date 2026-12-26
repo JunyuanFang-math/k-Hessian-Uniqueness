@@ -1,7 +1,7 @@
 import SectionFiveBounds
 import SectionFiveSign
 
-/-! Corollary 5.4. The auxiliary function solves the problem with Lebesgue
+/-! Corollary 5.5. The auxiliary function solves the problem with Lebesgue
 measure as datum, so no mass bound on the exhaustion in (5.1) is needed. -/
 open MeasureTheory Filter Set Topology
 open scoped ENNReal
@@ -15,7 +15,7 @@ private def dilate (v : FieldOn Ω) (i : ℕ) : FieldOn Ω :=
 variable (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
 include hk hkn ho
 
-/-- Equation (5.14), including the zero solution. -/
+/-- Equation (5.16), including the zero solution. -/
 theorem capacity_limit_all (hu : BoundaryClass k (hessianMeasure k) u) :
     Tendsto (scaledCap k (hessianMeasure k) u) (𝓝[>] 0) (𝓝 (hessianMeasure k u univ)) := by
   rcases negative_or_zero hk hkn ho hu.1 (boundary_nonpositive hk hkn ho hu) with h | rfl
@@ -29,7 +29,7 @@ theorem capacity_limit_all (hu : BoundaryClass k (hessianMeasure k) u) :
   have upper := (capacity_bounds hk hkn ho hu ht).2
   exact le_antisymm (by rw [hz.2, zero_apply]; exact zero_le) upper
 
-/-- Theorem 1.3(ii) applied to dx, followed by the strong maximum principle. -/
+/-- Theorem 1.4(ii) applied to dx, followed by the strong maximum principle. -/
 theorem negative_solution_dx :
     ∃ v : FieldOn Ω, BoundaryClass k (hessianMeasure k) v ∧
       hessianMeasure k v = dx Ω ∧ ∀ x, v x < 0 := by
@@ -93,7 +93,7 @@ private theorem max_dilates_limit (hu : Phi k u) (hu0 : u ≤ 0)
       linarith [max_le h h']
   simpa [F] using hlim
 
-/-- Apply (5.14) only to the auxiliary functions, then use closure under
+/-- Apply (5.16) only to the auxiliary functions, then use closure under
 local L¹ convergence with uniformly bounded total masses. -/
 theorem capacity_converse_all (hu : Phi k u) (hu0 : u ≤ 0)
     (h : liminf (scaledCap k (hessianMeasure k) u) (𝓝[>] 0) < ∞) :
@@ -113,7 +113,7 @@ theorem capacity_converse_all (hu : Phi k u) (hu0 : u ≤ 0)
   exact Eventually.of_forall fun t => mul_le_mul_right
     (capacity_mono (fun x hx => lt_of_le_of_lt (le_sup_left : u x ≤ (u ⊔ dilate v i) x) hx)) _
 
-/-- Corollary 5.4, with (5.13) and (5.14) for the same nonpositive representative. -/
+/-- Corollary 5.5, with (5.15) and (5.16) for the same nonpositive representative. -/
 theorem corollary_5_4 (hu : PaperPhi k u) (hu0 : u ≤ 0) :
     (BoundaryClass k (hessianMeasure k) u ↔
       liminf (scaledCap k (hessianMeasure k) u) (𝓝[>] 0) < ∞) ∧

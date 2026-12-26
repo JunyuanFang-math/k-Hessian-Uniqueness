@@ -4,7 +4,7 @@ import ExistConstTrace
 import ExistWeakUnit
 import ExistPerronTrace
 
-/-! A constant right-hand side suffices for Theorem 1.3(ii).
+/-! A constant right-hand side suffices for Theorem 1.4(ii).
 For each interior ball we raise a minimizing sequence by solutions whose
 constant density majorizes the data on that ball. The mass estimate on
 the maximum then gives an upper bound on that ball in the limit. -/

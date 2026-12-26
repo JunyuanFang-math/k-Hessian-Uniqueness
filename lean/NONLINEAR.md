@@ -1,10 +1,10 @@
-# Existence in Theorem 1.3(ii)
+# Existence in Theorem 1.4(ii)
 
-[Theorem in Lean](ExistDirect.lean) · [Both parts of Theorem 1.3](ExistenceResults.lean) · [Verification record](existence.log)
+[Theorem in Lean](ExistDirect.lean#L32) · [Both parts of Theorem 1.4](ExistenceResults.lean#L52) · [Current audit](reference-update.log)
 
 Let $1\le k\le n$ and let $\Omega$ be a bounded $k$-hyperconvex domain. For every finite nonnegative Radon measure $\mu$ in $\Omega$, the theorem asserts that there exists a unique $u\in\mathcal F_k(\Omega)$ with $\mu_k[u]=\mu$.
 
-The proof follows the reduction in Appendix C to nonnegative smooth data with compact support. The main change concerns local replacement. **On a ball $B\Subset\Omega$ it suffices to solve the equation with a positive constant right-hand side $c\ge\sup_B f$.** The estimate needed on $B$ is an upper bound for the total mass of a suitable competitor. This allows us to use a weak solution with constant density. The classical Dirichlet theorem cited in Appendix C is a separate result.
+The proof follows the reduction in Appendix C to Lemma C.2 for nonnegative smooth data with compact support. The main change concerns local replacement. **On a ball $B\Subset\Omega$ it suffices to solve the equation with a positive constant right-hand side $c\ge\sup_B f$.** The estimate needed on $B$ is an upper bound for the total mass of a suitable competitor. This allows us to use a weak solution with constant density. The classical Dirichlet theorem cited in Appendix C is a separate result.
 
 ## 1. Why a constant density suffices
 
@@ -19,22 +19,22 @@ Let $B\Subset\Omega$ and $c>0$ with $f\le c$ on $B$ be fixed. For $w\in\mathcal 
 \[
  \mu_k[p]=c\,\mathrm dx\quad\text{in }B,\qquad p=w\quad\text{on }\partial B.
 \]
-Let $\widehat w=\max\{p,w\}$ in $B$ and $\widehat w=w$ elsewhere. This choice ensures $\widehat w\ge w$ even when $p$ and $w$ are unordered. Subharmonicity gives $p\le0$. On the sphere, every upper test for $\widehat w$ is an upper test for $w$. Thus $\widehat w$ is continuous and $k$-convex. Theorem 1.1 preserves the lower bound $f\,\mathrm dx$ inside $B$. For each compact $K\subset\Omega\setminus B$, the function $\max\{w,\widehat w-\delta\}$ agrees with $w$ near $K$ for each $\delta>0$. Letting $\delta\to0^+$ in the compact-set estimate preserves the lower bound on $K$, including on the sphere. Hence $\widehat w\in\mathcal W$.
+Let $\widehat w=\max\{p,w\}$ in $B$ and $\widehat w=w$ elsewhere. This choice ensures $\widehat w\ge w$ even when $p$ and $w$ are unordered. Subharmonicity gives $p\le0$. On the sphere, every upper test for $\widehat w$ is an upper test for $w$. Thus $\widehat w$ is continuous and $k$-convex. Theorem 1.2 preserves the lower bound $f\,\mathrm dx$ inside $B$. For each compact $K\subset\Omega\setminus B$, the function $\max\{w,\widehat w-\delta\}$ agrees with $w$ near $K$ for each $\delta>0$. Letting $\delta\to0^+$ in the compact-set estimate preserves the lower bound on $K$, including on the sphere. Hence $\widehat w\in\mathcal W$.
 
-The key estimate follows from the common trace. For $\delta>0$, the function $\max\{p,w-\delta\}$ agrees with $p$ outside a compact subset of $B$. By the mass identity in Lemma 2.2 and weak lower semicontinuity on the open ball,
+The key estimate follows from the common trace. For $\delta>0$, the function $\max\{p,w-\delta\}$ agrees with $p$ outside a compact subset of $B$. By the mass identity (2.3) of Lemma 2.2 and weak lower semicontinuity on the open ball,
 \[
- \mu_k[\widehat w](B)
- \le\liminf_{\delta\to0^+}\mu_k[\max\{p,w-\delta\}](B)
- =\mu_k[p](B)=c|B|.
+ \mu_k[\widehat w]\big(B\big)
+ \le\liminf_{\delta\to0^+}\mu_k[\max\{p,w-\delta\}]\big(B\big)
+ =\mu_k[p]\big(B\big)=c|B|.
 \]
 Applying this construction to $w_j$, we obtain
 \[
  0\le\|\widehat w_j-w_j\|_{L^1(\Omega)}
  \le\int_\Omega(-w_j)\,\mathrm dx-m\longrightarrow0.
 \]
-The modified sequence therefore has the same local limit $v$. It follows that $\mu_k[v](B)\le c|B|$. For any $\eta>0$ and all sufficiently small balls centered at a given $x$, we can take $c=f(x)+\eta/2$ and have $c\le f+\eta$ throughout the ball. The Besicovitch covering theorem, applied locally, implies $\mu_k[v]\le(f+\eta)\,\mathrm dx$. Letting $\eta\to0^+$ proves the reverse inequality and hence equality of measures.
+The modified sequence therefore has the same local limit $v$. It follows that $\mu_k[v]\big(B\big)\le c|B|$. For any $\eta>0$ and all sufficiently small balls centered at a given $x$, we can take $c=f(x)+\eta/2$ and have $c\le f+\eta$ throughout the ball. The Besicovitch covering theorem, applied locally, implies $\mu_k[v]\le(f+\eta)\,\mathrm dx$. Letting $\eta\to0^+$ proves the reverse inequality and hence equality of measures.
 
-The use of replacements is adapted from Gehring, proof of Theorem 1.5(3), as in Appendix C. See [the gluing argument](ExistPatch.lean), [the mass estimate](ExistGain.lean), [the covering argument](ExistBallBound.lean) and [the minimizing sequence](ExistOne.lean).
+The use of replacements is adapted from Gehring [16, proof of Theorem 1.5(3)], as in Appendix C. See [the gluing argument](ExistPatch.lean), [the mass estimate](ExistGain.lean), [the covering argument](ExistBallBound.lean) and [the minimizing sequence](ExistOne.lean).
 
 ## 2. The normalized ball problem
 
@@ -78,7 +78,7 @@ See [the matrix inequality](ExistConeMean.lean), [the envelope](ExistObstacleBas
 
 ## 4. Identification of the Hessian measure
 
-The main issue is that an almost-everywhere equation by itself does not exclude singular mass. Choose $A\ge0$ sufficiently large that $A|x|^2-u$ is convex. By superadditivity,
+The main issue is that an almost-everywhere equation by itself does not exclude singular mass. Choose $A\ge0$ sufficiently large that $A|x|^2-u$ is convex. By the superadditivity property (2.1),
 \[
  \mu_k[u]\le\mu_k[u]+\mu_k[A|x|^2-u]
  \le\mu_k[A|x|^2]=\binom nk(2A)^k\,\mathrm dx.
@@ -100,12 +100,12 @@ Let $0<t<1$ be fixed. Choose $a>0$ sufficiently small that the two quadratics
 \]
 are admissible with densities in $[t,1/t]$. For all sufficiently small $r>0$, $P_+<u<P_-$ on $B_{tr}(x)$, with the inequalities reversed strictly on $\partial B_r(x)$. The mass identity applied to $\max\{u,P_+\}$ and $\max\{u,P_-\}$, using locality on the inner ball, gives
 \[
- t\,\mu_k[u](B_{tr}(x))\le |B_r(x)|,\qquad
- t\,|B_{tr}(x)|\le\mu_k[u](B_r(x)).
+ t\,\mu_k[u]\big(B_{tr}(x)\big)\le |B_r(x)|,\qquad
+ t\,|B_{tr}(x)|\le\mu_k[u]\big(B_r(x)\big).
 \]
 Using the first inequality at radius $r/t$ and the second at radius $r$ yields
 \[
- t^{n+1}|B_r(x)|\le\mu_k[u](B_r(x))
+ t^{n+1}|B_r(x)|\le\mu_k[u]\big(B_r(x)\big)
  \le t^{-(n+1)}|B_r(x)|.
 \]
 The good centers have full measure for both measures by absolute continuity. The Besicovitch covering argument and $t\to1^-$ give $\mu_k[u]=\mathrm dx$ in $B_1$.
@@ -114,6 +114,6 @@ See [the gradient estimate](ExistPeanoGrad.lean), [Rademacher's theorem](ExistPe
 
 ## 5. General data
 
-The preceding steps prove Lemma C.2 on $\Omega$. Approximate $\mu$ locally weakly by $f_i\,\mathrm dx$ with $0\le f_i\in C_c^\infty(\Omega)$ and $\int_\Omega f_i\,\mathrm dx\le\mu(\Omega)$. Each bounded solution with zero boundary values belongs to $\mathcal F_k(\Omega)$ by the constant approximating sequence. The uniform mass bound permits application of Theorem 1.3(i). This proves part (ii).
+The preceding steps prove Lemma C.2 on $\Omega$. Approximate $\mu$ locally weakly by $f_i\,\mathrm dx$ with $0\le f_i\in C_c^\infty(\Omega)$ and $\int_\Omega f_i\,\mathrm dx\le\mu(\Omega)$. Each bounded solution with zero boundary values belongs to $\mathcal F_k(\Omega)$ by the constant approximating sequence. The uniform mass bound permits application of Theorem 1.4(i). This proves part (ii).
 
 See [the measure approximation](ExistDensity.lean), [the final passage to the limit](ExistArbitrary.lean) and [the assembled proof](ExistDirect.lean).

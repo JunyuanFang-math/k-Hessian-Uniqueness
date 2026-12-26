@@ -71,7 +71,7 @@ theorem sharp :
   Zoom.sharp T ⟨(L.toTheory (by omega) h.mixed).on_unit⟩ E (rigidity h hk hm reg (by simpa using T.range)) patch hS hu hv
 
 include h hk hm reg T L E patch hS hu hv in
-/-- Local conclusion of Theorem 1.1. -/
+/-- Local conclusion of Theorem 1.2. -/
 theorem maximum (hupper : UpperOnCompacts ρ ζ) (away : ν.restrict Sᶜ ≤ ζ) : ν ≤ ζ :=
   Zoom.local_maximum T ⟨(L.toTheory (by omega) h.mixed).on_unit⟩ E (rigidity h hk hm reg (by simpa using T.range))
     patch hS hu hv hupper away

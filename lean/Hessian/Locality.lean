@@ -329,7 +329,7 @@ def ExponentialTW3 (k : ℕ) (N : FieldOn D → Measure D) : Prop :=
     Decreases k a f → Decreases k b g →
     LocalWeak (fun i => (N (b i)).withDensity (weight (a i))) ((N g).withDensity (weight f))
 
-/-- Diagonal nonnegative-weight case of [13, Theorem 2.6]. The Hessian
+/-- Diagonal nonnegative-weight case of [47, Theorem 2.6]. The Hessian
 entries coincide. Restriction to continuous approximants and all
 pointwise values bounded on each compact set suffices here. -/
 def TW3 (k : ℕ) (N : FieldOn D → Measure D) : Prop :=

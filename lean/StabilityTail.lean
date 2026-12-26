@@ -1,6 +1,6 @@
 import SectionFive
 
-/-! Uniform integrability in Theorem 1.3 for k ≥ 2. The capacity
+/-! Uniform integrability in Theorem 1.4 for k ≥ 2. The capacity
 comparison with zero and one fixed quadratic test suffice. -/
 open MeasureTheory Set Filter Topology
 open scoped ENNReal
@@ -183,7 +183,7 @@ theorem stability_uniform_integrability (hk : 2 ≤ k) (hkn : k ≤ n) (ho : Hyp
     rwa [ENNReal.toReal_ofReal (by positivity)] at hδ
   linarith [(le_div_iff₀ ha).mp hlow]
 
-/-- The compact-tail estimate in the stability proof of Theorem 1.3. -/
+/-- The compact-tail estimate in the stability proof of Theorem 1.4. -/
 theorem stability_tight (hk : 2 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω) :
     ∀ d : ℝ≥0∞, d ≠ ∞ → ∀ ε : ℝ≥0∞, 0 < ε →
     ∃ K : Set Ω, IsCompact K ∧ ∀ v, BoundaryClass k (hessianMeasure k) v →

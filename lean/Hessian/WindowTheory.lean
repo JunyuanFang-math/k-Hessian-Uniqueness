@@ -6,7 +6,7 @@ import Hessian.WindowTransfer
 import Hessian.BallLiouville
 
 /-! The local compactness, scaling and continuity results for Lemmas 4.1
-and 4.3. All limits are identified with the constructed Hessian measure. -/
+and 4.2. All limits are identified with the constructed Hessian measure. -/
 open MeasureTheory Set Filter Topology Metric
 noncomputable section
 namespace Hessian.Reg

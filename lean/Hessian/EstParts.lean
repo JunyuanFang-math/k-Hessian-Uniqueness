@@ -1,6 +1,6 @@
 import Hessian.EstTest
 
-/-! The integration by parts estimate on the diagonal of Theorem 4.3. -/
+/-! The integration by parts estimate on the diagonal of Theorem 4.3 of [46]. -/
 
 open MeasureTheory Set Hessian.MatrixPart
 noncomputable section

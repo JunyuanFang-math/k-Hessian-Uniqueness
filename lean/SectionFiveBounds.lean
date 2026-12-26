@@ -1,7 +1,7 @@
 import ExistenceResults
 
 /-! Section 5.2. The concrete Hessian measure, the mass of a truncation,
-and the two bounds for the limit in (5.14), for every 1 ≤ k ≤ n. -/
+and the two bounds for the limit in (5.16), for every 1 ≤ k ≤ n. -/
 open MeasureTheory Filter Set
 open scoped ENNReal Topology
 noncomputable section
@@ -17,7 +17,7 @@ theorem boundary_laws_all : BoundaryLaws k Ω (hessianMeasure k) := by
   intro w v hv hw hle hn
   exact lemma_5_1 hk hkn ho hv ((paperPhi_iff hk hkn ho.1).mpr hw) hle hn
 
-/-- Equation (5.3). The barrier at index j uses the coefficient j+1. -/
+/-- The limit in (5.4) of Remark 5.2. The barrier at index j uses the coefficient j+1. -/
 theorem mass_recovery_5_3 {r : Ω → ℝ} (hr : ExhaustionFunction k r)
     (hu : BoundaryClass k (hessianMeasure k) u) :
     Tendsto (fun j => hessianMeasure k (u ⊔ barrier r j) univ)
@@ -37,7 +37,7 @@ theorem truncation_mass (hu : BoundaryClass k (hessianMeasure k) u)
   let C := (local_laws hk hkn ho.1).1.calculus ho.1
   exact cut_mass C (boundary_laws_all hk hkn ho) (Homogeneity.laws ho.1 C hk) ho hu ht
 
-/-- The upper estimate is (5.8). For the lower estimate let ℓ tend to t from above. -/
+/-- The upper estimate is (5.9). For the lower estimate let ℓ tend to t from above. -/
 theorem capacity_bounds (hu : BoundaryClass k (hessianMeasure k) u)
     {t : ℝ} (ht : 0 < t) :
     hessianMeasure k u (sublevel u t) ≤ scaledCap k (hessianMeasure k) u t ∧
@@ -52,7 +52,7 @@ theorem capacity_bounds (hu : BoundaryClass k (hessianMeasure k) u)
   rw [hh.2, Measure.sub_zero] at q
   simpa [scaledCap, cap, gapSet, sublevel] using q
 
-/-- Equation (5.14) for a strictly negative function. -/
+/-- Equation (5.16) for a strictly negative function. -/
 theorem capacity_limit_of_negative (hu : BoundaryClass k (hessianMeasure k) u) (hs : ∀ x, u x < 0) :
     Tendsto (scaledCap k (hessianMeasure k) u) (𝓝[>] 0) (𝓝 (hessianMeasure k u univ)) := by
   let A := fun i => sublevel u (stepSize i)
@@ -81,7 +81,7 @@ theorem capacity_limit_of_negative (hu : BoundaryClass k (hessianMeasure k) u) (
     filter_upwards [self_mem_nhdsWithin] with t ht
     exact (capacity_bounds hk hkn ho hu ht).2.trans_lt ha
 
-/-- The pole set has zero capacity, by (5.8). -/
+/-- The zero capacity of the pole set in (5.10) follows from (5.9). -/
 theorem pole_capacity_zero (hu : BoundaryClass k (hessianMeasure k) u) :
     cap k (hessianMeasure k) (pole u) = 0 := by
   let _ := boundary_finite ((local_laws hk hkn ho.1).1.calculus ho.1) hu
@@ -114,7 +114,7 @@ theorem pole_capacity_zero (hu : BoundaryClass k (hessianMeasure k) u) :
   rw [add_mul, div_mul_cancel₀ _ hpos.ne'] at hmul
   linarith
 
-/-- Positive multiples preserve the boundary class in (1.3). -/
+/-- Positive multiples preserve the boundary class in (1.4). -/
 theorem boundary_scale (hu : BoundaryClass k (hessianMeasure k) u)
     {a : ℝ} (ha : 0 < a) :
     BoundaryClass k (hessianMeasure k) (fun x => (a : EReal) * u x) := by

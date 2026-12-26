@@ -45,7 +45,7 @@ theorem inputs (hΩ : IsOpen Ω) : Manuscript.LocalLaws k Ω M ∧ Boundary.Weig
   inputs_of_reps hk J B hΩ (Approx.representatives (by omega) hΩ)
 
 include hk J B in
-/-- Theorem 1.1. The input ν may charge the common pole set. -/
+/-- Theorem 1.2. The input ν may charge the common pole set. -/
 theorem maximum (hΩ : IsOpen Ω) (hu : Phi k u) (hv : Phi k v) (a : ν ≤ M u) (b : ν ≤ M v) :
     ν ≤ M (u ⊔ v) :=
   Manuscript.maximum hk J (inputs hk J B hΩ).1 hΩ hu hv a b
@@ -111,7 +111,7 @@ theorem stability (hc : ∀ s : ℕ → FieldOn Ω, (∀ i, BoundaryClass k M (s
   exact Manuscript.stability hk J L W hΩ hc hm hs hu hb hl
 
 include hk J B hΩ in
-/-- Proposition 5.3 for the specified diffuse and singular parts. -/
+/-- Proposition 5.4 for the specified diffuse and singular parts. -/
 theorem truncations {d s : Measure Ω} [IsFiniteMeasure d] [IsFiniteMeasure s]
     (dec : Decomposes k M d s) (hu : Phi k u) (hu0 : u ≤ 0) :
     (BoundaryClass k M u ∧ M u = d + s) ↔ Truncated k M u d s := by

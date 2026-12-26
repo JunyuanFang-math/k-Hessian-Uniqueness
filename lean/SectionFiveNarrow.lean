@@ -1,6 +1,6 @@
 import ExistenceResults
 
-/-! Narrow convergence in (5.10). For finite measures on an open subset of
+/-! Narrow convergence in (5.12). For finite measures on an open subset of
 Euclidean space, the local weak and mass conditions used in the level set
 proof are equivalent to testing against every bounded continuous function. -/
 open MeasureTheory Filter Set Topology
@@ -10,7 +10,7 @@ namespace Hessian
 
 variable {X : Type*} [TopologicalSpace X] [MeasurableSpace X]
 
-/-- The convergence of the family of level measures in Proposition 5.3. -/
+/-- The convergence of the family of level measures in Proposition 5.4. -/
 def NarrowTests (layers : ℝ → Measure X) (μ : Measure X) : Prop :=
   ∀ f : X → ℝ, Continuous f → (∃ C : ℝ, ∀ x, |f x| ≤ C) →
     Tendsto (fun t => ∫ x, f x ∂layers t) atTop (𝓝 (∫ x, f x ∂μ))
@@ -108,7 +108,7 @@ theorem narrowTests_iff {n : ℕ} {Ω : Set (Point n)} (ho : IsOpen Ω)
     have hs' := (narrow_iff_tests hr).mp (h s hs (ht.congr' he.symm)) f hc hb
     exact hs'.congr' (he.mono fun i hi => by simp [hi])
 
-/-- Condition (ii) of Proposition 5.3, with one family of level measures
+/-- Condition (ii) of Proposition 5.4, with one family of level measures
 and narrow convergence tested directly against bounded continuous functions. -/
 def TruncatedTests {n : ℕ} {Ω : Set (Point n)} (k : ℕ) (M : FieldOn Ω → Measure Ω)
     (u : FieldOn Ω) (d s : Measure Ω) : Prop :=

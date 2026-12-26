@@ -1,7 +1,7 @@
 import Hessian.GradientMatrix
 import Hessian.UnitBarrierShift
 
-/-! The ball problem in [12, Theorem 3.2] for boundary data with a quadratic
+/-! The ball problem in [46, Theorem 3.2] for boundary data with a quadratic
 extension. We allow the extension to have an indefinite Hessian. -/
 open Filter Metric Set Topology Matrix
 open scoped ContDiff
@@ -135,7 +135,7 @@ theorem bilinear_dirichlet (hk : 1 ≤ k) (hkn : k ≤ N) {R c : ℝ} (hc : 0 �
   rw [hdiff, fderiv_add_const, fderiv_add_const, ContinuousLinearMap.fderiv,
     ContinuousLinearMap.fderiv]
 
-/-- The unit-ball assertion of [12, Theorem 3.2] for every quadratic datum. -/
+/-- The unit-ball assertion of [46, Theorem 3.2] for every quadratic datum. -/
 theorem unit_quadratic (hk : 1 ≤ k) (hkn : k ≤ N) (L : Y →L[ℝ] Y →L[ℝ] ℝ)
     (b : Y →L[ℝ] ℝ) (d : ℝ) :
     ∃ p, smooth k 1 p ∧ (∀ y ∈ sphere 0 1, p y = L y y + b y + d) ∧

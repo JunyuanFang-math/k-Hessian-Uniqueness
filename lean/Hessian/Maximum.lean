@@ -1,7 +1,7 @@
 import Hessian.Recovery
 import Hessian.Rescaling
 
-/-! The assembly of Theorem 1.1 from the local Hessian theory and the
+/-! The assembly of Theorem 1.2 from the local Hessian theory and the
 blow-up data. The assumptions below must still be established for the
 Trudinger–Wang measure. They are parameters, never declarations of axioms. -/
 open MeasureTheory Filter Set

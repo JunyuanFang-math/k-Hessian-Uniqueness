@@ -1,6 +1,6 @@
 import Hessian.Levels
 
-/-! The truncations and their level measures in Proposition 5.3. The proof of
+/-! The truncations and their level measures in Proposition 5.4. The proof of
 the reverse implication uses closure of the boundary class under sequences
 of bounded mass. That result is supplied separately in Existence. -/
 open MeasureTheory Filter Set

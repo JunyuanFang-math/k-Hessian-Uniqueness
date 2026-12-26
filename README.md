@@ -1,16 +1,31 @@
 # Uniqueness for the real k-Hessian equation with measure data
 
-This repository contains the Lean 4 formalization for the current paper. The [verification plan](lean/PLAN.md) matches each result with its Lean declaration, lists the hypotheses and indicates where the formal proof uses a different argument. The [proof guide](lean/README.md) explains how the modules fit together.
+This repository contains the Lean 4 formalization. The [verification plan](lean/PLAN.md) matches the results in the paper with their Lean statements and explains where the proofs differ. The [proof guide](lean/README.md) describes the modules and their dependencies.
 
-| Result | Where to start |
-|---|---|
-| Local Hessian measures and approximation | [Local estimates](lean/ESTIMATES.md) and [approximation](lean/APPROXIMATION.md) |
-| Lemma 3.1, proportionality | [Proof guide](lean/LEMMA-3-1.md) and [Lean statement](lean/Hessian/RegLemma.lean) |
-| Theorem 1.1 and Corollary 1.2 | [Section 4](lean/SECTION-4.md) and [maximum inequality and comparison](lean/Hessian/MaximumAll.lean) |
-| Theorem 1.3 | [Stability](lean/STABILITY.md), [existence](lean/EXISTENCE.md) and [theorem statements](lean/ExistenceResults.lean) |
-| Subsection 5.2, characterizations in terms of truncations and capacity | [Proposition 5.3 and Corollary 5.4](lean/AuditTruncations.lean) |
+## Main results
 
-The paper and build products are kept separately. The Lean files retain some earlier numbering. In particular, the direct Liouville proof corresponds to the current Lemma 4.3.
+The table follows the current manuscript. Each statement links to its original declaration. The aliases in the last column belong to the namespace `Hessian.Verified.Paper`.
+
+| Manuscript | Lean statement | Current alias |
+|---|---|---|
+| Theorem 1.1, p. 2 | [Comparison](lean/Hessian/MaximumAll.lean#L42) and [uniqueness for prescribed boundary values](lean/Hessian/MaximumAll.lean#L50) | [theorem_1_1](lean/Hessian/MaximumAll.lean#L76) and [unique_trace](lean/Hessian/MaximumAll.lean#L77) |
+| Theorem 1.2, p. 2 | [Maximum inequality (1.3)](lean/Hessian/MaximumAll.lean#L29) | [theorem_1_2](lean/Hessian/MaximumAll.lean#L78) |
+| Definition 1.3, p. 3 | [Weak zero boundary data (1.4)](lean/Hessian/Model.lean#L151) | Defined as `Hessian.BoundaryClass` |
+| Theorem 1.4(i), p. 3 | [Stability under (1.5)](lean/Stability.lean#L92) | [stability_1_4](lean/Stability.lean#L129) |
+| Theorem 1.4(ii), p. 3 | [Existence and uniqueness](lean/ExistDirect.lean#L32) | [theorem_1_4_ii](lean/ExistDirect.lean#L38) |
+| Theorem 1.4, p. 3 | [Both parts together](lean/ExistenceResults.lean#L52) | [theorem_1_4](lean/ExistenceResults.lean#L68) |
+
+The original names remain available. In particular, `Hessian.Verified.theorem_1_1` proves the maximum inequality in Theorem 1.2, while `Hessian.Verified.corollary_1_2` proves comparison in Theorem 1.1.
+
+## Proof guides
+
+- Section 2 covers [local estimates](lean/ESTIMATES.md) and [approximation](lean/APPROXIMATION.md).
+- Section 3 proves [Lemma 3.1](lean/Hessian/RegLemma.lean#L29) by [descending induction on the Newton tensors](lean/LEMMA-3-1.md).
+- [Section 4](lean/SECTION-4.md) proves Theorem 1.2 first and then deduces Theorem 1.1. Lean uses the [alternative proof of Lemma 4.3 in Appendix B](lean/LIOUVILLE-STRATEGY.md).
+- Subsection 5.1 uses [Proposition 5.3](lean/SectionFive.lean#L56) and treats [stability](lean/STABILITY.md) and [existence and uniqueness](lean/EXISTENCE.md). The [direct construction](lean/NONLINEAR.md) explains the changes to the argument in Appendix C.
+- Subsection 5.2 characterizes solutions by [truncations in Proposition 5.4](lean/SectionFiveTruncations.lean#L106) and the boundary class by [capacity in Corollary 5.5](lean/SectionFiveCriterion.lean#L117).
+
+The manuscript and build products are kept separately.
 
 ## Reproduce the checks
 
@@ -35,7 +50,7 @@ The [full check](lean/verify) builds the local modules from source, runs the fiv
 
 ## Verification records
 
-The [reference update](lean/reference-update.log) records the checks of the revised core modules and equation (3.13). The [Subsection 5.2 record](lean/section-five-current.log) includes SHA-256 hashes of all 387 Lean sources. To compare the files to that record on macOS, run the following from `lean/`.
+The [reference update](lean/reference-update.log) records the checks of the six manuscript aliases and the revised modules, including the trace and positivity check for (3.14). The [Subsection 5.2 record](lean/section-five-current.log) includes SHA-256 hashes of all 387 Lean sources. To compare the files to that record on macOS, run the following from `lean/`.
 
 ```bash
 grep -E '^[[:xdigit:]]{64}  .*\.lean$' section-five-current.log | shasum -a 256 -c -

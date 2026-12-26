@@ -147,7 +147,7 @@ theorem HasHessian.unique (hΩ : IsOpen Ω) {u : FieldOn Ω} {μ ν : Measure Ω
   obtain ⟨v, h⟩ := hu.approx
   exact (hu.weak v h).unique (hv.weak v h) hu.radon hv.radon
 
-/-- (1.3). The bound is common to the entire sequence. -/
+/-- (1.4). The bound is common to the entire sequence. -/
 def BoundaryClass (k : ℕ) (M : FieldOn Ω → Measure Ω) (u : FieldOn Ω) : Prop :=
   Phi k u ∧ ∃ v : ℕ → FieldOn Ω, (∀ i, Phi k (v i) ∧ ZeroTrace (v i) ∧
     ∃ C : ℝ, ∀ x, (↑(-C) : EReal) ≤ v i x ∧ v i x ≤ ↑C) ∧

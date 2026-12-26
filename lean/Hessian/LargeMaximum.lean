@@ -130,7 +130,7 @@ theorem no_poles_large (hk : 1 ≤ k) (hkn : k ≤ n) (hn : n < 2*k) (hΩ : IsOp
   have heq : z = y := (chartEmbed hΩ).injective hzy
   exact heq ▸ hzfin
 
-/-- Theorem 1.1 above the critical range. -/
+/-- Theorem 1.2 above the critical range. -/
 theorem maximum_large (hk : 1 ≤ k) (hkn : k ≤ n) (hn : n < 2*k) (hΩ : IsOpen Ω)
     (hu : Phi k u) (hv : Phi k v) {ν : Measure Ω}
     (a : ν ≤ hessianMeasure k u) (b : ν ≤ hessianMeasure k v) :

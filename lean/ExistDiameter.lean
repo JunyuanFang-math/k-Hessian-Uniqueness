@@ -1,7 +1,7 @@
 import ExistBoundOne
 import ExistBoundMulti
 
-/-! The two estimates (5.6) use Euclidean diameter, also when the
+/-! Both cases of (5.7) use Euclidean diameter, also when the
 coordinate space carrying the Hessian measure has the product norm. -/
 open MeasureTheory Set Filter Topology Metric
 open scoped ENNReal

@@ -172,7 +172,7 @@ theorem optimize {I : ℝ≥0∞} {M V : ℝ} (hk : 2 ≤ k) (hd : 0 < d) (hM : 
 
 end MultiEstimate
 
-/-- The estimate (5.6) with an explicit dimensional constant for k ≥ 2. -/
+/-- The estimate (5.7) with an explicit dimensional constant for k ≥ 2. -/
 theorem bound_multi (hk : 2 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
     (v : FieldOn Ω) (hv : BoundaryClass k (hessianMeasure k) v)
     (a : Point n) (d : ℝ) (hd : 0 < d) (ha : ∀ x : Ω, Quadratic.normSq (x.val - a) ≤ d^2) :

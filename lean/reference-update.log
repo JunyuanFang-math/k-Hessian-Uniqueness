@@ -1,78 +1,380 @@
-Manuscript cross-reference review  2026-12-23T03:44:37.078885+00:00
+Manuscript cross-reference review  2026-12-26T20:14:46.395678+00:00
 Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-Previous reference-update.log SHA-256 6480a3b9f263d123234beb8ae91eef815322a783aec67a85f5ae35cfdee3d034
-Compared 380 sources. Only comments changed in 16 modules. Audit.lean now checks the two conclusions of (3.13) together.
-Compiled Hessian/Descent.lean 
-Compiled Hessian/Recovery.lean 
-Compiled Hessian/Error.lean 
-Compiled Hessian/Rescaling.lean 
-Compiled Hessian/Locality.lean 
-Compiled Hessian/Oscillation.lean 
-Compiled Hessian/Step.lean 
-Compiled Hessian/Tangent.lean 
-Compiled Hessian/ClassicalBounds.lean 
-Compiled Hessian/Liouville.lean 
-Compiled Hessian/TW10General.lean 
-Compiled Hessian/Entire.lean 
-Compiled Hessian/NewtonSection.lean 
-Compiled Hessian/EstPatch.lean 
-Compiled Hessian/UnitQuadratic.lean 
-Compiled Hessian/UnitPerron.lean 
-replaying Hessian.ClassicalBounds
-replaying Hessian.Descent
-replaying Hessian.Entire
-replaying Hessian.Error
-replaying Hessian.EstPatch
-replaying Hessian.Liouville
-replaying Hessian.Locality
-replaying Hessian.NewtonSection
-replaying Hessian.Oscillation
-replaying Hessian.Recovery
-replaying Hessian.Rescaling
-replaying Hessian.Step
-replaying Hessian.TW10General
-replaying Hessian.Tangent
-replaying Hessian.UnitPerron
-replaying Hessian.UnitQuadratic
+Previous reference-update.log SHA-256 9ada2c250bf0ec8cf81bc5fc1c3d4e3aa374dd22e721ae0d67d927ca21a56160
+Compared 380 sources. Reusing 330 compiled dependencies. Checking the current paper aliases and equation (3.14), named fieldtrace_3_13 in Lean.
+Compiled Hessian/Descent.lean
+Compiled Hessian/Error.lean
+Compiled Hessian/Maximum.lean
+Compiled Hessian/Comparison.lean
+Compiled Hessian/Step.lean
+Compiled Hessian/Model.lean
+Compiled Hessian/ClassicalBounds.lean
+Compiled Hessian/Dirichlet.lean
+Compiled Hessian/Liouville.lean
+Compiled Hessian/Existence.lean
+Compiled Hessian/Multipliers.lean
+Compiled Hessian/TraceCollar.lean
+Compiled Hessian/Truncation.lean
+Compiled Hessian/Conditional.lean
+Compiled Hessian/Equivalence.lean
+Compiled Hessian/Locality.lean
+Compiled Hessian/Capacity.lean
+Compiled Hessian/Entire.lean
+Compiled Hessian/TW10General.lean
+Compiled Hessian/EstParts.lean
+Compiled Hessian/Domain.lean
+Compiled Hessian/EstPatch.lean
+Compiled Hessian/LinearMaximum.lean
+Compiled Hessian/UnitQuadratic.lean
+Compiled Hessian/WindowChart.lean
+Compiled Hessian/WindowTheory.lean
+Compiled Hessian/Manuscript.lean
+Compiled Hessian/UnitPerron.lean
+Compiled Hessian/Verified.lean
+Compiled Hessian/DirectComparison.lean
+Compiled Hessian/EstPaper.lean
+Compiled Hessian/LargeMaximum.lean
+Compiled Hessian/MaximumAll.lean
+Compiled SectionFive.lean
+Compiled StabilityTail.lean
+Compiled Stability.lean
+Compiled ExistArbitrary.lean
+Compiled ExistBoundMulti.lean
+Compiled ExistBoundOne.lean
+Compiled ExistDiameter.lean
+Compiled ExistSmooth.lean
+Compiled ExistMain.lean
+Compiled ExistPolynomial.lean
+Compiled ExistOne.lean
+Compiled ExistDirect.lean
+Compiled ExistenceResults.lean
 Running Audit.lean
-Audited 3399 theorem declarations including auxiliaries across 311 modules.
+Audited 3402 theorem declarations including auxiliaries across 311 modules.
+'Hessian.Sigma.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.RigidityInputs.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.dirichlet_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.existence_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.stability_of_majorants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.truncation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.unique_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Sigma.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Sigma.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Sigma.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Error.spectral_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Chain.hessian_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.scaledCap_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.boundary_of_scaledCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Oscillation.pole_means' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Oscillation.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Oscillation.limit_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Tangent.ae_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Tangent.ae_transfer_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Tangent.nonzero_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Tangent.identifies_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.MultiplierTangents.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Phi.positive_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.maximum_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.poleConstruction_of_multipliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Growth.Cut.parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Growth.matrix_growth_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Divergence.polarized_of_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Divergence.divergence_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Step.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Step.Data.products' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Step.Data.lower_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Step.Data.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Step.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.calculus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.branch_entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.EntireInputs.toEntire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.EntireInputs.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Rescaling.LocalL1.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Compose.exists_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Liouville.Theory.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Liouville.Theory.on_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Liouville.Euclidean.BallInputs.liouville' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ClassicalBounds.Pair.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ClassicalBounds.MeasureLaw.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ClassicalBounds.Pair.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.Profile.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.Profile.mix_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.pole_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.on_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Zoom.local_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Conditional.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Conditional.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.Inputs.proportional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Extension.pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Restriction.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Transport.density_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.mix_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Homogeneity.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Quadratic.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.BoundaryApprox.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.BoundaryMass.of_exhaustion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Boundary.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Boundary.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.weak_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.truncations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.unique_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.capacity_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Manuscript.capacity_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Growth.matrix_growth_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Growth.matrix_growth_open_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.property_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.property_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.property_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.property_iv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.property_iv_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.full_S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.full_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.full_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.full_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.full_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.tensor_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.tensor_trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Newton.provedLaws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ConeAddition.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Stable.nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Stable.tube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.RootPath.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.SmoothIBP.green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.SmoothIBP.linearization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.SmoothIBP.avg_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.SmoothIBP.Pair.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.SmoothIBP.Pair.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ConeIntegral.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.KernelIBP.hess_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Mollification.cone_reg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.graphCompactBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.graphCompactWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.graphBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.graphWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.patchBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.patchWeighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.weightedOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Integration.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.weak_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.truncations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.capacity_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.capacity_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.main_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.KConvex.le_of_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2Bridge.smoothK_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2Bridge.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.HasHessian.localWeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.goal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_of_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.test_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.compare_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.minorant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.local_integrability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.heat_gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.trace_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.cone_of_elliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.gap_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.decreasing_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.admissible_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Approx.graph_open_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.HasHessian.patch_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.background_of_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.goal_iff_smoothLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.graph_of_smoothLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_of_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.mass_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.gradient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.energy_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.patch_smooth_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.gap_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW2.measure_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Addition.addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Locality.weighted_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.diagonal_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.branch_locality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.patch_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.patch_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.ClassicalBounds.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.local_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_on_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TW2.local_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.paperPhi_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.PaperPhi.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.PaperPhi.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.PaperPhi.addition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.PaperPhi.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.PaperPhi.off_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.PaperPhi.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.PaperPhi.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.moving_integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.zero_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Reg.whole_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Conditional.at_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Verified.lemma_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Reg.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Reg.Perron.dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Reg.Perron.classical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Reg.bilinear_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Reg.Perron.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Reg.lemma_4_2_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Reg.pair_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Gradient.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Reg.zoom_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Reg.entire' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Reg.ClassicalBall.dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Domain.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Verified.lemma_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Verified.lemma_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Verified.lemma_4_3_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Verified.lemma_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.sharp_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.maximum_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.maximum_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.maximum_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.maximum_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.Paper.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.Paper.unique_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.Paper.theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Verified.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Verified.corollary_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW10.ordered_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.TW10.uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
 'fieldtrace_3_13' depends on axioms: [propext, Classical.choice, Quot.sound]
-Running AuditSectionFive.lean
-Audited 5 theorem declarations including auxiliaries in SectionFive.
-'Hessian.Verified.proposition_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
-Running AuditStability.lean
-Audited 87 theorem declarations including auxiliaries in 14 stability modules.
-'Hessian.Verified.stability_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Hessian.Verified.lemma_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
 Running AuditExistence.lean
-Audited 329 theorem declarations including auxiliaries in 49 existence modules.
+Audited 331 theorem declarations including auxiliaries in 49 existence modules.
+'Hessian.Verified.density_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.existence_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.minimal_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.local_replace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.continuous_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.smooth_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.existence_of_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.existence_of_smooth_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.existence_of_polynomial_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.polynomial_unit_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.existence_1_3_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Verified.theorem_1_3_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.estimate_5_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.obstacle_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.differentiable_ae_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.peano_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.taylor_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.one_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.smooth_dirichlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.Paper.theorem_1_4_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.Paper.theorem_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Verified.theorem_1_3_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Hessian.Verified.theorem_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
-5c197870e41940f8535d72823439ad36fa63cae92f96d20a12c1237091b7382f  Audit.lean
-fc699dd66db4287526058a1e6284e6de44bf1b6ee4a6fc9ca1a87ef513d4cb3d  AuditExistence.lean
-f70b581d7c1e3b3ae20fd9c52243b25d534574de6d88967ad1888f22e223bd0e  AuditSectionFive.lean
-92da8e9a10f49a3d1d84db16c20a77462cc9a50a8fdf3de3a464f4cba83079fb  AuditStability.lean
-74ad2774b5b5bf4b84e19a44912a63238b80bfaf284b9581eef766e0c551840d  ExistArbitrary.lean
+Running AuditSectionFive.lean
+Audited 5 theorem declarations including auxiliaries in SectionFive.
+'Hessian.Verified.lemma_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.boundary_nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.proposition_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.comparison_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.unique_via_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Running AuditStability.lean
+Audited 88 theorem declarations including auxiliaries in 14 stability modules.
+'Hessian.Verified.Paper.stability_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.stability_1_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.stability_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hessian.Verified.lemma_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ExistArbitrary
+replaying ExistBoundMulti
+replaying ExistBoundOne
+replaying ExistDiameter
+replaying ExistDirect
+replaying ExistMain
+replaying ExistOne
+replaying ExistPolynomial
+replaying ExistSmooth
+replaying ExistenceResults
+replaying Hessian.Capacity
+replaying Hessian.ClassicalBounds
+replaying Hessian.Comparison
+replaying Hessian.Conditional
+replaying Hessian.Descent
+replaying Hessian.DirectComparison
+replaying Hessian.Dirichlet
+replaying Hessian.Domain
+replaying Hessian.Entire
+replaying Hessian.Equivalence
+replaying Hessian.Error
+replaying Hessian.EstPaper
+replaying Hessian.EstParts
+replaying Hessian.EstPatch
+replaying Hessian.Existence
+replaying Hessian.LargeMaximum
+replaying Hessian.LinearMaximum
+replaying Hessian.Liouville
+replaying Hessian.Locality
+replaying Hessian.Manuscript
+replaying Hessian.Maximum
+replaying Hessian.MaximumAll
+replaying Hessian.Model
+replaying Hessian.Multipliers
+replaying Hessian.Step
+replaying Hessian.TW10General
+replaying Hessian.TraceCollar
+replaying Hessian.Truncation
+replaying Hessian.UnitPerron
+replaying Hessian.UnitQuadratic
+replaying Hessian.Verified
+replaying Hessian.WindowChart
+replaying Hessian.WindowTheory
+replaying SectionFive
+replaying Stability
+replaying StabilityTail
+8a56227c951671fbcaaea80339b5b6349c4b52e31a47cefd1c61c3f3b1680c04  Audit.lean
+4f39e589dd728e0eab1cf70e4911254c68b2586175e40d2abe283e35b0e64372  AuditExistence.lean
+c7719c44fff43b05c3b5510f68b5e02034e82a2592345cc7d6a170eab6567193  AuditSectionFive.lean
+475b2803abf81a1f968ed39dcf5c24178d9db73dd82bba42c67db9100c4973c9  AuditStability.lean
+5faa612aa57b2b258f27ead5bd5847ab8ad8c12d068310e639f6c8dd4a23b86a  ExistArbitrary.lean
 cc665b14a788fe6d4861ecdea27016e38d684e0f7e77c3b0cb8f5a6905164453  ExistBall.lean
 c0cfddd661ffcd61ca7fbb2f37683441cee8aeb0c1b0f6fed311e444d353b047  ExistBallBound.lean
 b9d06f220b4d247ade30968da93ea9c8b25dc19a782bd73f712c04c1fc6c9aee  ExistBarrier.lean
 5085c8470aeec0a5f0b55d17eb1ab1604f5f314b1fb50d6027470d4538cd3158  ExistBarrierGlobal.lean
-f606aa91f70c71278c57aaf74695348b3fb19790c490b0936eed8eb7980fa389  ExistBoundMulti.lean
-ab4b52af9362c7d59c4db1ebd981fb5bed04cdb34dfa8102e2138f2b7da01c05  ExistBoundOne.lean
+17001de4ffc316bbf88c06483649e712b4dff2a7e519e11696e9d06d23a1a1ab  ExistBoundMulti.lean
+6328d75372a3f24a3d04b4091969f1dff29c01ca87fec39cf35486ca69faf77f  ExistBoundOne.lean
 9f98d14b2bd0b22d644605246583cecca59bf8aec82993687813656ae8524ee5  ExistConeMean.lean
 e531bf7daadd5edcad0deaa408ec849c63598b94ec5c11154e27d506c32b6a2b  ExistConstTrace.lean
 26090006ba9b1617e67b033abbff05fa41e6b3e8b499b5faad01f173e7838f89  ExistDensity.lean
-56aa17d02ecd9131a9727b886325a482de1c7f18687c2e19c24d2aa221872d56  ExistDiameter.lean
-318ac67d44f82789ca1578f8111833a0bd9d69668d000c74b7956b2f1476223d  ExistDirect.lean
+ee95e5ab28099e0c435f35b83361dc52b2cf54e2a48107c6a8762923c7431f97  ExistDiameter.lean
+6a344fff3ba7fba217fe62def8d403993bd59a6fc6fdc556933cea59aa3deac0  ExistDirect.lean
 35faf3c876dc86d115d4d8d0725518c31d554dccf96ba9ac78ee13faeb860599  ExistFreeBall.lean
 acff23f80bbaa9af629d3c4391025fcd5c7f9edec1649e25f0c2e3237a14abac  ExistGain.lean
 f055428533c5336a2f75949af29d72354de4e7938a74429922734ae1555d9c95  ExistJets.lean
@@ -80,7 +382,7 @@ f055428533c5336a2f75949af29d72354de4e7938a74429922734ae1555d9c95  ExistJets.lean
 3ce155df55bebad723cb30669e6954ccae3cb1725d21f496c5edf2fa6fa96bce  ExistLocalClosure.lean
 1372f63f73be509a4f3247c490a2a0292f4ab2caa487f857e15c5d2bc472cf69  ExistLocalDef.lean
 985fae1c98b65b9d559e5263bfa96873079f335007ded32d55ba08615df1e3ce  ExistLocalLimit.lean
-aa25126bf029375dff2dbb7dd3a8872d8945111d1286e01b3eda4a442af7a6e8  ExistMain.lean
+4f3e09f181f6eecadcc6d649d81e132c07b1b36198bc1e7b0c2beaad6ae598c5  ExistMain.lean
 11310ada200110387470b2fe53dfaa0fd18c4a2fccb1532c1aa3a4d802eb94c9  ExistMin.lean
 86e9a8a3a57ebdb97aaae74955cb5def0dfe22e293d60c501cc7e2aff20819df  ExistModel.lean
 af32d575421a154639afdc253808bccb16527af42b5f152fc52b7e4ea398d202  ExistNormalized.lean
@@ -88,7 +390,7 @@ af32d575421a154639afdc253808bccb16527af42b5f152fc52b7e4ea398d202  ExistNormalize
 d9be720fb6705e1303aa2e01f5ef040941dd6c2e08143151ba15c04dc013942e  ExistObstacleBase.lean
 2f39b819aa6679c8960e3607b95d3f78c3c36a1ba5beb2500248b92a9d5b8364  ExistObstacleLower.lean
 c02ea8614c95a77aa48774f0ff5a06ed050fafb0d37e7e081b6defd633e9728c  ExistObstacleUpper.lean
-de68e0221c7ea9323f17d6357e97c7327473acd69886446b94bd453ba6d5f208  ExistOne.lean
+0ff9b3690cf6938c73dd8304a1a02b8e1cbff43008a9217dbeaca4713181237d  ExistOne.lean
 e6e30f9b3f82977f56adea3dcadeee312533cf29e78584bcf04c256577bf345d  ExistPatch.lean
 568f5fb750432e5731894c29ca557ad26c797b77674f59dba41e394d2a483fc8  ExistPeano.lean
 201f150c716d0d97305a810c2a0f82c168a012d6414649d2d33ecf8058cab1f0  ExistPeanoContact.lean
@@ -98,8 +400,8 @@ e6e30f9b3f82977f56adea3dcadeee312533cf29e78584bcf04c256577bf345d  ExistPatch.lea
 6120e2dff72c4e274dacdefc48670d96bc09830bc795900fa6031bd6461a2d5f  ExistPoissonPoly.lean
 d9be6312735a09a1112fed44055edde190b373ad05b2fc962ff7bde6bdd31a1e  ExistPoissonSolve.lean
 20b8e60d94d4b20a7ec8b746edacb836a9619bdd1d60b3e038ecb04100082b57  ExistPolyUnit.lean
-74b74a229d1e2e27813229f46f7d13b002857aeea82b46c8f82469fd0ac3a3c7  ExistPolynomial.lean
-430745fe042bbb202fbd076d5f65653decc21353e8e77cc7626bbbd6e8f6b884  ExistSmooth.lean
+338cb385d06b9d5b5f6a0175cb12f2ba5d33c789806523dfb3c95776a431188d  ExistPolynomial.lean
+e4b92246d159adb9b36b4574ea6885e195d7ab0f3044ed150c5c045a2ce1d704  ExistSmooth.lean
 37e0cff06c8f7ff5da24cb9322a3b489ba16a9fa063b55326c991ce724047655  ExistTaylor.lean
 20c5591a4dbb2e893b9d3f4f1fbcd442c7d567d53b2c402134e92242f900ce8a  ExistTaylorBound.lean
 e02b8f8f75de12a117fdbb4294f4aa7b031e6de29aeac5b06bac67fed87d49b2  ExistTaylorCompare.lean
@@ -109,7 +411,7 @@ c4d44e1085f9ed3c33e629f183218131c126fa131a681f0cb0bac942347bcfce  ExistTaylorDef
 63658477b9f0eb1cc1cc7f37bd564a636f74f8f73eb5bc6a155feb12f5128bc5  ExistUnit.lean
 cdc2dca1152a7fcca5ccf683a5a2addd817f8fec86ae9fb8f46a8280582e38e6  ExistWeakUnit.lean
 8a3371f1e8e0097f91757246fad9a68d1b5dcf49481c4a8b3124f66ef50c5b95  ExistWeakUnitDef.lean
-40da8b7f7e84974147db956c9cbad6f1afb47d06236317d329ec6a3afbf30927  ExistenceResults.lean
+f405ede29e671d55477c0bcda821c7f7cac76099a0ee0e0dd8e62775d0fef98d  ExistenceResults.lean
 51e3161339895ba5f310aa563d7238ed60448050b7efbde28ea34b78d4b316cc  Hessian/ApproxAdmissible.lean
 1639e2dd537d28dda2b5acb8a7f2704914cca92179786e4d068e171c0ecac563  Hessian/ApproxAverage.lean
 7126193641e94cdec9aaec6a66909d0e219a617f7af3c0a7e8f6bb631d695b68  Hessian/ApproxBarrier.lean
@@ -150,24 +452,24 @@ a09632ffad71aede34c9c468acceaff020e86b9adf410b1bb4a71745552e833a  Hessian/BallWe
 bdb4223e5c088515bdd7a7217104bfb9183306ea9b49a455740331532488f79f  Hessian/Boundary.lean
 1bfb61749151e29a35f56edb85191dc7c08bdce48d5f2f0626eeed6503d8665c  Hessian/BoundaryApprox.lean
 86f7a1b706faff3fd2f4ebdb75710f161973bce9238cbfe77b5369fcb8dbf4ad  Hessian/BoundaryMass.lean
-f0f36a01638236858960cd71eb34d967b348f28d0b915459910c63ed130a2cb4  Hessian/Capacity.lean
+1290d4cf0a39c59937edc660da0f5aa7a83d341ca3bf254d8e13d25c21edde9f  Hessian/Capacity.lean
 c69d222d2cabab752cba487fd5f018aa878ad2a5035548751bfe148569a43758  Hessian/Chain.lean
-c924c749909798fc0c8aeb500e40bb0da915735f454f515c935095f3f312b363  Hessian/ClassicalBounds.lean
-e80018d359c83ae452a8d89cbc18dda44afd4ae34366f29f11dc58ad0f5c3692  Hessian/Comparison.lean
+7cf36aaf615051e40d85b8fd5e220943e23293aff8fd32f9747c5d38a0162ad4  Hessian/ClassicalBounds.lean
+f7b55714a824134cdc83f038caf6cae0d82e5b92fb99f063172cd8e46c16e1b5  Hessian/Comparison.lean
 bf9bd7d3c80ef6e9c9fab3949657dc7cee58d39dbe89c65edaa3c1fb93f7cb76  Hessian/Compose.lean
-6fefe50d9834961ce4e7c9bb0739af55494fa1472e1aed82bb40ea441214acb8  Hessian/Conditional.lean
+7aaf9d521d83f6c71dbe4565f29c883ba111c3780696f6f07ed85005139eb1f1  Hessian/Conditional.lean
 a3dcc3d5b6dd5ec45ee092a8d65e8417f335aa8ee42245df89a9f006e47c4375  Hessian/ConeAddition.lean
 ae79a1dbc4e9b117b036fc3e0c743f4ec9ac5ac31747b896e486ee8a671f5bf4  Hessian/ConeIntegral.lean
 903484af0bb5aa15feddc417e3dad58745b5896cb9101423894b8be0de5a0253  Hessian/ConvolvedCone.lean
 3c403c63c5b763cdec482fed36ae9d3fda9d85aa7b0431a49c749aef63a4dc49  Hessian/Cutoff.lean
-aa274055008a840bd851f44e39ebac8a7938b1f4dbd7f42ffe51204f736e2a97  Hessian/Descent.lean
-b3396d4ad7123b49826ebbcf0687c4af6aac2595a0daf601885f4a006c2c0564  Hessian/DirectComparison.lean
-4b94501c3729efc890c17f86fe7c398c1bd6d44490045b93e3ad3ad73a278eac  Hessian/Dirichlet.lean
+7450c8e1f80e63ab4f76b1bd201bfbf76764e7c72efe44437119f9baa2831ad5  Hessian/Descent.lean
+889627b4d83506b58cfb38ae4632440767f3d07f53f5ecf4f6daaf99d15ea294  Hessian/DirectComparison.lean
+f5a35b4690793c6db359aedda34d3dec85935894cb4a8f646cbec73b1d59dc1a  Hessian/Dirichlet.lean
 c087e0e665acebaedcb9dd9d14bc06ffdd6e8a1394730697a002cee0e29ae552  Hessian/Divergence.lean
-f147f9620aaa9ca33e06adb9d1f5a4408041402524c01bac2a6f563969cda16d  Hessian/Domain.lean
-c7cc92cdff31ab319f0a3a1887844d12ede3b04cef88de562f5d87c4a71cd734  Hessian/Entire.lean
-96071723e89fc6add5e777e1e1250038e8f1309e881ac7cad97b9ecaa357533a  Hessian/Equivalence.lean
-3260c4d78bc4c3b97ac859b6b86c8486a18af27102a13cea83b0f3d9a1c4af56  Hessian/Error.lean
+ca8ab13c226f5481218ee6b7c375da424a0a01faaf712834e316dfc5bd635802  Hessian/Domain.lean
+6c91dff7b019886ed7aa3f1fc1096f9db5305d243a0ac6248ae2d872ed3a720b  Hessian/Entire.lean
+dde6edc815a2c878f70d84cca5a9dd643fe9ffcfd1c8720bb3be9f79804192c2  Hessian/Equivalence.lean
+6741a0d0f9efb9a0fb1c2f953d4029a3ffaac7b42f75f5ef498838757d0ba020  Hessian/Error.lean
 57c0082310645bcfad3bdaf862af1103b85955c91f9b1ec4d0cf9ca689c51493  Hessian/EstAbsorb.lean
 3b6d034c96052d49aaaea8a43eb18d6d8c809df1823307d4c9ea9f9d3591695f  Hessian/EstAddition.lean
 0a4870f45baebffbb57be0be7652da6907a350fae9953764b8be9d29ccbda1b1  Hessian/EstAdditionPhi.lean
@@ -209,10 +511,10 @@ ba7d8b09e91b4b3d27ac408a94e04dcb6615fb15fe9d7361c73c07b77745bd67  Hessian/EstOne
 ce8063433f3dac8f8fbfc355f47f91a035defc8264b5db47b7f1a5940984bf60  Hessian/EstOrderDef.lean
 e917b697df936e3ed0417a2ca8e7eeb506351f5f82d73d6d3c0f484d72dd5ce5  Hessian/EstOrdered.lean
 7fc4a1a85b0999f7e1d145d5378bd46b7c86bcede01049f1604958be2744e9fc  Hessian/EstPair.lean
-a9687ca3bda3a5a54a94511db54d6e7ea3650893cb5cb4657f50cffc87eb99d3  Hessian/EstPaper.lean
-7f6951825398c4ceb804c32b435378765e4c143eb7ae306dfe9887dca7b2f1f4  Hessian/EstParts.lean
+395447dd861b42e738fc2bf437a3ce447b649e613c12f1387411de182fddc743  Hessian/EstPaper.lean
+cfc44f4e7d2c7399ed1d8b0be4f2a3ba00e4f3c30fcedd336c1835f600a56c76  Hessian/EstParts.lean
 fae07010ccaaf849adefce262d63b45b55018d6733871a116fb1ed516b187290  Hessian/EstPass.lean
-d6739afa5755a7a49903277d36e381c8f0b2e18201e79111be668c99d208f0de  Hessian/EstPatch.lean
+ba5ed419db0738a12360d4c56f9812b7c56fe11598541b89a977387473b5102d  Hessian/EstPatch.lean
 81f0e0682f4d1bb669c1f5e6ce905839dc7a1a8a5ae57ed70bef7cda9b8324d4  Hessian/EstPhi.lean
 18b765c44234896808e6824035bf5a37ee050ec76f8ef6f8f8cdb2482d03f17a  Hessian/EstPoincare.lean
 1602a691b932d1eb66237923bd7cf24a41ad1f56e7873531d3ddfd6f782d1e93  Hessian/EstPower.lean
@@ -239,7 +541,7 @@ f71bb38036ffb34255f1d31f7eb7d8df84f91fa1d4aa5d6f60baf3d67cba801f  Hessian/EstUni
 3c9691816759f78d1c3497d46bd6b05a598d8e8c4444c2bd4176ded652d6a8be  Hessian/EstWeakDiv.lean
 4fc1fa124e11c61294155dc91ebb0a0bc7bb9d48eb3dc289b9db98d8214b0a28  Hessian/EstWeightTest.lean
 5cbcd45569115f442b19cd239ad23b87e44d47aea1b084d04a6d694e921e6b8b  Hessian/EstWeighted.lean
-8992132c1d87fe9c7d0a2af7869f13d6d43f65cd7ed19d756b59816a252bf02f  Hessian/Existence.lean
+fab58e0bff50ffeb4ca1ca8bca6c03a87fb51319864b464a37dc28aaa2e165b5  Hessian/Existence.lean
 05374d7a3450e896e293379f3ebf4ce2350f00b69aa6f2bbe0bca568c06fea17  Hessian/Extension.lean
 8c38e98f3172ccd0a001cb62551e517486cd68955b13c83e82f0e8a5737b2841  Hessian/Flux.lean
 9fa059a38bf6e0a0aa5de39fa0d627f48f5b2998fcd27217a9a4d598518b6065  Hessian/GoodDensity.lean
@@ -259,12 +561,12 @@ e671ef86dc0028c2d58d9d29d87760463a69fa86e0b1b4d380144d549856c801  Hessian/Integr
 090a8bef7dbccf2c70fb5d5509ab74cf227c4b3f73ce196aa07cf1d4eebaf6c2  Hessian/IntegrationPatch.lean
 481bf9f898d552df4840b4446f6490a6976747b97fffd0bd2c9efda1aa36c119  Hessian/KernelIBP.lean
 2e727891381903c61b20f7b95a3eceee1c7a5d6319f46d100890a6c07dcfabcc  Hessian/KernelLimit.lean
-97b42b31efd91d85af6331e508596218fe902909fc050b05d7df5d8de6687a81  Hessian/LargeMaximum.lean
+c0dca3b256685d0efabeb05afab6f6fcfc5e1c9443caed88dca4382aa742305c  Hessian/LargeMaximum.lean
 3602c5bbd77db6f02f4a6399dac79438e593eadb55f4d590189493a03b5bc685  Hessian/Levels.lean
 0ee56a27b6dd11f7d2483a6be4eebf9ce5c66a759eb3ead6c73bbfd94398be79  Hessian/LinearKernel.lean
-0827969858bfe561276edc6001a0ddc6e16037fbe50b05ebe5adbadb840f6d8b  Hessian/LinearMaximum.lean
+fd6162e9a4428c5e8b38b4a0cf8e8ed9d8bcd2f0bd6d463545f97111301f654f  Hessian/LinearMaximum.lean
 56aa2e7c7a4dd4704b5e534e09b2671bbe96a3879afc693d8039b14b7db6474f  Hessian/LinearSmooth.lean
-2d9eaa4f87915e2aacd7988cf55c71c702fd1dbb0ebf86bdeb52be8613174c8d  Hessian/Liouville.lean
+1bd4ebaea3eddcfd3b94e03af4640ae4c8d696072f95ab130b2b1526288642f0  Hessian/Liouville.lean
 b43075fe4f543879ede4c4bc2da84a4c9da97f0bf993e13bc3f68d0ef3f50a0f  Hessian/LipContinuous.lean
 d65494106ef1ddcecce4bbe904aabcaa0a51d33eb980ac6631d08c8624d4241d  Hessian/LipCost.lean
 a7553b26d99951b3e77ae0101d9222a3bfad8e0ed69b96adae63d90c66b389e9  Hessian/LipCover.lean
@@ -282,16 +584,16 @@ ca30366dc26ac7b44b13857be317e75b057e853fc3b85eb08d4e8d1264964638  Hessian/LipMas
 7c1e7e4018bb0fda95a32b7e7e5480cf3e788ede3584501d1cee6915fca326a1  Hessian/LipRoof.lean
 26270b083e1b6ede21d9c2fdaf5a31555fbab245a40eb00788b574aa8b3a10f9  Hessian/LocalGrowth.lean
 b374257ac025b1f14af7e173d5af98e505d5f35682863130d7dedaf8bffee555  Hessian/LocalLaws.lean
-1e2ec1dec1800dd8cfd8a0ad2980d1609e6b738a46910b584c157fe02af7cb98  Hessian/Locality.lean
-79cd35774d609a46409cc973a54d0f0b1517fe362368cd9f3747d324e09762b4  Hessian/Manuscript.lean
+f080712f651af735f7846d06ea6ac8b2e3c32322d0c6d6d996a73245f2774870  Hessian/Locality.lean
+ac0b1af478b4eb81a4ae985664217be8f9bebd4534f5cf25ab51bfab88634ee5  Hessian/Manuscript.lean
 2bb55026ec009ddd143ff6f7f4173449b9caa37ac1689572e259abf0ff0b5d28  Hessian/Matrix.lean
-19e9e15d9f05e7941278a1d0ec2e43650d251831c8713408d82b45a1b4fe2be1  Hessian/Maximum.lean
-1689b55e7c531a412ef134a88ca994d118d838d45a9975e20e560776db8dba55  Hessian/MaximumAll.lean
+518e87c233f090bc1b9ac613cfef1fbaa70e1e9d2e865a7b0fcfa54d421babe5  Hessian/Maximum.lean
+35a9718eeb3c9c920b00584faf7d1fcee7945cdbe910f251f7e3fdbf8ad0e91f  Hessian/MaximumAll.lean
 5a98f4e72c5ac7ba3f41676a0f3c1e0b1327bdbd2dd2d7ee21ea9ce292a9e074  Hessian/Mix.lean
 db875cfa39bbca05779783ac978da809358634926d42715221e4f06ee0798310  Hessian/MixedCone.lean
-8dba274620c79e52541cfafc57c62b5974470d4d2e42d325c840bf9c43986a95  Hessian/Model.lean
+d2a7971ba4be8654c546f50e47dd09dbcc6ff6b14ea96a95a9bb444470cfe060  Hessian/Model.lean
 dde90380071b6f989bf0f18e424f0a250d4c7a88cf0eec1630711cb5b6d3086e  Hessian/Mollification.lean
-31bfe1b702dd2ef4ce842eb8366e88567091581143d0f224cda7098793bdc757  Hessian/Multipliers.lean
+a331ffcd0f49d2f90f426224eee386f7f8f9ee90d237e1107410a7e01dbf7aa8  Hessian/Multipliers.lean
 6ab8f16b51d71798322f181b47a1168f1c8c40eb7b21ceedb4ce043b3438596c  Hessian/Newton.lean
 de63dfcdf59418e43ab9b9be9cd13b43bd8ecdd1ea28ff21c190d0170a8129f8  Hessian/NewtonBase.lean
 27331baa50aba222e87fe39ed0a099e6a2ccf3c40a483a0c2c50bf89e7768b25  Hessian/NewtonCancellation.lean
@@ -348,8 +650,8 @@ b3668bb4bbc85ed43469aa1c0f6410a98b2333e4e7c0c74043d58f330f5c1165  Hessian/SpaceR
 150332555b0455f9e3fe8616dbd2151889517c30b65dbfb098525fcc00c93811  Hessian/SpaceScale.lean
 463814bd77030c4013ade085cc43fb8d0702075b3c1743e8ead1f6a79364a84f  Hessian/StableLine.lean
 1708e9167e75b9fe952d63742d50e39e140e2c2a2bafd181b9b59b65b127a785  Hessian/StableSigma.lean
-ff44f9f145bddcc0cfe6876f9dfb33e33b3124a43546944c62e5ec5d628d2079  Hessian/Step.lean
-f16116fe156a93d7863fd3f7daafd6251deeffdc9446b0a98c7351edde4bd899  Hessian/TW10General.lean
+5f409d54cce9c9acc6dbbd64cf104514f28ae7db644d6f3b83bca07747e33923  Hessian/Step.lean
+cd61e1e08929eff6d14b8cc33bfcbd8d2df4dd4ea67c3fd96cf65522167d9080  Hessian/TW10General.lean
 77b0dfdb52f4febd91117803a84ca361e7a590cd0dd3b3b98f738c5dda7992b0  Hessian/TW2Application.lean
 c2328d15423600efa5706a3675330580d9c93dc16c81d975a4b506effbcef2e6  Hessian/TW2Approximation.lean
 3f50d34bde1971da3016ab55f765649f28f4bed42fa9bda348486daffa1cfe0c  Hessian/TW2Assembly.lean
@@ -383,9 +685,9 @@ d1f73f7d94cbea15086b405fc2c7cf018e23bba0d55daa2ba26b48c4c5d338fa  Hessian/TW2Mea
 e3de39487a6d9e4689d6c5e53e3f623c14388fe2e2fcb32e5f008101cf185b6e  Hessian/TW2WeakLimit.lean
 6788ea195b0fd6e85efdd6cfd6e14daa79a5aed63abd0cec0e59871517281703  Hessian/Tangent.lean
 b909d3d563f072efe62c30f136b3497e3e0df218d459aa54c1238422c8f9d2cd  Hessian/TensorTrace.lean
-328dfade1609c0221e889fe5046a89392372c7a292093a7c3ea740e6c7db26eb  Hessian/TraceCollar.lean
+1a3db9f56a6de01be817f42c8bc27c034d90832ac5bac39dcb6194de830df244  Hessian/TraceCollar.lean
 0f85f908f92aeebfece3395eb881b7250725315e5390bc8e99ab044525a5a8a4  Hessian/Transport.lean
-1acab3ecabd91c1035a9b298ae23548ba5e31e5c46914f3c0eb1dd1704eb5d36  Hessian/Truncation.lean
+b1a1eea5b3aa419f63a78cfc6046330ff669a675e0ff02de5a90865db2939c64  Hessian/Truncation.lean
 fc1af12f440fbac2c3d40c3c333cb6b2e308cecee71473ca742462a0500c85bc  Hessian/UnitBarrier.lean
 ba26b7f51d279376657f9e7d2fff3792302dd730593615a1dec11e4c2e59514f  Hessian/UnitBarrierBound.lean
 d8d341c9e649142de6e6a74a78052e81837a20cd2653e957c3ae9ba3fa0460b0  Hessian/UnitBarrierShift.lean
@@ -394,18 +696,18 @@ bc24503d7348ee0c146ede1ebfe2adb9ede965bcc73c1597654e41cd3abd32c3  Hessian/UnitCl
 5f5bcb124f70689392befe3faaeb11170cb13067134efb3104c5bbd26dd9b538  Hessian/UnitContact.lean
 41d376b5711d334e22adc952b6590df9416b9923493b90dfd639a4dd785b90bb  Hessian/UnitDirichlet.lean
 d8270e29d0ee0e4f9fd81092e5c577e1da4b543d4f83ebd502fb2fc012b85a3c  Hessian/UnitPaste.lean
-4560bef451b42527f9228dc51de215151c3d9ac4110960b09aa901f3704abf15  Hessian/UnitPerron.lean
+df641157af37fdc3ac2bf4a99dd2d09e1248e36fedc174ba9d8905dfbfda58c5  Hessian/UnitPerron.lean
 8c41196e521f5d5aa5ae605e09a0b17998e00a65a7d9a03945b4dc4b401fbc94  Hessian/UnitProjection.lean
 155fc1c0924d12a8018a5339a769c497ff641f65a36d5a7f4f662e60794d7e48  Hessian/UnitProjectionMap.lean
 b16df2b335d8ef68c25aba563590134dc01ba7738cdae3ddfb8e970dbd0f5a44  Hessian/UnitProjectionRatio.lean
-95f954aa17dfa6f5379a02645fe23dad387e104c3e815816a6f358a61aa170c5  Hessian/UnitQuadratic.lean
+2506d75e9797b3cb909a1e66f8d770855d12e5f605f41d6924ac7b5fbcf546e4  Hessian/UnitQuadratic.lean
 bc95ac606ad61d57c140cc77cbe5ba9118f004716cb483dcd16cf60753a1070b  Hessian/UnitStable.lean
 6c7763f59cd5e9476da0fcba7fc0aed41f16422f4355917e224a67ff1cd8b107  Hessian/UnitSuper.lean
 11b6402bf7f07e219834464557c392ecaa346e29fcaf2f110d3a48d572a641a0  Hessian/UnitTest.lean
 25334cb4fb2ea73b0e8fe3c1e48daba0cc6b4fa7b611a4fb49ae82dc249dbc5b  Hessian/UnitTranslate.lean
-e2327c7597d72ad5febc23806286b57e3ff831a04f0922968cdfd49d60d9997c  Hessian/Verified.lean
+f96f1c847ca02a0ada3cdc7de370af05750696ec43d4bfd4c64afa86d0333f8d  Hessian/Verified.lean
 51707b3afd60ade5bc52d36f34f0c97c8f02909122d14613ac7d229867cc793b  Hessian/Window.lean
-7e6ee5251f253b090d00e9478f6a991a31f05517b655467159a5b9df15e119b0  Hessian/WindowChart.lean
+6e21a603da54b00c385af617ac8554c99b44edee0d21a9aa21866420f6962a48  Hessian/WindowChart.lean
 2d1daa61f04e356b943a385d29277dcb21b2f73a5e46f1ac626a833f8cc3b49c  Hessian/WindowClosure.lean
 de5b2f9d543dd452b47b8453b1892f6da805adb61b326c80f7d152c06c84b3ff  Hessian/WindowCompact.lean
 fcafa2a5a84d86f30fe054e1de3db78842fa1d03af4514ca2bc6bf1a1e2a8f09  Hessian/WindowError.lean
@@ -416,14 +718,14 @@ a82bbcc17aeeda54f0ac75f3df5e068ccb84306836b0acc2fb666dfa63995970  Hessian/Window
 492ca522e5bb96d84de04f38705f0934cf53a394b8b4c955742ea4bcd254e589  Hessian/WindowSelect.lean
 6f5e48abd925f7665bad8641e2c2d1bf6cbe706e9f3ce7fedceeb0b9f1a35a92  Hessian/WindowSubmean.lean
 04fe02c7a8a33321255571f3683dd387d4566cd940c7c70fc59b3aae1c5130bd  Hessian/WindowTest.lean
-a1a189128ae59e21a1749f78bd167ae9697ec121642a25c4b2ce774100723fe4  Hessian/WindowTheory.lean
+ff3a9dcbde17db49b8818e7a63161c5bb2e123acd72a180b810c0aa8d6df1b03  Hessian/WindowTheory.lean
 424e186988bc1bcf3ef8af772390cd42e27021ccbcf5634963343c1c968de690  Hessian/WindowTransfer.lean
 e4ef56c2aa85e3d7f0cb743f62043ab708eb1c71c1aa4a6a241ff6ee14e250a3  Hessian/WindowUpper.lean
 b67eed5a4937ff3bcaebed81ee212833a2078dbe9f9c6e985a4bdd6c7a2b32be  Hessian/WindowVague.lean
 6903bd68e30f047d592642e118394cfff7ee7b50a165cce2dc05d749d1fec7f6  Hessian/Zoom.lean
 4bb39d8ba8f1f7beb00973e53145b9b659b6bf84570ce2ccc98503a89faf711b  Hessian.lean
-88a415f08f2f60a1c7b2b16e51be938e6d3c515be015dbcc81ad788a657ca9ef  SectionFive.lean
-8274469b22051e9c4210014c29aef1e2c02491e5a567e58b87311cf353b36d20  Stability.lean
+dcc2b54258f77ffb3feea90b9bf41a5fce4b194c60e73f1fb0d5bb43ccb58119  SectionFive.lean
+33a25e5d4a641b74bce06bd96f8b4d249504d2def72c13b5a16c22fddf14aaa7  Stability.lean
 2ab257563ee97b3d0683f68bf053665bd69e92cfe2332ce47f9b5b896e97c615  StabilityClosure.lean
 72b3de7dfc8026b88f646d0a4b84b00f0264e3c784e430dd0958d83ffcbddfe3  StabilityClosureLimit.lean
 a8c980b7b7a7e86385ee747f3515c61f1d964c2d162ae3adc4190cb94d240f24  StabilityClosureTest.lean
@@ -436,5 +738,5 @@ b4f3bf3a5f58525eb5d480368a68fdacb6ed782bebe96450959d1b9e60d4015d  StabilityCompa
 084a2e38adb3e396eb2fc2314b11affcfd16c7884cdd7496b9573f06db698159  StabilityLinearPoint.lean
 cc0131af0b3f38971aea9088f5aecf274f77c9c68be14d7bfbc433ba3416b76c  StabilityLinearSmooth.lean
 3e5becc734b2d52c74ff106e862e047169d2d5c991f89ac3c5fc991241b2b29d  StabilityRadial.lean
-c90f4feb31fd683c4fe297a7b15f56cdd068be6efab2029569a55771f5c4c45e  StabilityTail.lean
-PASS  Reference update. Recompiled and replayed 16 modules with revised comments. Ran the core, Section 5, stability and existence audits, including (3.13).
+4f067f7c8c59b1908639b925ea558a1a2210a57499f45dd6f10b8756ae2a4551  StabilityTail.lean
+PASS  Reference update. Recompiled and replayed 46 changed modules. Ran the core, Section 5, stability and existence audits, including the six manuscript aliases.

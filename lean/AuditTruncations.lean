@@ -2,7 +2,7 @@ import SectionFiveTruncations
 import SectionFiveCriterion
 import Lean.Util.CollectAxioms
 
-/-! Audit the full statements of Proposition 5.3 and Corollary 5.4. -/
+/-! Audit the full statements of Proposition 5.4 and Corollary 5.5. -/
 open Lean
 set_option maxHeartbeats 12000000 in
 run_cmd do

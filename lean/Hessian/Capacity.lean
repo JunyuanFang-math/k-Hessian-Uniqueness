@@ -1,6 +1,6 @@
 import Hessian.Equivalence
 
-/-! The quantitative estimates and limit in Corollary 5.4. -/
+/-! The quantitative estimates and limit in Corollary 5.5. -/
 open MeasureTheory Filter Set
 open scoped ENNReal Topology
 noncomputable section
@@ -105,7 +105,7 @@ theorem scaledCap_limit (C : Calculus k Ω M) (P : PoleConstruction k Ω M)
 
 /-- Converse under the additional input of a continuous negative
 exhaustion of finite mass. This gives a convenient special case of the
-auxiliary functions used in Corollary 5.4. -/
+auxiliary functions used in Corollary 5.5. -/
 theorem boundary_of_scaledCap (C : Calculus k Ω M) (P : PoleConstruction k Ω M)
     (B : BoundaryLaws k Ω M) (N : Normalization k Ω M) (hΩ : Hyperconvex k Ω)
     {r : Ω → ℝ} (hr : ExhaustionFunction k r) (hf : IsFiniteMeasure (M (liftField r)))

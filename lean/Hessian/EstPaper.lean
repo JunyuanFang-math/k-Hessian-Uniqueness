@@ -3,7 +3,7 @@ import Hessian.EstIdentities
 import Hessian.EstContinuous
 import Hessian.EstUniformBall
 
-/-! Open-domain measures with the definition used at the start of Section 2.1. -/
+/-! The results of Subsection 2.1 for the viscosity class defined in Subsection 1.1. -/
 open MeasureTheory Set Filter Topology
 noncomputable section
 namespace Hessian.PaperPhi

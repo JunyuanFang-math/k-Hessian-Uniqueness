@@ -1,6 +1,6 @@
 import Hessian.Dirichlet
 
-/-! The last assertion of Corollary 1.2. Common finite boundary values
+/-! The last assertion of Theorem 1.1. Common finite boundary values
 imply the collar inequality even if the functions have interior poles. -/
 open Set Filter Topology
 noncomputable section

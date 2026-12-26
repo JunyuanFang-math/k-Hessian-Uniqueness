@@ -4,18 +4,18 @@ Let $1\le k\le n$, let $\Omega\subset\mathbb R^n$ be open, and let $u\in\Phi^k(\
 
 ## What Lean proves
 
-1. [Hessian.TW2.approximation](Hessian/ApproxCone.lean) proves the [original project goal](Hessian/TW2Goals.lean). The function $u$ is finite almost everywhere and belongs to $L^1_{\mathrm{loc}}(\Omega)$. There exists one sequence converging to $u$ in $L^1_{\mathrm{loc}}(\Omega)$ which, on each compact subset of $\Omega$, is eventually $C^2$ and $k$-admissible.
-2. [Hessian.TW2.admissible_approximation](Hessian/ApproxAdmissible.lean) proves the local decreasing approximation used in the proof of Lemma 2.1 of our manuscript. For every open $D\Subset\Omega$, there exist $v_j\in C^\infty(\mathbb R^n)$ such that
+1. [Hessian.TW2.approximation](Hessian/ApproxCone.lean#L81) proves the [original project goal](Hessian/TW2Goals.lean). The function $u$ is finite almost everywhere and belongs to $L^1_{\mathrm{loc}}(\Omega)$. There exists one sequence converging to $u$ in $L^1_{\mathrm{loc}}(\Omega)$ which, on each compact subset of $\Omega$, is eventually $C^2$ and $k$-admissible.
+2. [Hessian.TW2.admissible_approximation](Hessian/ApproxAdmissible.lean#L19) proves the local decreasing approximation used in the proof of Lemma 2.1 of our manuscript. For every open $D\Subset\Omega$, there exist $v_j\in C^\infty(\mathbb R^n)$ such that
    $$
    D^2v_j(x)\in\overline{\Gamma}_k,\qquad
    v_{j+1}(x)\le v_j(x),\qquad
    \lim_{j\to\infty}v_j(x)=u(x)\qquad (x\in D).
    $$
    The restrictions of the $v_j$ to $D$ also satisfy the quadratic-test definition. Convergence holds at every pole. The sequence may depend on $D$.
-3. [Hessian.Approx.representatives](Hessian/ApproxOrder.lean) proves that $u\le v$ almost everywhere implies $u\le v$ everywhere for two such representatives. This result uses only $k\ge1$ and openness of $\Omega$.
-4. [Hessian.Reg.whole_approximation](Hessian/RegRadial.lean) proves the statement before (3.5) on $\mathbb R^n$ for strictly negative functions. The same kernel works for both $U$ and $V$. The [proof of Lemma 3.1](LEMMA-3-1.md) explains how convergence at every pole also follows from almost everywhere convergence and the submean inequality.
+3. [Hessian.Approx.representatives](Hessian/ApproxOrder.lean#L44) proves that $u\le v$ almost everywhere implies $u\le v$ everywhere for two such representatives. This result uses only $k\ge1$ and openness of $\Omega$.
+4. [Hessian.Reg.whole_approximation](Hessian/RegRadial.lean#L73) proves the statement before (3.5) on $\mathbb R^n$ for strictly negative functions. The same kernel works for both $U$ and $V$. The [proof of Lemma 3.1](LEMMA-3-1.md) explains how convergence at every pole also follows from almost everywhere convergence and the submean inequality.
 
-These results start from the viscosity definition. The imported [Lemma 2.4 of Trudinger and Wang, Hessian measures II](Hessian/TW2Approximation.lean) [12] uses a separate definition in terms of submean inequalities for truncations. Its full equivalence and the monotonicity of an arbitrary family of standard radial mollifications are separate assertions. The construction here does not require either as a hypothesis.
+These results start from the viscosity definition. The imported [Lemma 2.4 of Trudinger and Wang, Hessian measures II](Hessian/TW2Approximation.lean) [46] uses a separate definition in terms of submean inequalities for truncations. Its full equivalence and the monotonicity of an arbitrary family of standard radial mollifications are separate assertions. The construction here does not require either as a hypothesis.
 
 ## Why the heat estimate is useful
 
@@ -68,6 +68,6 @@ If $\operatorname{tr}(B D^2h(x))>0$, the heat equation and continuity of the sec
 
 ## Passage to the measure
 
-[Hessian.TW2.smooth_limit](Hessian/EstMeasure.lean) proves existence of a local weak Radon limit along every admissible approximation. The [interleaving argument](Hessian/TW2Interleave.lean) identifies the limits, and the [diagonal argument](Hessian/TW2Diagonal.lean) proves weak continuity. [PaperPhi.weak](Hessian/EstPaper.lean) states the result using $C^2$ upper tests and compactly supported continuous test functions.
+[Hessian.TW2.smooth_limit](Hessian/EstMeasure.lean#L22) proves existence of a local weak Radon limit along every admissible approximation. The [interleaving argument](Hessian/TW2Interleave.lean) identifies the limits, and the [diagonal argument](Hessian/TW2Diagonal.lean) proves weak continuity. [PaperPhi.weak](Hessian/EstPaper.lean#L18) states the result using $C^2$ upper tests and compactly supported continuous test functions.
 
-The [estimates and weighted convergence argument](ESTIMATES.md) now supply the graphs and the diagonal weighted limit needed in Lemma 2.1. The heat comparison argument is local. The boundary condition and uniform total-mass bound in (1.3) impose further restrictions. See the [verification plan](PLAN.md) for the current scope of the uniqueness theorem.
+The [estimates and weighted convergence argument](ESTIMATES.md) now supply the graphs and the diagonal weighted limit needed in Lemma 2.1. The heat comparison argument is local. The boundary condition and uniform total-mass bound in (1.4) impose further restrictions. See the [verification plan](PLAN.md) for the current scope of the uniqueness theorem.

@@ -93,8 +93,8 @@ theorem radialZero {d : ℕ} (hd : 0 < d) {M : ℝ → ℝ}
   simpa using cmp
 
 /-- A pair of integral estimates on the low and high levels.
-For p = 2 these are the two squared bounds used in (3.16).
-For p = 3 they follow from (2.8), (3.17), and Hölder on bounded
+For p = 2 these are the two squared bounds used in (3.17).
+For p = 3 they follow from (2.8), (3.18), and Hölder on bounded
 levels, with the stronger bound C/L on the unsquared tail allowing C/L
 also for its cube once L ≥ 1. -/
 def SplitEstimate (p : ℕ) (f : ℕ → ℝ) (low : ℝ → ℕ → ℝ) : Prop :=
@@ -167,7 +167,7 @@ theorem RadialData.vanish {d p : ℕ} {M E D : ℕ → ℝ → ℝ}
 
 open MeasureTheory
 
-/-- (3.14) for locally finite measures. The hypothesis hupper is the
+/-- (3.15) for locally finite measures. The hypothesis hupper is the
 compact-set upper bound from local weak convergence. Z decreases to
 minus infinity almost everywhere for the *limiting measure*, whose
 support may be dense. The sets in the conclusion move with m. -/
@@ -297,7 +297,7 @@ theorem integralProduct {X : Type*} [MeasurableSpace X] {μ : Measure X}
 /-- S L m is the set of points on bounded levels. Here a is the
 energy, f the normalized error, and b an auxiliary integrable majorant.
 Constants (including the lower bound for |Z| on a compact set) are
-absorbed into b. For the estimate before (3.16), use q = 1 and b proportional to σ_j.
+absorbed into b. For the estimate before (3.17), use q = 1 and b proportional to σ_j.
 For (2.8), use q = 2 and b proportional to |p|²(σ_{j-2}+σ_{j-1}).
 The hypotheses then require only one power of L on high levels. -/
 def ProductBound {X : Type*} [MeasurableSpace X] (q : ℕ) (μ : Measure X)
@@ -361,7 +361,7 @@ noncomputable def mass {X : Type*} [MeasurableSpace X] (V : Measure X)
 vanishing of the entire order-zero energy. The analytic hypotheses
 still needed from the Hessian theory are explicit. In particular, the
 two-ball estimate and both product bounds must refer to the same
-sequence, along with the mass growth bound (3.19). The index i here
+sequence, along with the mass growth bound (3.20). The index i here
 is j - 1 in the paper; e and g are divided by n - j. -/
 theorem integralDescent {X : Type*} [TopologicalSpace X] [T2Space X]
     [MeasurableSpace X] [OpensMeasurableSpace X]

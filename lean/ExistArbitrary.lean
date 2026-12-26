@@ -47,7 +47,7 @@ theorem bounded_member {u : FieldOn Ω} (hu : Phi k u) (hz : ZeroTrace u)
   intro K _
   simp
 
-/-- Part (ii) of Theorem 1.3 from the intermediate smooth-data lemma.
+/-- Part (ii) of Theorem 1.4 from the intermediate smooth-data lemma.
 The mass bound, local weak limit, and the solution for the limit are
 all constructed in the proof. -/
 theorem existence_of_smooth (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)

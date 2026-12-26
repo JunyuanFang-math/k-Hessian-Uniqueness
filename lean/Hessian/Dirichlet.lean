@@ -51,14 +51,14 @@ theorem maximumInputs (C : Calculus k Ω M) (P : PoleConstruction k Ω M)
     rw [(C.shift hv i).2, sup_comm] at h
     exact h
 
-/-- Theorem 1.1, conditional on the two stated inputs. -/
+/-- Theorem 1.2, conditional on the two stated inputs. -/
 theorem maximum (C : Calculus k Ω M) (P : PoleConstruction k Ω M)
     (hu : Phi k u) (hv : Phi k v) {ν : Measure Ω} (a : ν ≤ M u) (b : ν ≤ M v) :
     ν ≤ M (u ⊔ v) := by
   obtain ⟨D⟩ := maximumInputs C P hu hv a b
   exact maximum_of_inputs D a b
 
-/-- A strictly convex quadratic below -1 is sufficient in Corollary 1.2. -/
+/-- A strictly convex quadratic below -1 is sufficient in Theorem 1.1. -/
 def StrictTest (k : ℕ) (Ω : Set (Point n)) (M : FieldOn Ω → Measure Ω) : Prop :=
   ∃ q : Ω → ℝ, Phi k (liftField q) ∧ (∀ x, q x ≤ -1) ∧
     ∃ c : ℝ≥0∞, c ≠ 0 ∧ c • dx Ω ≤ M (liftField q)
@@ -136,7 +136,7 @@ theorem unique_zero_trace (C : Calculus k Ω M) (P : PoleConstruction k Ω M)
   le_antisymm (compare_collar C P Q hu hv (zeroTrace_collar zu zv) same.ge)
     (compare_collar C P Q hv hu (zeroTrace_collar zv zu) same.le)
 
-/-- Precisely the boundary facts used for the reduction to Proposition 5.2.
+/-- Precisely the boundary facts used for the reduction to Proposition 5.3.
 The order assertion here is a statement about total masses only. -/
 structure BoundaryLaws (k : ℕ) (Ω : Set (Point n)) (M : FieldOn Ω → Measure Ω) : Prop where
   detect : DetectsVolume M (admissibleTests k Ω) (dx Ω)
@@ -171,7 +171,7 @@ theorem testInputs (C : Calculus k Ω M) (P : PoleConstruction k Ω M)
     have htz : t * z x ≤ 0 := mul_nonpos_of_nonneg_of_nonpos ht.le (hz.2 x).2
     exact (add_le_add (hu0 x) (EReal.coe_nonpos.mpr htz)).trans_eq (add_zero _)
 
-/-- Uniqueness in (1.3), conditional on the three declared inputs. -/
+/-- Uniqueness in the class (1.4) of Theorem 1.4(ii), conditional on the three declared inputs. -/
 theorem unique_boundary (C : Calculus k Ω M) (P : PoleConstruction k Ω M)
     (B : BoundaryLaws k Ω M) (hu : BoundaryClass k M u) (hv : BoundaryClass k M v)
     (same : M u = M v) : u = v := by

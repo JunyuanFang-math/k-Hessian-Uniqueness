@@ -1,7 +1,7 @@
 import Hessian.Truncation
 import Hessian.Existence
 
-/-! Both directions of Proposition 5.3, relative to the same stated
+/-! Both directions of Proposition 5.4, relative to the same stated
 background calculus and the construction at common poles. -/
 open MeasureTheory Filter Set
 open scoped ENNReal Topology

@@ -68,7 +68,7 @@ variable [TopologicalSpace X] [T2Space X] [OpensMeasurableSpace X]
 def BranchLocality (M : FieldOn X → Measure X) (w v : FieldOn X) : Prop :=
   ∀ E : Set X, MeasurableSet E → E ⊆ {x | v x < w x} → M (w ⊔ v) E = M w E
 
-/-- Hypotheses for a single ordered pair in Proposition 5.2. -/
+/-- Hypotheses for a single ordered pair in Proposition 5.3. -/
 structure TestInputs (k : ℕ) (M : FieldOn X → Measure X) (tests : Set (X → ℝ))
     (u v : FieldOn X) : Prop where
   measU : Measurable u
@@ -83,7 +83,7 @@ structure TestInputs (k : ℕ) (M : FieldOn X → Measure X) (tests : Set (X →
 
 variable {k : ℕ} {M : FieldOn X → Measure X} {tests : Set (X → ℝ)} {u v : FieldOn X}
 
-/-- Proposition 5.2, conditional on the input data above. -/
+/-- Proposition 5.3, conditional on the input data above. -/
 theorem quantitative_comparison [IsFiniteMeasure (M v)]
     (D : TestInputs k M tests u v) {t : ℝ} (ht : 0 < t) :
     ENNReal.ofReal t ^ k * capacity M tests (gapSet u v t) ≤ (M v - M u) univ := by
@@ -139,7 +139,7 @@ theorem weak_comparison {dx : Measure X} [IsFiniteMeasure (M v)]
   intro x hx
   exact mem_iUnion.mpr (shift_exists (finiteAbove x) (lt_of_not_ge hx))
 
-/-- Inputs about the strict quadratic perturbations in Corollary 1.2.
+/-- Inputs about the strict quadratic perturbations in Theorem 1.1.
 The set K i is a compact neighborhood of the perturbation region. -/
 structure CollarInputs (k : ℕ) (M : FieldOn X → Measure X) (dx : Measure X)
     (u v : FieldOn X) where

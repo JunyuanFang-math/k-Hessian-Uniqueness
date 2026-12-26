@@ -2,7 +2,7 @@ import Hessian.LinearKernel
 import Hessian.LinearSmooth
 import Hessian.EstGraph
 
-/-! Theorem 1.1 for the Laplacian. Mollify both branches with the same
+/-! Theorem 1.2 for the Laplacian. Mollify both branches with the same
 kernel. The smooth maximum retains the convolution of any common measure
 lower bound, including its part on the common pole set. -/
 open MeasureTheory Set Filter Topology Metric
@@ -135,7 +135,7 @@ theorem mass (hΩ : IsOpen Ω) (hu : HasHessian 1 u μ) (hv : HasHessian 1 v τ)
 
 end LinearMax
 
-/-- The linear endpoint of Theorem 1.1, for arbitrary measure data. -/
+/-- The linear endpoint of Theorem 1.2, for arbitrary measure data. -/
 theorem Verified.maximum_one {n : ℕ} {Ω : Set (Point n)} (hn : 1 ≤ n) (hΩ : IsOpen Ω)
     {u v : FieldOn Ω} (hu : Phi 1 u) (hv : Phi 1 v) {ν : Measure Ω}
     (a : ν ≤ hessianMeasure 1 u) (b : ν ≤ hessianMeasure 1 v) :

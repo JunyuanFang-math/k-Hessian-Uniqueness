@@ -69,7 +69,7 @@ theorem existence_of_polynomial_balls (hk : 1 ≤ k) (hkn : k ≤ n)
     ∃! u, BoundaryClass k (hessianMeasure k) u ∧ hessianMeasure k u = μ :=
   existence_of_smooth hk hkn ho (smooth_of_polynomial_balls hk hkn ho h) μ
 
-/-- Theorem 1.3(ii) for k = 1. No Dirichlet theorem is assumed. -/
+/-- Theorem 1.4(ii) for k = 1. No Dirichlet theorem is assumed. -/
 theorem existence_1_3_linear (hn : 1 ≤ n) (ho : Hyperconvex 1 Ω)
     (μ : Measure Ω) [IsFiniteMeasure μ] :
     ∃! u, BoundaryClass 1 (hessianMeasure 1) u ∧ hessianMeasure 1 u = μ :=

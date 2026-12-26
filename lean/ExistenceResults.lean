@@ -2,7 +2,7 @@ import ExistDiameter
 import ExistPolyUnit
 import ExistDirect
 
-/-! Theorem 1.3 for all k, with independent reductions to classical
+/-! Theorem 1.4 for all k, with independent reductions to classical
 ball problems and a second proof for k = 1 by polynomial inversion. -/
 open MeasureTheory Set Filter Topology Metric
 noncomputable section
@@ -48,7 +48,7 @@ theorem theorem_1_3_linear (hn : 1 ≤ n) (ho : Hyperconvex 1 Ω)
   obtain ⟨v,hv,hm,_,ht⟩ := stability_1_3 le_rfl hn ho hs hb hl
   rwa [uniq v ⟨hv,hm⟩] at ht
 
-/-- The two assertions of Theorem 1.3 for the same solution. -/
+/-- The two assertions of Theorem 1.4 for the same solution. -/
 theorem theorem_1_3 (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
     (μ : Measure Ω) [IsFiniteMeasure μ] :
     ∃ u, BoundaryClass k (hessianMeasure k) u ∧ hessianMeasure k u = μ ∧
@@ -63,5 +63,8 @@ theorem theorem_1_3 (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
   intro s hs hb hl
   obtain ⟨v,hv,hm,_,ht⟩ := stability_1_3 hk hkn ho hs hb hl
   rwa [uniq v ⟨hv,hm⟩] at ht
+
+-- Current manuscript number, with the original declaration retained.
+alias Paper.theorem_1_4 := theorem_1_3
 
 end Hessian.Verified
