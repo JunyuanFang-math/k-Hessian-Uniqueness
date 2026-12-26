@@ -1,5 +1,7 @@
 # Lean verification of the real \(k\)-Hessian manuscript
 
+[Verification.txt](Verification.txt) summarizes the checks. [Statements.txt](Statements.txt) displays the hypotheses and conclusions printed by Lean. Run [`./review`](review) after the build to reproduce the statements and their axiom dependencies.
+
 The manuscript places integration by parts in Lemma 2.2, the Newton tensor properties in Proposition 2.4, the support hypothesis of Lemma 3.1 in (3.3) and the growth estimate in Lemma 3.2. The [verification log](verification.log) and [file check](notation-check.log) record earlier editions. In those editions Lemmas 4.2 and 4.3 appeared in reverse order. The Lean declaration names retain that numbering.
 
 See the [verification plan](PLAN.md) for the status of the current manuscript. The [proof guide](ESTIMATES.md) lists the checked statements for the measure theorem, the estimates in Section 2 and the weighted convergence argument.

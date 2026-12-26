@@ -1,0 +1,52 @@
+UNIQUENESS FOR THE k-HESSIAN EQUATION WITH MEASURE DATA
+Lean verification summary
+
+All five audits passed. Lean reports only propext, Classical.choice and
+Quot.sound for the main results. All 387 Lean source files match the
+checksums recorded in section-five-current.log.
+
+1   Main results
+────────────────
+The theorem names below are in Hessian.Verified.Paper. The line numbers
+refer to the hypotheses and conclusions printed by Lean in Statements.txt.
+
+Paper             Result                       Lean name             Lines
+Theorem 1.1       Comparison                   theorem_1_1           10–19
+                  Uniqueness                   unique_trace          21–27
+Theorem 1.2       Maximum inequality           theorem_1_2           29–34
+Definition 1.3    Weak zero boundary data      Hessian.BoundaryClass 36–52
+Theorem 1.4(i)    Stability                    stability_1_4         68–82
+Theorem 1.4(ii)   Existence and uniqueness     theorem_1_4_ii        84–87
+Theorem 1.4       Both parts together          theorem_1_4           89–104
+
+2   Axiom audit
+───────────────
+Audit file                  Proof modules    Theorem declarations
+Audit.lean                            311                   3,402
+AuditSectionFive.lean                   1                       5
+AuditStability.lean                    14                      88
+AuditExistence.lean                    49                     331
+AuditTruncations.lean                   6                      33
+Total                                 381                   3,859
+
+The counts include auxiliary declarations and aliases. Explicit hypotheses
+appear in the theorem statements. Comparing them with the paper is a
+separate mathematical check. PLAN.md explains where the proofs differ.
+
+3   Build and kernel replay
+───────────────────────────
+Lean 4.36.0    Mathlib 5198cccbd08903b21c25f2438420d2548117b13c
+Lean sources at commit 21e182429fce58ea2b316d320fd4060d489024fa
+
+The latest checks were incremental. All 52 changed proof modules passed
+compilation and kernel replay. The other 329 proof modules were reused.
+The two records are reference-update.log (46 modules) and
+section-five-current.log (6 modules).
+
+4   Reproduce the checks
+────────────────────────
+After the setup in the repository README, run these commands from lean/.
+
+    ./verify                            # Full build, audits and kernel replay
+    ./review                            # Print statements and axioms
+    ./review | diff -u Statements.txt -  # Compare with the saved output

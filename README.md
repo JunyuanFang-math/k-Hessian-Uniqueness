@@ -1,6 +1,8 @@
 # Uniqueness for the real k-Hessian equation with measure data
 
-This repository contains the Lean 4 formalization. The [verification plan](lean/PLAN.md) matches the results in the paper with their Lean statements and explains where the proofs differ. The [proof guide](lean/README.md) describes the modules and their dependencies.
+**Start with [Verification.txt](lean/Verification.txt)** for a summary of the Lean checks. [Statements.txt](lean/Statements.txt) gives the hypotheses, conclusions and axiom dependencies of the main results in manuscript order.
+
+The [verification plan](lean/PLAN.md) matches each result with its Lean declaration and explains where the proofs differ. The [proof guide](lean/README.md) describes the modules and their dependencies.
 
 ## Main results
 
@@ -49,6 +51,8 @@ If you already have a built mathlib checkout at this commit, set `MATHLIB_ROOT` 
 The [full check](lean/verify) builds the local modules from source, runs the five audits and replays the proof modules in the Lean kernel. After a successful run, the compiled objects remain in `lean/.build/`. From `lean/`, use `./verify-stability`, `./verify-existence` or `./verify-section-five` to repeat a focused check against the recorded dependencies.
 
 ## Verification records
+
+After building the project, run [`./review`](lean/review) from `lean/` to print the selected statements and their axiom dependencies. To compare them with the saved output, run `./review | diff -u Statements.txt -`.
 
 The [reference update](lean/reference-update.log) records the checks of the six manuscript aliases and the revised modules, including the trace and positivity check for (3.14). The [Subsection 5.2 record](lean/section-five-current.log) includes SHA-256 hashes of all 387 Lean sources. To compare the files to that record on macOS, run the following from `lean/`.
 

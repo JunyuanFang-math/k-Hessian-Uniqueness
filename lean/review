@@ -1,0 +1,67 @@
+#!/bin/bash
+# Print the signatures and axiom dependencies from the compiled project.
+set -euo pipefail
+cd "$(dirname "$0")"
+exec ./check --stdin <<'LEAN'
+import Hessian
+import ExistenceResults
+import SectionFiveTruncations
+import SectionFiveCriterion
+
+open Hessian Hessian.Verified MeasureTheory Filter Set Topology
+set_option format.width 90
+
+#eval IO.println "UNIQUENESS FOR THE k-HESSIAN EQUATION WITH MEASURE DATA\nSelected statements and definitions printed by Lean"
+#eval IO.println "\nThe headings follow the paper. Original Lean names are retained in Sections 3–5.\nFieldOn Ω denotes extended real-valued functions on Ω. For these functions,\n⊔ denotes the pointwise maximum and ⊥ denotes negative infinity.\nAn assertion that holds eventually in cocompact Ω holds outside a compact subset of Ω.\nThe equivalence paperPhi_iff below relates the two formulations of k-convexity."
+#eval IO.println "\nTheorem 1.1   Comparison and uniqueness\n──────────────────────────────────────"
+#print CollarOrder
+#eval IO.println "\nComparison"
+#check Paper.theorem_1_1
+#print axioms Paper.theorem_1_1
+#eval IO.println "\nUniqueness for common finite boundary limits"
+#check Paper.unique_trace
+#print axioms Paper.unique_trace
+
+#eval IO.println "\nTheorem 1.2   Maximum inequality (1.3)\n──────────────────────────────────────"
+#check Paper.theorem_1_2
+#print axioms Paper.theorem_1_2
+
+#eval IO.println "\nDefinition 1.3   Weak zero boundary data (1.4)\n──────────────────────────────────────────────"
+#print BoundaryClass
+#print ZeroTrace
+#print MassBound
+#print LocalL1
+
+#eval IO.println "\nTheorem 1.4   Stability, existence and uniqueness\n────────────────────────────────────────────────"
+#print Hyperconvex
+#print GlobalL1
+#eval IO.println "\n(i)   Stability under (1.5)"
+#check Paper.stability_1_4
+#print axioms Paper.stability_1_4
+#eval IO.println "\n(ii)  Existence and uniqueness"
+#check Paper.theorem_1_4_ii
+#print axioms Paper.theorem_1_4_ii
+#eval IO.println "\nBoth parts for the same solution"
+#check Paper.theorem_1_4
+#print axioms Paper.theorem_1_4
+
+#eval IO.println "\nAdmissibility and the Hessian measure\n─────────────────────────────────────"
+#print PaperPhi
+#check paperPhi_iff
+#check PaperPhi.graph
+#check PaperPhi.weak
+
+#eval IO.println "\nLemma 3.1   Proportionality\n───────────────────────────"
+#check Verified.lemma_3_1
+#print axioms Verified.lemma_3_1
+
+#eval IO.println "\nProposition 5.3   Quantitative comparison (5.6)\n───────────────────────────────────────────────"
+#check Verified.proposition_5_2
+#print axioms Verified.proposition_5_2
+#eval IO.println "\nProposition 5.4   Characterization by truncations\n────────────────────────────────────────────────"
+#check Verified.proposition_5_3
+#print axioms Verified.proposition_5_3
+#eval IO.println "\nCorollary 5.5   Characterization by capacity\n───────────────────────────────────────────"
+#check Verified.corollary_5_4
+#print axioms Verified.corollary_5_4
+LEAN

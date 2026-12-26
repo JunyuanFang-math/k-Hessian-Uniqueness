@@ -1,0 +1,171 @@
+UNIQUENESS FOR THE k-HESSIAN EQUATION WITH MEASURE DATA
+Selected statements and definitions printed by Lean
+
+The headings follow the paper. Original Lean names are retained in Sections 3–5.
+FieldOn Ω denotes extended real-valued functions on Ω. For these functions,
+⊔ denotes the pointwise maximum and ⊥ denotes negative infinity.
+An assertion that holds eventually in cocompact Ω holds outside a compact subset of Ω.
+The equivalence paperPhi_iff below relates the two formulations of k-convexity.
+
+Theorem 1.1   Comparison and uniqueness
+──────────────────────────────────────
+def Hessian.CollarOrder : {n : ℕ} → {Ω : Set (Point n)} → FieldOn ↑Ω → FieldOn ↑Ω → Prop :=
+fun {n} {Ω} u v => ∀ (δ : ℝ), 0 < δ → ∀ᶠ (x : ↑Ω) in cocompact ↑Ω, u x ≤ v x + ↑δ
+
+Comparison
+Hessian.Verified.Paper.theorem_1_1 {n k : ℕ} {Ω : Set (Point n)} {u v : FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hu : PaperPhi k u) (hv : PaperPhi k v)
+  (hm : hessianMeasure k v ≤ hessianMeasure k u) (hc : CollarOrder u v) : u ≤ v
+'Hessian.Verified.Paper.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Uniqueness for common finite boundary limits
+Hessian.Verified.Paper.unique_trace {n k : ℕ} {Ω : Set (Point n)} {u v : FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : IsOpen Ω) (hb : Bornology.IsBounded Ω) (hu : PaperPhi k u) (hv : PaperPhi k v)
+  (he : hessianMeasure k u = hessianMeasure k v) {φ : ↑(frontier Ω) → ℝ}
+  (tu : ∀ (y : ↑(frontier Ω)), Tendsto u (comap (fun x => ↑x) (𝓝 ↑y)) (𝓝 ↑(φ y)))
+  (tv : ∀ (y : ↑(frontier Ω)), Tendsto v (comap (fun x => ↑x) (𝓝 ↑y)) (𝓝 ↑(φ y))) : u = v
+'Hessian.Verified.Paper.unique_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Theorem 1.2   Maximum inequality (1.3)
+──────────────────────────────────────
+Hessian.Verified.Paper.theorem_1_2 {n k : ℕ} {Ω : Set (Point n)} {u v : FieldOn ↑Ω} {ν : Measure ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (ho : IsOpen Ω) (hu : PaperPhi k u) (hv : PaperPhi k v) (a : ν ≤ hessianMeasure k u)
+  (b : ν ≤ hessianMeasure k v) : ν ≤ hessianMeasure k (u ⊔ v)
+'Hessian.Verified.Paper.theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Definition 1.3   Weak zero boundary data (1.4)
+──────────────────────────────────────────────
+def Hessian.BoundaryClass : {n : ℕ} → {Ω : Set (Point n)} → ℕ → (FieldOn ↑Ω → Measure ↑Ω) → FieldOn ↑Ω → Prop :=
+fun {n} {Ω} k M u =>
+  Phi k u ∧
+    ∃ v,
+      (∀ (i : ℕ), Phi k (v i) ∧ ZeroTrace (v i) ∧ ∃ C, ∀ (x : ↑Ω), ↑(-C) ≤ v i x ∧ v i x ≤ ↑C) ∧
+        LocalL1 (dx Ω) v u ∧ MassBound fun i => M (v i)
+def Hessian.ZeroTrace.{u_1} : {X : Type u_1} → [TopologicalSpace X] → FieldOn X → Prop :=
+fun {X} [TopologicalSpace X] u => Tendsto u (cocompact X) (𝓝 0)
+def Hessian.MassBound.{u_1} : {X : Type u_1} → [inst : MeasurableSpace X] → (ℕ → Measure X) → Prop :=
+fun {X} [MeasurableSpace X] ρ => ∃ C, C ≠ ⊤ ∧ ∀ (i : ℕ), (ρ i) univ ≤ C
+def Hessian.LocalL1.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → [TopologicalSpace X] → Measure X → (ℕ → FieldOn X) → FieldOn X → Prop :=
+fun {X} [MeasurableSpace X] [TopologicalSpace X] dx v u =>
+  ∀ (K : Set X),
+    IsCompact K → Tendsto (fun i => ∫⁻ (x : X) in K, ENNReal.ofReal |(v i x).toReal - (u x).toReal| ∂dx) atTop (𝓝 0)
+
+Theorem 1.4   Stability, existence and uniqueness
+────────────────────────────────────────────────
+def Hessian.Hyperconvex : {n : ℕ} → ℕ → Set (Point n) → Prop :=
+fun {n} k Ω =>
+  IsOpen Ω ∧
+    IsPreconnected Ω ∧
+      Ω.Nonempty ∧
+        Bornology.IsBounded Ω ∧
+          ∃ r, Continuous r ∧ Phi k (liftField r) ∧ (∀ (x : ↑Ω), r x < 0) ∧ ZeroTrace (liftField r)
+def Hessian.GlobalL1.{u_1} : {X : Type u_1} →
+  [inst : MeasurableSpace X] → Measure X → (ℕ → FieldOn X) → FieldOn X → Prop :=
+fun {X} [MeasurableSpace X] dx v u =>
+  Tendsto (fun i => ∫⁻ (x : X), ENNReal.ofReal |(v i x).toReal - (u x).toReal| ∂dx) atTop (𝓝 0)
+
+(i)   Stability under (1.5)
+Hessian.Verified.Paper.stability_1_4 {n k : ℕ} {Ω : Set (Point n)} {s : ℕ → FieldOn ↑Ω} {μ : Measure ↑Ω} (hk : 1 ≤ k)
+  (hkn : k ≤ n) (ho : Hyperconvex k Ω) (hs : ∀ (i : ℕ), BoundaryClass k (hessianMeasure k) (s i))
+  (hb : MassBound fun i => hessianMeasure k (s i)) [IsFiniteMeasure μ]
+  (hl :
+    ∀ (ψ : ↑Ω → ℝ),
+      Continuous ψ →
+        HasCompactSupport ψ →
+          Tendsto (fun i => ∫ (x : ↑Ω), ψ x ∂hessianMeasure k (s i)) atTop (𝓝 (∫ (x : ↑Ω), ψ x ∂μ))) :
+  ∃ u,
+    BoundaryClass k (hessianMeasure k) u ∧
+      hessianMeasure k u = μ ∧
+        (∀ (v : FieldOn ↑Ω), BoundaryClass k (hessianMeasure k) v → hessianMeasure k v = μ → v = u) ∧
+          GlobalL1 (dx Ω) s u
+'Hessian.Verified.Paper.stability_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+(ii)  Existence and uniqueness
+Hessian.Verified.Paper.theorem_1_4_ii {n k : ℕ} {Ω : Set (Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
+  (μ : Measure ↑Ω) [IsFiniteMeasure μ] : ∃! u, BoundaryClass k (hessianMeasure k) u ∧ hessianMeasure k u = μ
+'Hessian.Verified.Paper.theorem_1_4_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Both parts for the same solution
+Hessian.Verified.Paper.theorem_1_4 {n k : ℕ} {Ω : Set (Point n)} (hk : 1 ≤ k) (hkn : k ≤ n) (ho : Hyperconvex k Ω)
+  (μ : Measure ↑Ω) [IsFiniteMeasure μ] :
+  ∃ u,
+    BoundaryClass k (hessianMeasure k) u ∧
+      hessianMeasure k u = μ ∧
+        (∀ (v : FieldOn ↑Ω), BoundaryClass k (hessianMeasure k) v → hessianMeasure k v = μ → v = u) ∧
+          ∀ (s : ℕ → FieldOn ↑Ω),
+            (∀ (i : ℕ), BoundaryClass k (hessianMeasure k) (s i)) →
+              (MassBound fun i => hessianMeasure k (s i)) →
+                (∀ (ψ : ↑Ω → ℝ),
+                    Continuous ψ →
+                      HasCompactSupport ψ →
+                        Tendsto (fun i => ∫ (x : ↑Ω), ψ x ∂hessianMeasure k (s i)) atTop (𝓝 (∫ (x : ↑Ω), ψ x ∂μ))) →
+                  GlobalL1 (dx Ω) s u
+'Hessian.Verified.Paper.theorem_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Admissibility and the Hessian measure
+─────────────────────────────────────
+structure Hessian.PaperPhi {n : ℕ} {Ω : Set (Point n)} (k : ℕ) (u : FieldOn ↑Ω) : Prop
+number of parameters: 4
+fields:
+  Hessian.PaperPhi.upper : UpperSemicontinuous u
+  Hessian.PaperPhi.noTop : ∀ (x : ↑Ω), u x ≠ ⊤
+  Hessian.PaperPhi.proper : ∀ (x : ↑Ω), ∃ y ∈ connectedComponent x, u y ≠ ⊥
+  Hessian.PaperPhi.test : ∀ (x : ↑Ω) (f : Point n → ℝ),
+      ContDiffAt ℝ 2 f ↑x → u x = ↑(f ↑x) → (∀ᶠ (y : ↑Ω) in 𝓝 x, u y ≤ ↑(f ↑y)) → closedCone k (hessian f ↑x)
+constructor:
+  Hessian.PaperPhi.mk {n : ℕ} {Ω : Set (Point n)} {k : ℕ} {u : FieldOn ↑Ω} (upper : UpperSemicontinuous u)
+    (noTop : ∀ (x : ↑Ω), u x ≠ ⊤) (proper : ∀ (x : ↑Ω), ∃ y ∈ connectedComponent x, u y ≠ ⊥)
+    (test :
+      ∀ (x : ↑Ω) (f : Point n → ℝ),
+        ContDiffAt ℝ 2 f ↑x → u x = ↑(f ↑x) → (∀ᶠ (y : ↑Ω) in 𝓝 x, u y ≤ ↑(f ↑y)) → closedCone k (hessian f ↑x)) :
+    PaperPhi k u
+Hessian.paperPhi_iff {n k : ℕ} {Ω : Set (Point n)} {u : FieldOn ↑Ω} (hk : 1 ≤ k) (_hkn : k ≤ n) (hΩ : IsOpen Ω) :
+  PaperPhi k u ↔ Phi k u
+Hessian.PaperPhi.graph {n k : ℕ} {Ω : Set (Point n)} {u : FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  (hu : PaperPhi k u) : HasHessian k u (hessianMeasure k u)
+Hessian.PaperPhi.weak {n k : ℕ} {Ω : Set (Point n)} {u : FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n) (hΩ : IsOpen Ω)
+  {w : ℕ → FieldOn ↑Ω} (hw : ∀ (i : ℕ), PaperPhi k (w i)) (hu : PaperPhi k u) (hl : LocalL1 (dx Ω) w u) {φ : ↑Ω → ℝ}
+  (hc : Continuous φ) (hs : HasCompactSupport φ) :
+  Tendsto (fun i => ∫ (x : ↑Ω), φ x ∂hessianMeasure k (w i)) atTop (𝓝 (∫ (x : ↑Ω), φ x ∂hessianMeasure k u))
+
+Lemma 3.1   Proportionality
+───────────────────────────
+Hessian.Verified.lemma_3_1 {n k : ℕ} (hk : 1 ≤ k) (hkn : k ≤ n) {u v : FieldOn ↑univ} (hu : PaperPhi k u)
+  (hv : PaperPhi k v) (su : ∀ (x : ↑univ), u x < 0) (sv : ∀ (x : ↑univ), v x < 0)
+  (hc : (hessianMeasure k (Reg.composite u v)) {x | ⊥ < u x + v x} = 0) : ∃ c, 0 < c ∧ ∀ (x : ↑univ), u x = ↑c * v x
+'Hessian.Verified.lemma_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Proposition 5.3   Quantitative comparison (5.6)
+───────────────────────────────────────────────
+Hessian.Verified.proposition_5_2 {n k : ℕ} {Ω : Set (Point n)} {u v : FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : Hyperconvex k Ω) (hu : PaperPhi k u) (hu0 : u ≤ 0) (hv : BoundaryClass k (hessianMeasure k) v) {t : ℝ}
+  (ht : 0 < t) :
+  ENNReal.ofReal t ^ k * cap k (hessianMeasure k) (gapSet u v t) ≤ (hessianMeasure k v - hessianMeasure k u) univ
+'Hessian.Verified.proposition_5_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Proposition 5.4   Characterization by truncations
+────────────────────────────────────────────────
+Hessian.Verified.proposition_5_3 {n k : ℕ} {Ω : Set (Point n)} {u : FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : Hyperconvex k Ω) (hu : PaperPhi k u) (hu0 : u ≤ 0) (μ : Measure ↑Ω) [IsFiniteMeasure μ] :
+  ∃ d s,
+    μ = d + s ∧
+      BorelDecomposes k (hessianMeasure k) d s ∧
+        (∀ (d' s' : Measure ↑Ω), μ = d' + s' → BorelDecomposes k (hessianMeasure k) d' s' → d = d' ∧ s = s') ∧
+          (BoundaryClass k (hessianMeasure k) u ∧ hessianMeasure k u = μ ↔ TruncatedTests k (hessianMeasure k) u d s) ∧
+            (BoundaryClass k (hessianMeasure k) u ∧ hessianMeasure k u = μ ∨ TruncatedTests k (hessianMeasure k) u d s →
+              s = μ.restrict (pole u) ∧
+                ∀ (t : ℝ),
+                  0 < t →
+                    ∀ (ω : Measure ↑Ω),
+                      hessianMeasure k (cut u t) = d.restrict (above u t) + ω → ω univ = μ {x | u x ≤ ↑(-t)})
+'Hessian.Verified.proposition_5_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Corollary 5.5   Characterization by capacity
+───────────────────────────────────────────
+Hessian.Verified.corollary_5_4 {n k : ℕ} {Ω : Set (Point n)} {u : FieldOn ↑Ω} (hk : 1 ≤ k) (hkn : k ≤ n)
+  (ho : Hyperconvex k Ω) (hu : PaperPhi k u) (hu0 : u ≤ 0) :
+  (BoundaryClass k (hessianMeasure k) u ↔ liminf (scaledCap k (hessianMeasure k) u) (𝓝[>] 0) < ⊤) ∧
+    (BoundaryClass k (hessianMeasure k) u →
+      Tendsto (scaledCap k (hessianMeasure k) u) (𝓝[>] 0) (𝓝 ((hessianMeasure k u) univ)))
+'Hessian.Verified.corollary_5_4' depends on axioms: [propext, Classical.choice, Quot.sound]
