@@ -1,0 +1,405 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,margin=1.12in,headheight=14pt,headsep=18pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amssymb,mathtools,microtype}
+\usepackage{esint}
+\usepackage{needspace}
+% Keep theorem headings and their hyperlink targets with the opening lines.
+\AddToHook{env/definition/before}{\needspace{3\baselineskip}}
+\AddToHook{env/theorem/before}{\needspace{5\baselineskip}}
+\AddToHook{env/lemma/before}{\needspace{3\baselineskip}}
+\usepackage{xcolor,cite}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!50!black]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathcal F}
+\newcommand{\loc}{\mathrm{loc}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\eps}{\varepsilon}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Div}{div}
+\DeclareMathOperator{\Hcap}{Cap}
+\DeclareMathOperator{\supp}{supp}
+\newcommand{\weak}{\rightharpoonup}
+\newcommand{\Ph}{\Phi^k}
+% Anchors for the proof steps in the accompanying notation notes.
+\newcommand{\notationmark}[1]{\leavevmode\phantomsection\label{#1}}
+\allowdisplaybreaks[1]
+\raggedbottom
+\setlength{\emergencystretch}{1.1em}
+\title[Alternative proofs for the Lean formalization]{Alternative proofs for the Lean formalization}
+\author[J. Fang]{Junyuan Fang}
+\author[N. C. Phuc]{Nguyen Cong Phuc}
+\date{}
+\newcommand{\leanfile}[2]{\href{https://github.com/JunyuanFang-math/k-Hessian-Uniqueness/blob/main/lean/#1}{#2}}
+\begin{document}
+\maketitle
+
+This note accompanies our paper \emph{Uniqueness for the $k$-Hessian equation with measure data}. We use the notation of the paper and retain the letters B and C for the alternative proofs. References to numbered results and equations outside these appendices refer to the paper.
+
+\smallskip
+Appendix~\ref{directliouville} gives the \leanfile{Hessian/PaperLiouville.lean}{direct proof of Lemma~4.3}. Appendix~\ref{alternative} treats \leanfile{Stability.lean}{stability} and \leanfile{ExistDirect.lean}{existence} in Theorem~1.4. We explain after Lemma~\ref{smoothlemma} how the Lean proof replaces the classical Dirichlet problem with variable density by a construction with constant density on balls.
+
+\appendix
+\setcounter{section}{1}
+\section{An alternative proof of the Liouville lemma}\label{directliouville}
+
+Let $2\le k\le n$ and let $h\in\Ph(\R^n)$ satisfy $\mu_k[h]=0$ and
+\[
+ \fint_{B_R}|h|\dd x=o(R)\qquad\text{as }R\to\infty.
+\]
+Lemma~4.3 asserts that $h$ is constant. The main step is to construct a $k$-convex majorant $w$ of a smooth approximation $f$ of $h$ and to estimate $f(y)-w(x)$ in terms of $|x-y|$. Since $\mu_k[h]=0$, it follows from \eqref{altmass} below that $w$ and $f$ have the same limit in $L^1(B_R)$. Passing to the limit in \eqref{altlip}, we then obtain an interior Lipschitz estimate for $h$.
+
+\begin{lemma}\label{majorantlemma}
+Let $2\le k\le n$ and let $R,M>0$. Suppose that $f$ is smooth and $k$-convex in a neighborhood of $\overline B_{3R}$ and that $\fint_{B_{3R}}|f|\dd x\le M$. Then there exists $w\in\Ph(B_R)\cap C(\overline B_R)$ such that $w\ge f$ in $B_R$, $w=f$ on $\partial B_R$ and
+\begin{equation}\label{altlip}
+ f(y)-w(x)\le\frac{CM}{R}|x-y|,\qquad x,y\in B_{R/2},
+\end{equation}
+where $C=C(n,k)$. Moreover,
+\begin{equation}\label{altmass}
+ \left(\int_{B_R}(w-f)\dd x\right)^k\le C(n,k,R)\int_{B_R}F_k[f]\dd x.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\notationmark{altprojection}We first establish a matrix estimate to prove the $k$-convexity of $w$. Let $H\in\overline\Gamma_k$ and let $e$ be a unit vector such that $e\cdot He\le-a$ for some $a>0$. For the orthogonal projection $P=I-e\otimes e$ onto $e^\perp$, we claim that
+\[
+ PHP-\eps a I\in\Gamma_k
+\]
+for some $\eps=\eps(n,k)>0$. Indeed, let $Z\coloneqq PHP$. Averaging $H$ with its reflection across $e^\perp$ and using the convexity of $\overline\Gamma_k$, we obtain
+\[
+ \frac{1}{2}\big(H+(I-2e\otimes e)H(I-2e\otimes e)\big)
+ =Z+(e\cdot He)e\otimes e\in\overline\Gamma_k.
+\]
+Since $Ze=0$, it follows by expansion in an orthonormal basis with first vector $e$ that
+\[
+ 0\le\sigma_j(Z)+(e\cdot He)\sigma_{j-1}(Z),\qquad 1\le j\le k.
+\]
+As $\sigma_0(Z)=1$ and $e\cdot He\le-a$, we obtain by induction that $\sigma_j(Z)\ge a\sigma_{j-1}(Z)>0$ for $1\le j\le k$. In particular, $a^i\sigma_{j-i}(Z)\le\sigma_j(Z)$ for $0\le i\le j\le k$. Hence, for $1\le j\le k$,
+\begin{align*}
+ \sigma_j(Z-\eps a I)
+ &=\sum_{i=0}^j\binom{n-j+i}{i}(-\eps a)^i\sigma_{j-i}(Z)\\
+ &\ge\sigma_j(Z)\left(1-\sum_{i=1}^j\binom{n-j+i}{i}\eps^i\right)>0
+\end{align*}
+provided $\eps=\eps(n,k)>0$ is sufficiently small. This proves the claim.
+
+\smallskip
+\notationmark{altweight}We now construct the majorant $w$. For $x\in B_R$, we define
+\[
+ \chi(x)\coloneqq 1-\frac{|x|^2}{R^2},\qquad L(x)\coloneqq R\chi(x),\qquad
+ A(x)\coloneqq\frac{KM}{R\chi(x)^{n+2}}\qquad\text{and}\qquad \lambda(x)\coloneqq\frac{JA(x)}{L(x)},
+\]
+where the constants $J\ge1$ and $K\ge1$ will be chosen in this order, depending only on $n$ and $k$. For $t\ge0$, let
+\[
+ p(x,t)\coloneqq\max\left\{\frac{A(x)t}{2},\,A(x)t-\lambda(x)t^2\right\}.
+\]
+\notationmark{altmajorant}We define $w$ by
+\[
+ w(x)\coloneqq\max_{y\in\overline B_{2R}}\{f(y)-p(x,|y-x|)\},\qquad x\in B_R.
+\]
+Since $f$ and $p$ are continuous and $\overline B_{2R}$ is compact, we have $w\in C(B_R)$. Taking $y=x$, we see that $w\ge f$. Moreover, since $A(x)\to\infty$ as $x\to\partial B_R$, $A(x)/2$ exceeds the Lipschitz constant of $f$ on $\overline B_{2R}$ for $x$ near $\partial B_R$. It follows from $p(x,t)\ge A(x)t/2$ that $w=f$ near $\partial B_R$. Thus $w$ extends continuously to $\overline B_R$. For $x,y\in B_{R/2}$, by the definition of $w$ we have
+\[
+ f(y)-w(x)\le p(x,|y-x|)\le A(x)|y-x|.
+\]
+Since $\chi(x)\ge3/4$ in $B_{R/2}$, this proves \eqref{altlip}.
+
+\smallskip
+Next, we prove that $w$ is $k$-convex. Let $x\in B_R$ be fixed and let $y$ be a maximizer in the definition of $w(x)$. For simplicity, we write $d\coloneqq|y-x|$ and omit the argument $x$ in $L,A$ and $\lambda$. We claim that for any $0<\theta<1$, we have $d\le\theta L$ provided $K=K(n,\theta)$ is sufficiently large. Indeed, let $r=\theta L/4$ and suppose that $d>4r$. Then $p(x,d)>2Ar$, whereas $p(x,|z-x|)\le Ar$ for $z\in B_r(x)$. By the choice of $y$, it follows that $f(z)\le f(y)-Ar$ in $B_r(x)$. Since $f$ is subharmonic and $B_R(y)\subset B_{3R}$, we have $f(y)\le\fint_{B_R(y)}|f|\dd z\le3^nM$. Consequently,
+\[
+ Ar\le 3^nM+\fint_{B_r(x)}|f|\dd z\le 3^nM+\left(\frac{3R}{r}\right)^n M.
+\]
+Multiplying both sides by $r^n$ and using $r\le R$, we obtain
+\[
+ K\left(\frac{\theta}{4}\right)^{n+1}\frac{MR^n}{\chi(x)}
+ =Ar^{n+1}\le 2\cdot 3^nMR^n,
+\]
+which is impossible for $K>2\cdot3^n(4/\theta)^{n+1}$, since $\chi(x)\le1$.
+
+\smallskip
+Taking $\theta=1/(4J)$ and choosing $K$ as above, we have $d\le L/(4J)\le R/4$. In particular, $y\in B_{2R}$ and $\lambda d\le A/4$. If $d=0$, then $f$ touches $w$ from below at $x$. Suppose now that $d>0$ and let
+\[
+ e\coloneqq\frac{y-x}{d},\qquad P\coloneqq I-e\otimes e\qquad\text{and}\qquad H\coloneqq D^2f(y).
+\]
+Since $\lambda d\le A/4$, we have $p(z,t)=A(z)t-\lambda(z)t^2$ for $(z,t)$ near $(x,d)$. By the choice of $y$, the function $t\mapsto f(y+te)-A(d+t)+\lambda(d+t)^2$ attains a local maximum at $t=0$. Consequently, $e\cdot He\le-2\lambda$. As $H\in\overline\Gamma_k$, it follows from the matrix estimate with $a=2\lambda$ that
+\begin{equation}\label{altmargin}
+ PHP-2\eps\lambda I\in\Gamma_k.
+\end{equation}
+
+To apply \eqref{altmargin}, we vary $y$ only in directions perpendicular to $e$. For $z$ near $x$, we have $y+P(z-x)\in B_{2R}$ and
+\[
+ |y+P(z-x)-z|=d-e\cdot(z-x).
+\]
+\notationmark{altsupport}It follows from the definition of $w$ that
+\[
+ w(z)\ge f(y+P(z-x))-\psi(z),
+\]
+where $\psi(z)\coloneqq p(z,d-e\cdot(z-x))$ and equality holds at $z=x$. By differentiation, we have $D^2\psi(x)=-2\lambda e\otimes e+E$, where
+\[
+ E\coloneqq dD^2A-d^2D^2\lambda-(DA-2dD\lambda)\otimes e-e\otimes(DA-2dD\lambda).
+\]
+Since $|DL|\le2$ and $D^2L=-(2/R)I$, it follows from the definitions of $A$ and $\lambda$ that
+\[
+ |D^j A|\le C(n)\frac{A}{L^j}\qquad\text{and}\qquad
+ |D^j\lambda|\le C(n)\frac{\lambda}{L^j},\qquad j=1,2.
+\]
+Using these estimates together with $A/L=\lambda/J$ and $d\le\theta L$, we obtain
+\[
+ \|E\|\le C(n)\lambda\left(\frac{1+\theta}{J}+\theta+\theta^2\right).
+\]
+Recalling that $\theta=1/(4J)$, we can now choose $J=J(n,k)$ sufficiently large so that $\|E\|\le\eps\lambda$. This also determines $K=K(n,k)$. Hence $D^2\psi(x)\le\eps\lambda I$. By Taylor's formula, for $z$ sufficiently close to $x$, we have
+\[
+ \psi(z)\le\psi(x)+D\psi(x)\cdot(z-x)+\eps\lambda|z-x|^2.
+\]
+It follows that the function
+\[
+ q(z)\coloneqq f(y+P(z-x))-\psi(x)-D\psi(x)\cdot(z-x)-\eps\lambda|z-x|^2
+\]
+touches $w$ from below at $x$, with $D^2q(x)=PHP-2\eps\lambda I\in\Gamma_k$ by \eqref{altmargin}. For $d=0$, we take $q=f$. In either case, if $\varphi\in C^2$ touches $w$ from above at $x$, then $\varphi-q$ has a local minimum at $x$. Thus $D^2\varphi(x)\ge D^2q(x)$, and hence $D^2\varphi(x)\in\overline\Gamma_k$. This proves the $k$-convexity of $w$.
+
+\smallskip
+\notationmark{altlevels}It remains to prove \eqref{altmass}. For $t>0$, let
+\[
+ q_t(x)\coloneqq\frac{t}{R^2+1}(|x|^2-R^2-1)\qquad\text{and}\qquad v_t\coloneqq\max\{f,w+q_t\}.
+\]
+Since $w=f$ and $q_t<0$ on $\partial B_R$, the functions $v_t$ and $f$ agree near $\partial B_R$. On the other hand, as $q_t\ge-t$ in $B_R$, we have $v_t=w+q_t$ on the open set $E_t\coloneqq\{w-f>t\}$. By Lemma~2.1 and \textup{(2.1)}, we obtain
+\[
+ \binom nk\left(\frac{2t}{R^2+1}\right)^k |E_t|
+ =\mu_k[q_t](E_t)\le\mu_k[v_t](E_t)
+ \le\mu_k[v_t](B_R)=\mu_k[f](B_R),
+\]
+where the last equality follows from \textup{(2.3)} of Lemma~2.2. For every $s>0$, it follows that
+\begin{align*}
+ \int_{B_R}(w-f)\dd x
+ &=\int_0^\infty |E_t|\dd t\le s|B_R|+\sum_{i=0}^\infty 2^i s|E_{2^i s}|\\
+ &\le s|B_R|+C(n,k,R)s^{1-k}\mu_k[f](B_R),
+\end{align*}
+where we used $k>1$ in the last inequality. If the integral on the left is positive, we take $s=\frac12\fint_{B_R}(w-f)\dd x$ and absorb the first term into the left-hand side. This proves \eqref{altmass}.
+\end{proof}
+
+\begin{proof}[Proof of Lemma~4.3]
+\notationmark{liouvillealt}Let $R>0$ be fixed. By standard mollification, we can choose a sequence of smooth $k$-convex functions $h_\ell$ converging to $h$ in $L^1_{\loc}(\R^n)$. Thus, for all sufficiently large $\ell$,
+\[
+ \fint_{B_{3R}}|h_\ell|\dd x\le M\coloneqq 1+\fint_{B_{3R}}|h|\dd x.
+\]
+We denote by $\widehat h_\ell$ the majorant of $h_\ell$ given by \Cref{majorantlemma}. By weak continuity, $\mu_k[h_\ell]\weak\mu_k[h]=0$ locally in $\R^n$. Testing against a nonnegative function in $C_c(\R^n)$ equal to one on $\overline B_R$, we obtain
+\[
+ \lim_{\ell\to\infty}\int_{B_R} F_k[h_\ell]\dd x=0.
+\]
+It follows from \eqref{altmass} that $\widehat h_\ell\to h$ in $L^1(B_R)$. Passing to a subsequence, we may assume that both $h_\ell$ and $\widehat h_\ell$ converge pointwise to $h$ on a set of full measure in $B_R$ on which $h$ is finite. Letting $\ell\to\infty$ in \eqref{altlip} and interchanging $x$ and $y$, we have
+\[
+ |h(y)-h(x)|\le\frac{C(n,k)}{R}\left(1+\fint_{B_{3R}}|h|\dd z\right)|y-x|
+\]
+for all $x,y\in B_{R/2}$ belonging to this set. Taking the union of the exceptional sets over all positive integer radii, we may let $R\to\infty$ for every pair $x,y$ outside a single null set. By the growth assumption on $h$, it follows that $h$ is constant almost everywhere and hence everywhere by taking ball averages.
+\end{proof}
+
+\section{Alternative arguments for existence and stability}\label{alternative}
+
+Let $1\le k\le n$ and let $\Omega$ be a bounded $k$-hyperconvex domain. We fix $\zeta\in\Ph(\Omega)\cap C(\overline\Omega)$ with $\zeta<0$ in $\Omega$ and $\zeta=0$ on $\partial\Omega$. Recall that $u\in\Ph(\Omega)$ belongs to $\F_k(\Omega)$ if it is a local $L^1$ limit of bounded $k$-convex functions with zero boundary limits and uniformly bounded total Hessian masses.
+
+\smallskip
+Theorem~1.4 asserts existence and uniqueness in $\F_k(\Omega)$ for every finite nonnegative Radon measure $\mu$ on $\Omega$. Its stability assertion is that if $u_i\in\F_k(\Omega)$, $\sup_i\mu_k[u_i](\Omega)<\infty$ and $\mu_k[u_i]\weak\mu$ locally weakly in $\Omega$, then $u_i$ converges in $L^1(\Omega)$ to the unique solution with datum $\mu$. We first establish uniform integrability directly on $\Omega$. To prove existence, we solve the Dirichlet problem for smooth data with compact support and then apply part~\textup{(i)} to an approximation of $\mu$ on the same domain.
+
+\subsection{Direct estimates for uniform integrability}\label{directbounds}
+
+\begin{lemma}\label{directlemma}
+Let $M\ge0$ be fixed. Then the family of all $v\in\F_k(\Omega)$ satisfying $\mu_k[v](\Omega)\le M$ is uniformly integrable in $\Omega$. Moreover, for every $v\in\F_k(\Omega)$, we have the estimate \textup{(5.7)}
+\[
+ \int_\Omega |v|\dd x\le C(n,k)(\operatorname{diam}\Omega)^{n+2-n/k}\mu_k[v](\Omega)^{1/k}.
+\]
+\end{lemma}
+
+\begin{proof}
+Let $v\in\F_k(\Omega)$ satisfy $\mu_k[v](\Omega)\le M$. We write $d=\operatorname{diam}\Omega$ and let $x_0\in\Omega$ be fixed.
+
+\smallskip
+\notationmark{tailbound}We first consider the case $k>1$. Let $\phi(x)\coloneqq|x-x_0|^2/d^2-1$. Since $-1\le\phi\le0$ in $\Omega$ and $\mu_k[\phi]=c\dd x$, where $c=\binom nk(2/d^2)^k$, it follows from \textup{(5.5)} and \textup{(5.9)} that
+\[
+ c t^k|\{v<-t\}|\le t^k\Hcap_k(\{v<-t\},\Omega)\le M,\qquad t>0.
+\]
+As $v\le0$, it follows that for every measurable set $E\subset\Omega$ and every $a>0$,
+\begin{align*}
+ \int_E |v|\dd x
+ &\le a|E|+\sum_{\ell=0}^\infty 2^{\ell+1}a\,|\{v<-2^\ell a\}|\\
+ &\le a|E|+\frac{2M}{ca^{k-1}}\sum_{\ell=0}^\infty 2^{-\ell(k-1)}
+ \le a|E|+\frac{4M}{ca^{k-1}}.
+\end{align*}
+Choosing first $a$ large and then $|E|$ small, we obtain uniform integrability.
+
+\smallskip
+\notationmark{linearfield}For $k=1$, the series above diverges. In this case, we use the difference of two truncations. For $j\ge1$, let
+\[
+ a_j\coloneqq\max\{v,j\zeta\}\qquad\text{and}\qquad b_j\coloneqq\max\left\{a_j,-\frac{1}{j}\right\}.
+\]
+Since $v\le a_j\le b_j\le0$, both functions have mass at most $M$ by \textup{(5.2)} of Lemma~5.1. Moreover, $b_j=a_j$ near $\partial\Omega$ since $a_j$ has zero boundary limits.
+
+\smallskip
+Let $j$ be fixed. We extend $b_j-a_j$ by zero and denote its mollification by $g$. For all sufficiently small radii, $g\ge0$ and $\supp g$ lies in a fixed compact subset of $\Omega$. On this set, $g$ is the difference of the mollifications of $b_j$ and $a_j$ with the same kernel. By weak continuity, the mass of each mollified Laplacian on this set is at most $M+1$ for all sufficiently small radii. Thus $\|\Delta g\|_{L^1(\R^n)}\le2(M+1)$. Integrating by parts twice, we obtain
+\[
+ n\int_{\R^n}g\dd x=\frac12\int_{\R^n}|x-x_0|^2\Delta g\dd x\le d^2(M+1).
+\]
+\notationmark{linearaverage}To estimate $\int_E g\dd x$ for a compact set $E\subset\Omega$, we choose a nonnegative radial function $\eta\in C_c^\infty(B_1)$ depending only on $n$ and having integral one. Writing $\eta(z)=\eta_0(|z|)$, we define $\psi(z)\coloneqq\int_{|z|}^\infty s\eta_0(s)\dd s$ and
+\[
+ A(t)\coloneqq\int_E\int_{\R^n}\eta(z)g(x+tz)\dd z\dd x,\qquad 0\le t\le1.
+\]
+As $D\psi(z)=-z\eta(z)$, it follows by integration by parts in $z$ that
+\[
+ A'(t)=t\int_E\int_{\R^n}\psi(z)\Delta g(x+tz)\dd z\dd x.
+\]
+Consequently, $|A'(t)|\le t\|\psi\|_{L^1(\R^n)}\|\Delta g\|_{L^1(\R^n)}\le C$ for $0\le t\le1$. On the other hand, by a change of variables, $A(\delta)\le\|\eta\|_\infty\delta^{-n}|E|\|g\|_{L^1(\R^n)}$ for $0<\delta\le1$. Combining these two estimates, we obtain
+\[
+ \int_E g\dd x=A(0)\le A(\delta)+C\delta\le C\big(\delta+\delta^{-n}|E|\big),
+\]
+where $C=C(n,d,M)$ is independent of $v$, $j$ and the mollification radius. Letting the mollification radius tend to zero, we obtain the same estimate for $b_j-a_j$. Since $-1/j\le b_j\le0$ and $a_j\to v$ in $L^1_{\loc}(\Omega)$, we have $b_j-a_j\to|v|$ in $L^1(E)$. Thus the estimate holds for $|v|$ and, by inner regularity, for every measurable set $E\subset\Omega$. Choosing first $\delta$ and then $|E|$ small, we obtain uniform integrability.
+
+\smallskip
+It remains to prove \textup{(5.7)}. Let $M=\mu_k[v](\Omega)$. If $M=0$, then $v=0$ by Proposition~5.3. For $k>1$ and $M>0$, \textup{(5.7)} follows by taking $E=\Omega$ and $a=d^{2-n/k}M^{1/k}$ in the estimate for $\int_E|v|\dd x$ and using $|\Omega|\le(2d)^n$. For $k=1$, we apply the integration by parts estimate to $\lambda a_j$ and $\lambda b_j$, whose Laplacian masses are at most $\lambda M$ for $\lambda>0$. Dividing by $\lambda$ and letting the mollification radius tend to zero, we obtain
+\[
+ \int_E(b_j-a_j)\dd x\le d^2\left(M+\frac{1}{\lambda}\right)
+\]
+for every compact set $E\subset\Omega$. Letting first $\lambda\to\infty$ and then $j\to\infty$, we obtain $\int_\Omega|v|\dd x\le d^2M$ by inner regularity. This proves \textup{(5.7)}.
+\end{proof}
+
+By \Cref{directlemma}, we can now apply the compactness argument in Subsection~5.1 of the paper to complete the proof of Theorem~1.4\,\textup{(i)}.
+
+\subsection{The Dirichlet problem with smooth data}\label{smoothproblem}
+
+For $k>n/2$, Gehring \cite[proof of Theorem 1.5(3)]{Geh} used replacements on balls to identify the Hessian measure of the Perron envelope. Here we apply the same argument to a minimizing sequence of continuous subsolutions. In this way, we can treat the full range $1\le k\le n$ without assuming continuity of the limit.
+
+\begin{lemma}\label{smoothlemma}
+Let $0\le f\in C_c^\infty(\Omega)$. Then there exists a bounded $v\in\Ph(\Omega)$ such that
+\[
+ \mu_k[v]=f\dd x\quad\text{in }\Omega\qquad\text{and}\qquad \lim_{x\to\partial\Omega}v(x)=0.
+\]
+\end{lemma}
+
+\begin{proof}
+\notationmark{barrierdata}Let $R>0$ be such that $\overline\Omega\subset B_R$ and let $q(x)\coloneqq A(|x|^2-R^2)$, where $A>0$ is chosen so that $F_k[q]\ge f$. Since $\zeta<0$ on the compact set $\supp f$, we can choose $L>0$ such that $b\coloneqq\max\{q,L\zeta\}$ agrees with $q$ in a neighborhood of $\supp f$. Thus $\mu_k[b]\ge f\dd x$ in $\Omega$ and $b=0$ on $\partial\Omega$.
+
+\smallskip
+\notationmark{competitors}We denote by $\mathcal W$ the class of all $w\in\Ph(\Omega)\cap C(\Omega)$ such that $b\le w\le0$ and $\mu_k[w]\ge f\dd x$ in $\Omega$. Since $b\in\mathcal W$, we can choose a sequence $(w_j)$ in $\mathcal W$ such that
+\[
+ \int_\Omega(-w_j)\dd x\longrightarrow m\coloneqq\inf_{w\in\mathcal W}\int_\Omega(-w)\dd x.
+\]
+Since $b\le w_j\le0$, by local compactness we may assume that $w_j\to v$ in $L^1_{\loc}(\Omega)$ for some $v\in\Ph(\Omega)$. By taking ball averages, we have $b\le v\le0$ everywhere. In particular, $v$ is bounded and has zero boundary limits. To identify $\mu_k[v]$, we replace each $w_j$ on a ball $B\Subset\Omega$ by a solution with the same boundary values. By the choice of $(w_j)$, the resulting sequence will have the same limit $v$.
+
+\smallskip
+\notationmark{ballsolution}Let $B=B_r(y)\Subset\Omega$ be fixed. We first show that for every $w\in\mathcal W$, there exists $p\in\Ph(B)\cap C(\overline B)$ such that
+\[
+ \mu_k[p]=f\dd x\quad\text{in }B\qquad\text{and}\qquad p=w\quad\text{on }\partial B.
+\]
+Let $Q(x)\coloneqq |x-y|^2/r^2-2$. Then $-2\le Q\le-1$ in $B$ and $F_k[Q]=c>0$. For $\eps_i\coloneqq1/i$, $i\ge1$, we can choose polynomials $a_i$ and $g_i$ such that
+\[
+ f<a_i<f+c\eps_i^k\qquad\text{and}\qquad |g_i-w|\le\eps_i\quad\text{on }\overline B.
+\]
+For the first inequality, it suffices to approximate $f+c\eps_i^k/2$ with uniform error less than $c\eps_i^k/2$. We consider the Dirichlet problem
+\[
+ F_k[p_i]=a_i\quad\text{in }B\qquad\text{and}\qquad p_i=g_i\quad\text{on }\partial B.
+\]
+For $k\ge2$, since $\min_{\overline B}a_i>0$, the existence of a smooth $k$-convex solution $p_i$ follows from \cite[Theorem 3.2]{TW2}. We only need this result for polynomial data on the unit ball. Indeed, the function $z\mapsto p_i(y+rz)/r^2$ has Hessian $D^2p_i(y+rz)$ and the transformed data are again polynomials.
+
+\smallskip
+\notationmark{poisson}For $k=1$, we look for a solution of the form $p_i=g_i+(|x-y|^2-r^2)P$, where $P$ is a polynomial. On the space of polynomials of degree at most $\ell$, the linear map
+\[
+ P\longmapsto\Delta\big((|x-y|^2-r^2)P\big)
+\]
+is injective by the maximum principle and hence surjective. Thus, for $\ell$ sufficiently large, we can solve for $P$ with right-hand side $a_i-\Delta g_i$.
+
+\smallskip
+Let $t=\eps_i+\eps_j$. Since $Q=-1$ on $\partial B$, we have $p_i+tQ\le p_j$ on $\partial B$. Moreover, by \textup{(2.1)} and the choice of $a_i$ and $a_j$,
+\[
+ \mu_k[p_i+tQ]\ge(a_i+ct^k)\dd x\ge a_j\dd x=\mu_k[p_j].
+\]
+It follows from Theorem~1.1 that $p_i+tQ\le p_j$ in $B$. Interchanging $i$ and $j$ and using $Q\ge-2$, we obtain $\|p_i-p_j\|_{L^\infty(B)}\le2t$. Thus $(p_i)$ converges uniformly on $\overline B$ to some $p\in\Ph(B)\cap C(\overline B)$ with $p=w$ on $\partial B$. As $a_i\to f$ uniformly, by weak continuity we have $\mu_k[p]=f\dd x$ in $B$.
+
+\smallskip
+\notationmark{replacement}By Theorem~1.1, we have $w\le p\le0$ in $B$. Let $\widehat w=p$ in $B$ and $\widehat w=w$ in $\Omega\setminus B$. We claim that $\widehat w\in\mathcal W$. Indeed, $\widehat w$ is continuous and $k$-convex, since at each point of $\partial B$ a test function touching $\widehat w$ from above also touches $w$ from above. As $\mu_k[\widehat w]=f\dd x$ in $B$, it remains to verify the measure inequality on $\Omega\setminus B$, including $\partial B$. To this end, we follow the argument of Gehring \cite[Lemma 3.1]{Geh}. For every compact set $K\subset\Omega\setminus B$ and every $\delta>0$, $\max\{w,\widehat w-\delta\}$ agrees with $w$ in a neighborhood of $K$. Since these functions converge uniformly to $\widehat w$ as $\delta\to0^+$, it follows by weak continuity that
+\[
+ \mu_k[\widehat w](K)\ge\limsup_{\delta\to0^+}\mu_k[\max\{w,\widehat w-\delta\}](K)=\mu_k[w](K).
+\]
+By inner regularity, it follows that $\mu_k[\widehat w]\ge\mu_k[w]\ge f\dd x$ on $\Omega\setminus B$. This proves the claim.
+
+\smallskip
+Finally, we replace each $w_j$ on the same ball $B$. Since $\widehat w_j\ge w_j$ and $\widehat w_j\in\mathcal W$, it follows from the definition of $m$ that
+\[
+ \|\widehat w_j-w_j\|_{L^1(\Omega)}
+ =\int_\Omega(-w_j)\dd x-\int_\Omega(-\widehat w_j)\dd x
+ \le\int_\Omega(-w_j)\dd x-m\longrightarrow0.
+\]
+Thus $\widehat w_j\to v$ in $L^1_{\loc}(\Omega)$. Since $\mu_k[\widehat w_j]=f\dd x$ in $B$, it follows by weak continuity that $\mu_k[v]=f\dd x$ in $B$. As $B\Subset\Omega$ is arbitrary, the proof is complete.
+\end{proof}
+
+\subsection*{The ball replacement in Lean}\label{leanreplacement}
+
+We outline the modification of the proof of Lemma~\ref{smoothlemma} used in Lean. Further details are given in the \leanfile{NONLINEAR.md}{proof guide}. It suffices to bound the mass of the replacement on each ball. Let $B\Subset\Omega$ be a ball and let $c>0$ satisfy $f\le c$ in $B$. For $w\in\mathcal W$, we use a solution $p\in\Ph(B)\cap C(\overline B)$ of
+\[
+ \mu_k[p]=c\dd x\quad\text{in }B\qquad\text{and}\qquad p=w\quad\text{on }\partial B.
+\]
+To obtain $p$, we first consider polynomial boundary data $g$ on $\partial B_1$. For $\eps>0$, we construct a semiconcave obstacle $O$ on $\R^n$ whose envelope $u$ satisfies
+\[
+ u<O\quad\text{in }B_1\qquad\text{and}\qquad g\le u\le g+\eps\quad\text{on }\partial B_1.
+\]
+Here $u$ is the supremum of continuous functions below $O$ admitting at each point a $C^2$ lower support $\phi$ with admissible Hessian and $F_k[\phi]\ge1$ at that point. The envelope inherits semiconcavity and solves $F_k[u]=1$ in the viscosity sense in $B_1$. For large $A$, $A|x|^2-u$ is convex, so superadditivity gives $\mu_k[u]\le\mu_k[A|x|^2]$. Thus there is no singular mass. At almost every $x\in B_1$, comparison with perturbations of the quadratic Taylor polynomial gives, for each $0<t<1$ and all sufficiently small $r>0$,
+\[
+ t^{n+1}|B_r(x)|\le\mu_k[u](B_r(x))\le t^{-(n+1)}|B_r(x)|.
+\]
+By the Besicovitch covering theorem, letting $t\to1^-$ gives $\mu_k[u]=\dd x$ in $B_1$. Uniform approximation of the boundary data, Theorem~1.1 of the paper, weak continuity and rescaling now yield $p$.
+
+\smallskip
+Since $p$ need not dominate $w$, we take $\widehat w=\max\{p,w\}$ in $B$ and $\widehat w=w$ elsewhere. By Theorem~1.2 of the paper and the preceding argument on $\Omega\setminus B$, $\widehat w\in\mathcal W$. For $\delta>0$, $\max\{p,w-\delta\}$ agrees with $p$ near $\partial B$. Hence, by weak continuity and Lemma~2.2 of the paper,
+\[
+ \mu_k[\widehat w](B)\le\liminf_{\delta\to0^+}\mu_k[\max\{p,w-\delta\}](B)=c|B|.
+\]
+As above, $\widehat w_j\to v$ in $L^1_{\loc}(\Omega)$, so $\mu_k[v](B)\le c|B|$. Given $\eta>0$ and $x\in\Omega$, we have $f\le f(x)+\eta/2\le f+\eta$ on all sufficiently small balls centered at $x$. Taking $c=f(x)+\eta/2$ and applying the Besicovitch covering theorem again, we obtain $\mu_k[v]\le(f+\eta)\dd x$. Letting $\eta\to0^+$ gives $\mu_k[v]\le f\dd x$. The reverse inequality follows from $\mu_k[w_j]\ge f\dd x$ by weak continuity.
+
+\subsection{Existence by approximation on the original domain}\label{originaldomain}
+
+\begin{proof}[Alternative proof of Theorem~1.4\,\textup{(ii)}]
+\notationmark{smoothdata}Let $\mu$ be a finite nonnegative Radon measure in $\Omega$ and let $(K_i)$ be an increasing sequence of compact sets with union $\Omega$. We extend $\one_{K_i}\mu$ by zero and mollify it with a nonnegative smooth kernel of integral one supported in $B_{r_i}$, where $r_i\to0^+$ and $r_i<\operatorname{dist}(K_i,\partial\Omega)$. Denoting the resulting function by $f_i$, we have $0\le f_i\in C_c^\infty(\Omega)$ and
+\[
+ \int_\Omega f_i\dd x=\mu(K_i)\le\mu(\Omega)\qquad\text{and}\qquad f_i\dd x\weak\mu\quad\text{locally weakly in }\Omega.
+\]
+Indeed, for every $\varphi\in C_c(\Omega)$, the averages of its zero extension converge uniformly to $\varphi$ as $r_i\to0^+$, and $\mu(\Omega\setminus K_i)\to0$.
+
+\smallskip
+By \Cref{smoothlemma}, for each $i$, there exists a bounded $v_i\in\Ph(\Omega)$ with zero boundary limits such that $\mu_k[v_i]=f_i\dd x$. Taking the constant sequence in \textup{(1.4)}, we see that $v_i\in\F_k(\Omega)$. Thus $(v_i)$ satisfies \textup{(1.5)}, and the conclusion follows from Theorem~1.4\,\textup{(i)}.
+\end{proof}
+
+\begin{thebibliography}{9}
+
+\bibitem{Geh}
+J. L. Gehring, \emph{The Hessian equation on nonsmooth $k$-convex domains or in the presence of subsolutions}, preprint (2026), \href{https://arxiv.org/abs/2607.21755}{arXiv:2607.21755}.
+
+\bibitem{TW2}
+N. S. Trudinger and X.-J. Wang, \emph{Hessian measures II}, Ann. of Math. (2) \textbf{150} (1999), 579--604.
+
+\end{thebibliography}
+
+% \notationgroup{An alternative proof of the Liouville lemma}
+% $f,w,M$ & Smooth $k$-convex function, its majorant and a bound for the average of $|f|$ over $B_{3R}$. & \notationloc{majorantlemma}{Lemma \ref*{majorantlemma}}\\[1pt]
+% $H,e,P$ & Symmetric matrix, unit vector and orthogonal projection $P=I-e\otimes e$ onto $e^\perp$. & \notationloc{altprojection}{Proof of Lemma \ref*{majorantlemma}}\\[1pt]
+% $\chi,L,A,\lambda$ & $L=R\chi$ with $\chi(x)=1-\lvert x\rvert^2/R^2$. The coefficients $A,\lambda$ determine the penalty $p$. & \notationloc{altweight}{Proof of Lemma \ref*{majorantlemma}}\\[1pt]
+% $p,d$ & At a maximizing point $y$ we have $w(x)=f(y)-p(x,d)$ and $d=|y-x|$. & \notationloc{altmajorant}{Proof of Lemma \ref*{majorantlemma}}\\[1pt]
+% $\psi,q$ & Penalty evaluated at the projected point and the resulting function touching $w$ from below at $x$. & \notationloc{altsupport}{After (\ref*{altmargin})}\\[1pt]
+% $q_t,v_t,E_t$ & Quadratic function $q_t$, $v_t=\max\{f,w+q_t\}$ and $E_t=\{w-f>t\}$. & \notationloc{altlevels}{Proof of Lemma \ref*{majorantlemma}}\\[1pt]
+% $\widehat h_\ell$ & Majorant of the mollification $h_\ell$ given by Lemma \ref{majorantlemma}. & \notationloc{liouvillealt}{Appendix \ref*{directliouville}}\\[1pt]
+%
+% \notationgroup{Alternative arguments for existence and stability}
+% $\phi,c$ & Quadratic test function with $-1\le \phi\le0$ and $\mu_k[\phi]=c\dd x$. & \notationloc{tailbound}{Lemma \ref*{directlemma}}\\[1pt]
+% $a_j,b_j,g$ & $a_j=\max\{v,j\zeta\}$, $b_j=\max\{a_j,-1/j\}$ and $g$ is a mollification of $b_j-a_j$. & \notationloc{linearfield}{Lemma \ref*{directlemma}}\\[1pt]
+% $\eta,\psi,A$ & Radial weights with $D\psi(z)=-z\eta(z)$ and the average $A(t)$ of the translates of $g$ integrated over $E$. & \notationloc{linearaverage}{Lemma \ref*{directlemma}}\\[1pt]
+% $q,b$ & Strictly convex quadratic $q$ and lower barrier $b=\max\{q,L\zeta\}$. & \notationloc{barrierdata}{Lemma \ref*{smoothlemma}}\\[1pt]
+% $\mathcal W,m$ & Continuous subsolutions between $b$ and $0$ and the infimum of $\int_\Omega(-w)\dd x$ over this class. & \notationloc{competitors}{Lemma \ref*{smoothlemma}}\\[1pt]
+% $p,p_i,Q$ & Solution on $B\Subset\Omega$ with trace $w$, smooth approximations and the quadratic used in comparison. & \notationloc{ballsolution}{Lemma \ref*{smoothlemma}}\\[1pt]
+% $a_i,g_i,P$ & Polynomial data on $B$ and the polynomial correction for $k=1$. & \notationloc{poisson}{Lemma \ref*{smoothlemma}}\\[1pt]
+% $\widehat w$ & The function equal to $p$ in $B$ and to $w$ in $\Omega\setminus B$. & \notationloc{replacement}{Lemma \ref*{smoothlemma}}\\[1pt]
+% $K_i,f_i,v_i$ & Compact sets increasing to $\Omega$, mollified data $f_i$ and solutions with $\mu_k[v_i]=f_i\dd x$. & \notationloc{smoothdata}{Section \ref*{originaldomain}}\\[1pt]
+\end{document}

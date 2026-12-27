@@ -4,7 +4,7 @@
 
 The manuscript places integration by parts in Lemma 2.2, the Newton tensor properties in Proposition 2.4, the support hypothesis of Lemma 3.1 in (3.3) and the growth estimate in Lemma 3.2. The [verification log](verification.log) and [file check](notation-check.log) record earlier editions. In those editions Lemmas 4.2 and 4.3 appeared in reverse order. The Lean declaration names retain that numbering.
 
-See the [verification plan](PLAN.md) for the status of the current manuscript. The [proof guide](ESTIMATES.md) lists the checked statements for the measure theorem, the estimates in Section 2 and the weighted convergence argument.
+See the [verification plan](PLAN.md) for the status of the current manuscript. The [companion PDF](../alternative-proofs-and-lean/alternative-proofs.pdf) contains Appendices B and C on the alternative proofs of Lemma 4.3 and Theorem 1.4. The [proof guide](ESTIMATES.md) lists the checked statements for the measure theorem, the estimates in Section 2 and the weighted convergence argument.
 
 **Current theorem numbers.** After importing `Hessian` and `ExistenceResults`, open `Hessian.Verified`. [Theorem 1.1](Hessian/MaximumAll.lean#L42) gives comparison and [uniqueness](Hessian/MaximumAll.lean#L50). [Theorem 1.2](Hessian/MaximumAll.lean#L29) gives the maximum inequality used in Sections 4 and 5. The [three aliases](Hessian/MaximumAll.lean#L76-L78) follow the order of the paper. [Definition 1.3](Hessian/Model.lean#L151) corresponds to `Hessian.BoundaryClass`. [Paper.stability_1_4](Stability.lean#L92) and [Paper.theorem_1_4_ii](ExistDirect.lean#L32) are the two parts of [Paper.theorem_1_4](ExistenceResults.lean#L52).
 

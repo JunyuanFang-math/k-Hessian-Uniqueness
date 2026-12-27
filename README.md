@@ -5,6 +5,10 @@ Department of Mathematics, Louisiana State University
 
 This repository contains the Lean 4 formalization of the main results of our paper *Uniqueness for the k-Hessian equation with measure data*.
 
+**[Alternative proofs (PDF)](alternative-proofs-and-lean/alternative-proofs.pdf)** · [Companion files](alternative-proofs-and-lean/)
+
+Appendix B gives a direct proof of Lemma 4.3. Appendix C presents alternative arguments for Theorem 1.4 and explains why constant densities suffice for the local Dirichlet problems in Lean.
+
 **Theorems 1.1, 1.2 and 1.4 have been formally verified in Lean for all $1 \leq k \leq n$.** All five verification audits have passed. The proofs of these results depend only on the standard Lean axioms.
 
 For a summary of the verification, see [Verification.txt](lean/Verification.txt). For the precise mathematical statements and their hypotheses as printed by Lean, see [Statements.txt](lean/Statements.txt).
@@ -34,7 +38,7 @@ The original names remain available. In particular, `Hessian.Verified.theorem_1_
 - Subsection 5.1 uses [Proposition 5.3](lean/SectionFive.lean#L56) and treats [stability](lean/STABILITY.md) and [existence and uniqueness](lean/EXISTENCE.md). The [direct construction](lean/NONLINEAR.md) explains the changes to the argument in Appendix C.
 - Subsection 5.2 characterizes solutions by [truncations in Proposition 5.4](lean/SectionFiveTruncations.lean#L106) and the boundary class by [capacity in Corollary 5.5](lean/SectionFiveCriterion.lean#L117).
 
-The manuscript and build products are kept separately.
+The main manuscript and Lean build products are kept separately.
 
 ## Reproduce the checks
 

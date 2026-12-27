@@ -4,7 +4,7 @@
 
 Let $1\le k\le n$ and let $\Omega$ be a bounded $k$-hyperconvex domain. For every finite nonnegative Radon measure $\mu$ in $\Omega$, the theorem asserts that there exists a unique $u\in\mathcal F_k(\Omega)$ with $\mu_k[u]=\mu$.
 
-The proof follows the reduction in Appendix C to Lemma C.2 for nonnegative smooth data with compact support. The main change concerns local replacement. **On a ball $B\Subset\Omega$ it suffices to solve the equation with a positive constant right-hand side $c\ge\sup_B f$.** The estimate needed on $B$ is an upper bound for the total mass of a suitable competitor. This allows us to use a weak solution with constant density. The classical Dirichlet theorem cited in Appendix C is a separate result.
+The proof follows the reduction in [Appendix C of the companion](../alternative-proofs-and-lean/alternative-proofs.pdf) to Lemma C.2 for nonnegative smooth data with compact support. We expand on the modified local replacement argument outlined there. **On a ball $B\Subset\Omega$ it suffices to solve the equation with a positive constant right-hand side $c\ge\sup_B f$.** The estimate needed on $B$ is an upper bound for the total mass of a suitable competitor. This allows us to use a weak solution with constant density. The classical Dirichlet theorem cited in Appendix C is a separate result.
 
 ## 1. Why a constant density suffices
 

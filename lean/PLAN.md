@@ -1,6 +1,6 @@
 # Lean verification plan for the real k-Hessian equation
 
-The numbering follows the current manuscript. The [transfer report](TRANSFER.md) describes the formalization of Trudinger and Wang’s *Hessian measures II* [46].
+The numbering follows the main manuscript and [Appendices B and C of the companion](../alternative-proofs-and-lean/alternative-proofs.pdf). The [transfer report](TRANSFER.md) describes the formalization of Trudinger and Wang’s *Hessian measures II* [46].
 
 **Lemma 3.1 is proved in Lean for every $1\le k\le n$.** The [theorem](Hessian/RegLemma.lean) includes the support condition (3.3). The [proof guide](LEMMA-3-1.md) describes the construction and changes of proof.
 
@@ -66,7 +66,7 @@ After the insertion of Remark 5.2, the Lean declaration names and the audit logs
 
 ### 5.1 Proof of Theorem 1.4
 
-| Manuscript | Status | What Lean checks and what remains |
+| Manuscript or companion | Status | What Lean checks and what remains |
 |---|---|---|
 | Lemma 5.1, order of total masses | **Proved** | [Verified.lemma_5_1](SectionFive.lean#L14) proves both membership in $\mathcal F_k(\Omega)$ and (5.2) using [Boundary.order](Hessian/Boundary.lean#L39) and [Verified.local_laws](Hessian/EstLocal.lean#L22). |
 | Remark 5.2, (5.3) | Proof ingredients | For $u_m=\max\{u,m\zeta\}$, [boundary_of_barriers](Hessian/Existence.lean) proves membership from the uniform mass bound. The converse follows from [Lemma 5.1](SectionFive.lean) and [finiteness of the total mass](Hessian/Dirichlet.lean). Lean uses $m=j+1$. |

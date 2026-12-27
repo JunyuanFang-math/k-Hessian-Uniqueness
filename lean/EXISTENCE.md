@@ -8,7 +8,7 @@
 |---|---|
 | Theorem 1.4(i) | [Verified.Paper.stability_1_4](Stability.lean#L92) constructs a unique solution for the limit of the given sequence of Hessian measures and proves convergence in $L^1(\Omega)$ for $1\le k\le n$. The uniform mass bound and the local weak convergence are the two hypotheses in (1.5). |
 | Estimate (5.7) | [Verified.estimate_5_4](ExistDiameter.lean#L15) holds for every member of the boundary class. The proof allows $C=2^n+4$. |
-| Lemma C.2 | [Verified.smooth_dirichlet](ExistDirect.lean#L27) supplies a bounded solution with zero trace on $\Omega$ for $0\le f\in C_c^\infty(\Omega)$ and every $1\le k\le n$. |
+| [Lemma C.2 in the companion](../alternative-proofs-and-lean/alternative-proofs.pdf) | [Verified.smooth_dirichlet](ExistDirect.lean#L27) supplies a bounded solution with zero trace on $\Omega$ for $0\le f\in C_c^\infty(\Omega)$ and every $1\le k\le n$. |
 | Theorem 1.4(ii) | [Verified.Paper.theorem_1_4_ii](ExistDirect.lean#L32) proves existence and uniqueness for every finite nonnegative measure and all $1\le k\le n$. |
 | Both parts | [Verified.Paper.theorem_1_4](ExistenceResults.lean#L52) proves stability for the same unique solution. |
 
@@ -16,7 +16,7 @@
 
 The [proof guide](NONLINEAR.md) explains why a constant right-hand side on balls suffices. An obstacle on $\mathbb R^n$ allows us to construct solutions with density one and uniformly approximate the prescribed trace. Semiconcavity excludes any singular Hessian mass. The proof uses local comparisons of Hessian measures to identify the density. [The normalized problem](ExistWeakUnitDef.lean) is proved in [one_unit](ExistDirect.lean).
 
-For smooth $f\ge0$, the upper bound on the mass of a ball follows by taking the maximum of a competitor and a solution with density $c\ge\sup_B f$ and the same trace. This changes the local step of Appendix C. [Theorem 1.4(i)](Stability.lean#L92) and [measure approximation](ExistDensity.lean) then yield part (ii).
+For smooth $f\ge0$, the upper bound on the mass of a ball follows by taking the maximum of a competitor and a solution with density $c\ge\sup_B f$ and the same trace. Appendix C explains how this changes the local step in the proof of Lemma C.2. [Theorem 1.4(i)](Stability.lean#L92) and [measure approximation](ExistDensity.lean) then yield part (ii).
 
 ## A second route using classical solvability
 
@@ -24,7 +24,7 @@ Let $a,g$ be real polynomials on $\mathbb R^n$ and suppose $a>0$ throughout $\ov
 \[
  D^2p\in\overline\Gamma_k,\qquad F_k[p]=a\quad\text{in }B_1,\qquad p=g\quad\text{on }\partial B_1.
 \]
-The unknown $p$ need not be polynomial. This is a special case of [Trudinger and Wang, Hessian measures II, Theorem 3.2, p. 587](https://maths-people.anu.edu.au/~wang/publications/1-Hessian-Measure2.pdf#page=9) [46], where the Dirichlet theorem is attributed to Caffarelli, Nirenberg and Spruck. Appendix C invokes this result. In Lean it occurs as a hypothesis of the separate implication [existence_of_polynomial_unit](ExistenceResults.lean). The earlier [constant-density Perron construction](Hessian/UnitPerron.lean) does not establish this variable-density statement.
+The unknown $p$ need not be polynomial. This is a special case of [Trudinger and Wang, Hessian measures II, Theorem 3.2, p. 587](https://maths-people.anu.edu.au/~wang/publications/1-Hessian-Measure2.pdf#page=9) [46], where the Dirichlet theorem is attributed to Caffarelli, Nirenberg and Spruck. The polynomial argument in Subsection C.2 invokes this result for $k\ge2$. In Lean it occurs as a hypothesis of the separate implication [existence_of_polynomial_unit](ExistenceResults.lean). The earlier [constant-density Perron construction](Hessian/UnitPerron.lean) does not establish this variable-density statement.
 
 [ClassicalBallData](ExistUnit.lean) expresses the boundary values by convergence of $p-g$ to zero outside compact subsets of the open ball. On a bounded ball with continuous $g$ this is equivalent to continuous extension with boundary value $g$. Balls are Euclidean, transported to the coordinate model by [coord](Hessian/TW2Bridge.lean). For $B=B_r(y)$ the normalized function is $z\mapsto p(y+rz)/r^2$. Both data remain polynomial under this change and the Hessian is unchanged at corresponding points.
 

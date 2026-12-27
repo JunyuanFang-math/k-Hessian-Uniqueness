@@ -51,4 +51,4 @@ Two details of the formal proof may be useful when reading the manuscript.
 
 ## Relation to Theorem 1.2
 
-[Reg.rigidity](Hessian/RegZoom.lean#L36) applies the proved Lemma 3.1 in the rescaling argument. The [Section 4 guide](SECTION-4.md) explains the construction of the limits and the direct proof of Lemma 4.3 in Appendix B. The [audit](Audit.lean) checks that the assembled maximum and uniqueness theorems depend on the full statement of Lemma 3.1.
+[Reg.rigidity](Hessian/RegZoom.lean#L36) applies the proved Lemma 3.1 in the rescaling argument. The [Section 4 guide](SECTION-4.md) explains the construction of the limits and the direct proof of Lemma 4.3 in [Appendix B of the companion](../alternative-proofs-and-lean/alternative-proofs.pdf). The [audit](Audit.lean) checks that the assembled maximum and uniqueness theorems depend on the full statement of Lemma 3.1.
