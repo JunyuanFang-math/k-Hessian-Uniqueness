@@ -1,0 +1,1733 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[letterpaper,margin=1.12in,headheight=14pt,headsep=18pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amssymb,mathtools,microtype}
+\usepackage{esint}
+\usepackage{needspace}
+% Keep theorem headings and their hyperlink targets with the opening lines.
+\AddToHook{env/definition/before}{\needspace{3\baselineskip}}
+\AddToHook{env/theorem/before}{\needspace{5\baselineskip}}
+\AddToHook{env/lemma/before}{\needspace{3\baselineskip}}
+\usepackage{array,booktabs,longtable}
+\usepackage{xcolor,cite}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!50!black]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathcal F}
+\newcommand{\loc}{\mathrm{loc}}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\eps}{\varepsilon}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Div}{div}
+\DeclareMathOperator{\Hcap}{Cap}
+\DeclareMathOperator{\supp}{supp}
+\newcommand{\weak}{\rightharpoonup}
+\newcommand{\Ph}{\Phi^k}
+% Targets in the text for the index of notation.
+\newcommand{\notationmark}[1]{\leavevmode\phantomsection\label{#1}}
+\allowdisplaybreaks[1]
+\raggedbottom
+\setlength{\emergencystretch}{1.1em}
+\title[Uniqueness for the $k$-Hessian equation]{Uniqueness for the $k$-Hessian equation\\ with measure data}
+\author[J. Fang]{Junyuan Fang}
+\address[J. Fang]{Department of Mathematics, Louisiana State University, 125B Prescott Hall, Baton Rouge, LA 70803-4918, USA}
+\email{jfang8@lsu.edu}
+
+\author[N. C. Phuc]{Nguyen Cong Phuc}
+\address[N. C. Phuc]{Department of Mathematics, Louisiana State University, 312 Lockett Hall, Baton Rouge, LA 70803-4918, USA}
+\email{pcnguyen@math.lsu.edu}
+\date{}
+\subjclass[2020]{Primary 35J60; Secondary 35A02, 35B51, 35R06}
+\keywords{$k$-Hessian equation, measure data, uniqueness, comparison principle, stability}
+\begin{document}
+\begin{abstract}
+We prove a comparison principle for the real $k$-Hessian equation and deduce uniqueness for the Dirichlet problem with general nonnegative Radon measure data for all $1\le k\le n$. The key step is to establish a maximum inequality for Hessian measures. Our proof relies on a rescaling argument at common poles and a proportionality property for strictly negative $k$-convex functions on $\R^n$. We establish the latter by descending induction on the order of the Newton tensors. On bounded $k$-hyperconvex domains, we also obtain existence, uniqueness and stability for arbitrary finite nonnegative measures under a weak zero boundary condition. Moreover, we characterize these solutions in terms of their truncations and give a capacitary characterization of the admissible class with weak zero boundary data. All the main results have been formalized in Lean.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{intro}
+
+In this paper, we study the uniqueness of solutions to the Dirichlet problem for the real $k$-Hessian equation with general nonnegative measure data.
+
+\subsection{Problem setting and main results}
+
+To set up the problem, let $\Omega$ be an open subset of $\R^n$, $n\ge2$, and let $1\le k\le n$. For a real symmetric $n\times n$ matrix $A$ with eigenvalues $\lambda_1,\ldots,\lambda_n$, we denote by $\sigma_k(A)$ the $k$th elementary symmetric function of its eigenvalues, that is,
+\[
+ \sigma_k(A)\coloneqq\sum_{1\le i_1<\cdots<i_k\le n}\lambda_{i_1}\cdots\lambda_{i_k}.
+\]
+Equivalently, $\sigma_k(A)$ is the sum of the principal minors of order $k$ of $A$. For $u\in C^2(\Omega)$, the $k$-Hessian operator is defined by
+\[
+ F_k[u]\coloneqq\sigma_k(D^2u).
+\]
+In particular, $F_1$ is the Laplacian and $F_n$ is the Monge--Amp\`ere operator. We next recall that a function $u\in C^2(\Omega)$ is said to be $k$-convex in $\Omega$ if
+\[
+ F_j[u]\ge0\qquad\text{in}\quad\Omega,\qquad 1\le j\le k.
+\]
+For nonsmooth functions, these inequalities are understood in the viscosity sense. More precisely, an upper semicontinuous function $u\colon\Omega\to[-\infty,\infty)$ is called $k$-convex in $\Omega$ if
+\[
+ F_j[\phi](x)=\sigma_j(D^2\phi(x))\ge0,\qquad 1\le j\le k,
+\]
+whenever $\phi\in C^2(\Omega)$ touches $u$ from above at $x\in\Omega$ (see \cite[Sections~1--2]{TW2}). We then denote by $\Ph(\Omega)$ the class of all $k$-convex functions in $\Omega$ which are not identically $-\infty$ on any connected component of $\Omega$. Let $\mathcal M^+(\Omega)$ denote the class of nonnegative Radon measures in $\Omega$, and let
+\[
+ \mathcal M_b^+(\Omega)\coloneqq\{\mu\in\mathcal M^+(\Omega):\mu(\Omega)<\infty\}.
+\]
+Trudinger and Wang \cite{TW1,TW2} introduced the notion of \emph{$k$-Hessian measure} $\mu_k[u]$. The corresponding map
+\[
+ \mu_k\colon\Ph(\Omega)\longrightarrow\mathcal M^+(\Omega)
+\]
+is weakly continuous with respect to convergence in $L^1_{\loc}(\Omega)$ and satisfies $\mu_k[u]=F_k[u]\dd x$ whenever $u\in C^2(\Omega)\cap\Ph(\Omega)$. See Subsection~\ref{basic} below for further properties and details.
+
+\smallskip
+For $\mu\in\mathcal M^+(\Omega)$, we consider the following Dirichlet problem
+\begin{equation}\label{dir}
+ \begin{cases}
+ \mu_k[u]=\mu & \text{in }\Omega,\\
+ u=\varphi & \text{on }\partial\Omega,
+ \end{cases}
+\end{equation}
+where $\Omega$ is a bounded open set and $\varphi\in C(\partial\Omega)$ is the prescribed boundary datum. Here we say that $u\in\Ph(\Omega)$ is a solution of \eqref{dir} if the equation holds in the sense of measures and the boundary values are attained pointwise, that is,
+\begin{equation}\label{pointwisesolution}
+ \mu_k[u](E)=\mu(E)
+ \qquad\text{and}\qquad
+ \lim_{\Omega\ni x\to y}u(x)=\varphi(y)
+\end{equation}
+for every Borel set $E\subseteq\Omega$ and every $y\in\partial\Omega$. For background and related results on \eqref{dir}, we refer the reader to Subsection~\ref{related} below.
+
+\smallskip
+Uniqueness of solutions to \eqref{dir} is classical for $k=1$ (see, e.g., \cite[Chapter~III]{Hormander}) and follows from \cite{TW1,TW2} for $k>n/2$. The main difficulty arises when $2\le k\le n/2$, since the equation is nonlinear and the Hessian measure $\mu_k[u]$ may be concentrated entirely on the pole set $\{u=-\infty\}$. In this range, Trudinger and Wang \cite{TW3} treated several special cases, including that of a Dirac mass. However, to the best of our knowledge, the uniqueness problem for general measures has remained open even for $\varphi=0$. This problem was explicitly raised by Phuc and Verbitsky \cite[p.~1902]{PV}.
+
+\smallskip
+Our first main result is the following comparison principle, which in particular answers the above uniqueness question affirmatively.
+
+\begin{theorem}\label{comparison}
+Let $1\le k\le n$ and let $\Omega\subset\R^n$ be a bounded open set. Suppose that $u,v\in\Ph(\Omega)$ satisfy $\mu_k[u]\ge\mu_k[v]$ in $\Omega$, and that for every $\delta>0$, we have $u\le v+\delta$ outside a compact subset of $\Omega$. Then
+\[
+ u\le v\qquad\text{in}\quad\Omega.
+\]
+In particular, for every $\mu\in\mathcal M^+(\Omega)$ and $\varphi\in C(\partial\Omega)$, \eqref{dir} admits at most one solution in the sense of \eqref{pointwisesolution}.
+\end{theorem}
+
+To prove \Cref{comparison}, we establish a maximum inequality for the $k$-Hessian measure. As observed by Trudinger and Wang \cite[Remark~4.1]{TW3}, a key step towards uniqueness is to show that if $u$ and $v$ are two solutions of \eqref{dir}, then $\mu_k[\max\{u,v\}]\ge\mu$. They verified this property when $\mu$ is a Dirac mass (see \cite[proof of Theorem~4.5]{TW3}). Our result below shows that this property holds for general nonnegative Radon measures. This maximum inequality also plays a key role in the proof of \Cref{exist} below.
+
+\begin{theorem}\label{maximum}
+Let $1\le k\le n$ and let $\Omega\subset\R^n$ be open. Let $u,v\in\Ph(\Omega)$ and $\nu\in\mathcal M^+(\Omega)$. If $\mu_k[u]\ge\nu$ and $\mu_k[v]\ge\nu$, then
+\begin{equation}\label{maxineq}
+ \mu_k[\max\{u,v\}]\ge\nu\qquad\text{in}\quad\Omega.
+\end{equation}
+\end{theorem}
+
+Our proof of \eqref{maxineq} relies on a rescaling argument and the proportionality property established in \Cref{ratio}. We refer the reader to Subsection~\ref{mainideas} below for a brief outline of the proof.
+
+\smallskip
+In the second part of this paper, we study stability, existence and uniqueness under a weak zero boundary condition. \Cref{comparison} establishes uniqueness whenever a solution exists. However, when $2k\le n$, the pointwise boundary condition in \eqref{pointwisesolution} may preclude the existence of a solution to \eqref{dir} even when $\Omega$ is a ball, $\mu(\Omega)<\infty$ and $\varphi=0$ (cf.~\cite[Theorem~9.1]{Wang}). We therefore impose the zero boundary condition on a sequence of bounded approximations of $u$. Motivated by Urban Cegrell's class $\mathcal F$ in the theory of the complex Monge--Amp\`ere operator (see \cite[Definition~4.6]{Cegrell}), we introduce the following admissible class of $k$-convex functions.
+
+\begin{definition}[The class $\F_k(\Omega)$ with weak zero boundary data]\label{weakboundary}
+Let $1\le k\le n$ and let $\Omega\subset\R^n$ be a bounded domain. We say that $u\in\F_k(\Omega)$ if $u\in\Ph(\Omega)$ and there exists a sequence $(u_m)_{m\ge1}$ of bounded functions in $\Ph(\Omega)$ such that
+\begin{equation}\label{class}
+ \sup_m\mu_k[u_m](\Omega)<\infty,\qquad
+ u_m\longrightarrow u\quad\text{in }L^1_{\loc}(\Omega)
+ \qquad\text{and}\qquad
+ \lim_{x\to\partial\Omega}u_m(x)=0.
+\end{equation}
+Given $\mu\in\mathcal M_b^+(\Omega)$, we say that $u$ is a solution of $\mu_k[u]=\mu$ with weak zero boundary data if $u\in\F_k(\Omega)$ and $\mu_k[u]=\mu$ in $\Omega$.
+\end{definition}
+
+\notationmark{exhaustion}To state our next main result, we recall that a bounded domain $\Omega$ is called \emph{$k$-hyperconvex} if it admits a function $\zeta\in\Ph(\Omega)\cap C(\overline\Omega)$ such that $\zeta<0$ in $\Omega$ and $\zeta=0$ on $\partial\Omega$.
+
+\begin{theorem}\label{exist}
+Let $1\le k\le n$ and let $\Omega\subset\R^n$ be a bounded $k$-hyperconvex domain.
+\begin{enumerate}
+ \item[\rm(i)] \textup{\textbf{(Stability).}} Let $\mu\in\mathcal M_b^+(\Omega)$. Suppose that $u_i\in\F_k(\Omega)$ satisfy
+ \begin{equation}\label{stabilityhyp}
+  \sup_i\mu_k[u_i](\Omega)<\infty\qquad\text{and}\qquad \mu_k[u_i]\weak\mu\quad\text{locally weakly in }\Omega.
+ \end{equation}
+ Then there exists a unique $u\in\F_k(\Omega)$ such that $\mu_k[u]=\mu$, and $u_i\to u$ in $L^1(\Omega)$.
+ \item[\rm(ii)] \textup{\textbf{(Existence and uniqueness).}} For every $\mu\in\mathcal M_b^+(\Omega)$, there exists a unique $u\in\F_k(\Omega)$ such that $\mu_k[u]=\mu$.
+\end{enumerate}
+\end{theorem}
+
+We first emphasize that the local weak convergence in \eqref{stabilityhyp} does not require the convergence of the total masses to $\mu(\Omega)$. For instance, if $x_i\in\Omega$ tends to a boundary point, then $\delta_{x_i}\weak0$ locally weakly in $\Omega$, although $\delta_{x_i}(\Omega)=1$ for every $i$. \Cref{exist}\textup{-(i)} shows that the corresponding solutions converge to zero in $L^1(\Omega)$. Recall also that in \Cref{comparison} we do not require $\mu$ to have finite total mass. For finite measure data on bounded $k$-hyperconvex domains, \Cref{exist}\textup{-(ii)} shows that we can weaken the pointwise zero boundary condition in \eqref{pointwisesolution} to the one in \eqref{class}, thereby recovering existence while retaining uniqueness in $\F_k(\Omega)$. The uniform bound on the Hessian masses of the approximating functions in \eqref{class} is essential for uniqueness. Indeed, without this bound, every negative constant on a ball would satisfy the weak zero boundary condition and solve the same equation $\mu_k[u]=0$ (see \cite[Theorem~1.1]{Wan},~for~example).
+
+\smallskip
+In Subsection~\ref{truncations}, we also characterize solutions of $\mu_k[u]=\mu$ in $\F_k(\Omega)$ in terms of their truncations (cf.~\cite[Definition~2.29]{DMOP} for renormalized solutions of equations in divergence form). Moreover, for nonpositive $u\in\Ph(\Omega)$, we characterize the weak zero boundary condition \eqref{class} in terms of the $k$-Hessian capacities of the sublevel sets of $u$. We refer the reader to \Cref{trunc} and \Cref{intrinsic} for the precise statements.
+
+\subsection{Main difficulties and our approach}\label{mainideas}
+
+As we stated above, the maximum inequality \eqref{maxineq} in \Cref{maximum} is essential for proving the main results of this paper. Here we restrict our discussion to \eqref{maxineq} in the range $2\le k\le n/2$, where the main difficulties arise.
+
+\smallskip
+We first explain why the argument of Trudinger and Wang \cite[Theorem~4.5]{TW3} for a Dirac mass does not extend directly to general measures. They first show that, in a ball with zero boundary data and a Dirac mass at its center, every solution coincides with the radial solution. By comparing the two solutions of the original problem with this radial solution, they establish the desired maximum inequality. For general measures, however, such a symmetry argument is no longer available.
+
+\smallskip
+Let us briefly describe our approach to proving \eqref{maxineq} in $\Omega$. Suppose that $\mu_k[u]\ge\nu$ and $\mu_k[v]\ge\nu$ in $\Omega$. Using the locality property \eqref{away} of \Cref{local} below, we first obtain
+\[
+ \mu_k[\max\{u,v\}]\ge\one_{\Omega\setminus\mathcal S}\nu,\qquad\text{where}\quad\mathcal S\coloneqq\{u=v=-\infty\}.
+\]
+By the simple fact that $\nu=\one_{\Omega\setminus\mathcal S}\nu+\one_{\mathcal S}\nu$, it remains to show that
+\begin{equation}\label{intropolebound}
+ \mu_k[\max\{u,v\}]\ge\one_{\mathcal S}\nu\qquad\text{in}\quad\Omega.
+\end{equation}
+Clearly, \eqref{intropolebound} holds if $\nu(\mathcal S)=0$. In general, the common pole set $\mathcal S$ may carry the entire measure $\nu$, even when $\nu$ has no atoms. To prove \eqref{intropolebound} when $\nu(\mathcal S)>0$, we employ a rescaling argument motivated by that of Hara~\cite[Sections~5--6]{Hara}. By a suitable rescaling and normalization of $u$ and $v$ at $\nu$-almost every point of $\mathcal S$, we obtain a nonzero tangent measure of $\nu$ (see \Cref{scales,tangent}). In the most delicate case, it suffices to show that the two limiting functions $U$ and $V$ are proportional, that is, $U=cV$ for some constant $c>0$. This is precisely the conclusion of \Cref{ratio} below.
+
+\smallskip
+To establish this proportionality, we show that the quotient $U/(U+V)$ is constant almost everywhere. Our choice of this quotient is motivated by the recent work of De Filippis, Kuusi and Mingione~\mbox{\cite[Section~4.2]{DKM}} and Hara~\cite[Lemma~6]{Hara} on elliptic equations in divergence form. For the $k$-Hessian equation, however, the degeneracy of the linearized operator prevents us from directly controlling the full gradient of the quotient. To overcome this difficulty, we develop a descending induction argument on the order $j$ of the Newton tensor $T_j$ (see Subsection~\ref{matrix} below for the precise definition). The argument relies on a matrix inequality~(\Cref{algebra}) and a growth estimate for positive semidefinite matrix fields (\Cref{growthlemma}). We refer the reader to Section~\ref{rigidity} for full details.
+
+\smallskip
+Finally, to deduce \Cref{comparison}, we apply \eqref{maxineq} to $v$ and a small quadratic perturbation of $u$, and then use the mass identity \eqref{balance} of \Cref{integration}. For weak zero boundary data, we apply \eqref{maxineq} again to establish the quantitative comparison principle in \Cref{weakcomparison}, which we use to prove uniqueness and stability in \Cref{exist}.
+
+\subsection{Background and related results}\label{related}
+
+% Original citation lists for the general overview and the two special cases, respectively.
+% \cite{Trudinger95,Guan,ITW,Dong,BaoLiLi,MaQiu,Urbas,LiRenWang,Zhang,Mooney,Wang94,ChouWang,TianWang,XiaoZhang,Verbitsky,ReillyGraph,Brandolini,Le,Jian,Warren,WangBao,SYrigidity}
+% \cite{DF,Mooney,ChenZhouMA,GutierrezMA,FigalliMA,LeMA,DFSobolev,MooneyRakshit,LeBoundary,JTX,LeMixed,WarrenYuan,GuanQiu,SYsemi,SYrigidity,SY,Qiu,Fan,LiWu,ChenZhouZhu,YuanSurvey,MooneyStrict,MooneyRemarks,LyuGlobal,LyuDegenerate}
+The $k$-Hessian equations form an important class of fully nonlinear elliptic equations and have close connections with differential geometry and stochastic optimal control. The classical solvability of \eqref{dir} with smooth data under suitable positivity and convexity assumptions was established in \cite{CNS,Ivochkina}. See also \cite{Krylov83,CNS1} for earlier results on the Monge--Amp\`ere equation. Subsequent work has addressed a wide range of topics in various settings, including the solvability of boundary value problems, regularity estimates, functional and geometric inequalities, eigenvalue problems, singular solutions and Liouville theorems. We refer the reader to \cite{Trudinger95,Guan,ITW,Dong,BaoLiLi,MaQiu,Urbas,Zhang,Wang94,ChouWang,TianWang,XiaoZhang,Brandolini,Le,Warren,WangBao,SYrigidity}, the survey by Xu-Jia Wang \cite{Wang} and the references therein. In particular, the Monge--Amp\`ere equation and the $\sigma_2$ equation have received considerable attention. For background and recent progress on these two equations, see \cite{DF,Mooney,GutierrezMA,DFSobolev,JTX,WarrenYuan,GuanQiu,SY,LiWu,ChenZhouZhu,YuanSurvey}, for instance.
+
+\smallskip
+We now turn to the case of measure data and review the results most closely related to our work. The notion of $k$-Hessian measure introduced by Trudinger and Wang \cite{TW1,TW2} generalizes both the distributional Laplacian of subharmonic functions in classical potential theory ($k=1$) \cite[Chapter~III]{Hormander} and the Monge--Amp\`ere measure of convex functions in the sense of Aleksandrov ($k=n$) \cite{Aleksandrov}. The weak continuity of Hessian measures plays a fundamental role in the existence theory for \eqref{dir}. For existence results concerning $k$-Hessian equations and systems with measure data in various settings, see \cite{BNV,Geh,NV,PV08,PV}, for instance. In the Monge--Amp\`ere case, we refer the reader to \cite{LeMixed} for a variational treatment of singular measure data and to \cite{MooneyRakshit} for point masses.
+
+\smallskip
+Building on earlier results for $L^p$ data \cite{Trudinger}, Trudinger and Wang \cite{TW1,TW3} established uniqueness for continuous $k$-convex solutions with measure data. For possibly discontinuous solutions, their results cover certain classes of nonnegative measures. However, when $2\le k\le n/2$, uniqueness for general measure data remained open.
+
+\smallskip
+Nonlinear potential theory relates the local behavior of solutions to the concentration of the measure on small balls. We refer the reader to Labutin \cite{Labutin} and Phuc and Verbitsky \cite{PV08} for local and global two-sided estimates in terms of Wolff potentials, respectively. Phuc and Verbitsky \cite{PV,PV08,PV06} also applied nonlinear potential theory to study removable singularities and establish capacitary criteria for the solvability of $k$-Hessian equations with nonlinear source terms. For related results and recent progress, including pointwise gradient estimates, see \cite{LMZ,He,NV,Verbitsky,BNV}.
+
+\subsection{Organization of the paper and Lean formalization}
+
+The rest of the paper is organized as follows. In Section~\ref{preliminaries}, we recall some basic properties of Hessian measures and Newton tensors, and state a key matrix inequality in \Cref{algebra}, whose proof is presented in Appendix~\ref{matrixproof}. Section~\ref{rigidity} is devoted to proving the proportionality lemma, \Cref{ratio}. In Section~\ref{blowup}, we first give the proof of the maximum inequality, \Cref{maximum}, and then deduce the comparison principle, \Cref{comparison}. Section~\ref{boundary} deals with weak zero boundary data. We first prove \Cref{exist} in Subsection~\ref{proofexist} and then, in Subsection~\ref{truncations}, characterize solutions in $\F_k(\Omega)$ in terms of their truncations and give a capacity criterion for membership in $\F_k(\Omega)$.
+
+\smallskip
+We have formalized all the main results of this paper in Lean.\footnote{See \url{https://github.com/JunyuanFang-math/k-Hessian-Uniqueness} for the code and \href{https://github.com/JunyuanFang-math/k-Hessian-Uniqueness/tree/main/alternative-proofs-and-lean}{alternative proofs}.} The Lean proofs of \Cref{liouville} and \Cref{exist} use alternative arguments that avoid the classical Dirichlet theorem of Caffarelli, Nirenberg and Spruck.
+% Appendix~\ref{notation} collects the notation used in the paper.
+
+\section{Preliminaries}\label{preliminaries}
+
+\notationmark{balls}Throughout the paper, we write $B_R=B_R(0)$. \notationmark{averages}For any ball $B$, we denote the average of a function $h$ over $B$ by
+\begin{equation*}
+ (h)_B=\fint_B h(x)\dd x.
+\end{equation*}
+Constants denoted by $C$ may change from line to line and depend only on $n$ and $k$ unless otherwise indicated. We say that a nonnegative Radon measure $\mu$ in $\Omega$ is carried by a Borel set $A\subseteq\Omega$ if $\mu(\Omega\setminus A)=0$.
+
+\subsection{Hessian measures and local estimates}\label{basic}
+
+We recall without proof a few properties of $\Ph(\Omega)$ (see, for example, \cite[Sections~2 and~4]{TW2}). Every $u\in\Ph(\Omega)$ is subharmonic and hence satisfies
+\[
+ u(x)=\lim_{r\to0^+}\fint_{B_r(x)}u(y)\dd y,\qquad x\in\Omega.
+\]
+On each relatively compact subdomain, the standard radial mollifications $u_\eps$ are smooth $k$-convex functions decreasing to $u$ as $\eps\to0^+$. The class $\Ph(\Omega)$ is closed under addition, positive scalar multiplication and finite maxima. Moreover, every locally $L^1$-bounded sequence in $\Ph(\Omega)$ has a subsequence converging in $L^1_{\loc}(\Omega)$ to a function in $\Ph(\Omega)$.
+
+\smallskip
+\notationmark{weaklocal}We next recall the \emph{weak continuity property of Hessian measures}. For $u_m,u\in\Ph(\Omega)$, we have
+\[
+ u_m\to u\quad\text{in }L^1_{\loc}(\Omega)
+ \qquad\Longrightarrow\qquad
+ \mu_k[u_m]\weak\mu_k[u]\quad\text{in }\Omega,
+\]
+where convergence of measures is understood against every test function in $C_c(\Omega)$. Moreover, the $k$-Hessian measure is \emph{superadditive}, that is, for $u,v\in\Ph(\Omega)$, we have
+\begin{equation}\label{super}
+ \mu_k[u+v]\ge\mu_k[u]+\mu_k[v].
+\end{equation}
+For these two properties, we refer the reader to \cite[Theorem~1.1]{TW2} and \cite[Theorem~2.4 and Remark~2.2]{TW3}, respectively.
+
+\smallskip
+The following locality property follows from the weighted weak continuity theorem of Trudinger and Wang \cite[Theorem~2.6]{TW3}. We include the proof for completeness.
+
+\begin{lemma}\label{local}
+Let $u,v\in\Ph(\Omega)$ and $w=\max\{u,v\}$. Then
+\[
+ \one_{\{u>v\}}\mu_k[w]=\one_{\{u>v\}}\mu_k[u].
+\]
+Consequently, under the hypotheses of \Cref{maximum},
+\begin{equation}\label{away}
+ \mu_k[w]\ge\one_{\Omega\setminus\{u=v=-\infty\}}\nu.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let $u_m,v_m$ be decreasing smooth approximations on a relatively compact ball and let $w_m=\max\{u_m,v_m\}$. The continuous function $h_m=e^{w_m}-e^{v_m}$ vanishes outside $\{u_m>v_m\}$. By locality on open sets, $h_m\mu_k[w_m]=h_m\mu_k[u_m]$. Both exponentials are locally uniformly bounded $k$-convex functions decreasing to $e^w$ and $e^v$, respectively, where $e^{-\infty}=0$. Applying \cite[Theorem 2.6]{TW3} separately to these two weights, we get
+\[
+ (e^w-e^v)\,\mu_k[w]=(e^w-e^v)\,\mu_k[u].
+\]
+The weight is strictly positive precisely on $\{u>v\}$. This proves the first assertion. Applying it to $\max\{u,v-\delta\}$, we obtain the lower bound $\nu$ on the disjoint sets $\{u\ge v,\ u>-\infty\}$ and $\{v>u+\delta\}$. Letting $\delta\to0^+$ proves \eqref{away}.
+\end{proof}
+
+We use the following integration by parts formulas in the proof of \Cref{comparison} and in Section~\ref{boundary}.
+
+\begin{lemma}\label{integration}
+Let $u,v\in\Ph(\Omega)$ and suppose that $u=v$ outside a compact subset $K$ of $\Omega$. Then
+\begin{equation}\label{balance}
+ \int_\Omega\dd\big(\mu_k[v]-\mu_k[u]\big)=0.
+\end{equation}
+If, in addition, $v\ge u$ in $\Omega$, then for every $\psi\in\Ph(\Omega)\cap C(\Omega)$, we have
+\begin{equation}\label{ibp}
+ \int_\Omega\psi\dd\big(\mu_k[v]-\mu_k[u]\big)\ge0.
+\end{equation}
+Both integrals are understood over any relatively compact open neighborhood of $K$ in $\Omega$.
+\end{lemma}
+
+\begin{proof}
+\notationmark{integrationproof}Suppose first that $u,v$ and $\psi$ are smooth. For $t\in[0,1]$, let $w=w(t)\coloneqq(1-t)u+tv$ and write
+\[
+ F_k^{ij}[w]=\frac{\partial\sigma_k(D^2w)}{\partial w_{ij}}.
+\]
+Since the columns of the linearized Hessian have zero divergence and $v-u$ has compact support in $\Omega$, integrating twice by parts gives
+\[
+ \begin{aligned}
+ \int_\Omega\psi\dd\big(\mu_k[v]-\mu_k[u]\big)
+ &=\int_0^1\int_\Omega\psi\sum_{i,j=1}^n F_k^{ij}[w](v-u)_{ij}\dd x\dd t\\
+ &=\int_0^1\int_\Omega(v-u)\sum_{i,j=1}^n F_k^{ij}[w]\,\psi_{ij}\dd x\dd t.
+ \end{aligned}
+\]
+Taking $\psi\equiv1$ gives \eqref{balance}. Since $w,\psi\in\Ph(\Omega)$, it follows from the mixed Hessian inequality that
+\[
+ \sum_{i,j=1}^n F_k^{ij}[w]\,\psi_{ij}\ge0.
+\]
+This proves \eqref{ibp} whenever $v\ge u$.
+
+\smallskip
+For the general case, let $D\Subset\Omega$ be an open neighborhood of $K$. We approximate $u,v$ and $\psi$ by standard mollifications in a neighborhood of $\overline D$. For sufficiently small mollification radii, the mollifications of $u$ and $v$ agree in a fixed neighborhood of $\partial D$ and preserve the order $v\ge u$ whenever it holds. Since the mollifications of $\psi$ converge locally uniformly to $\psi$, the conclusion follows from the weak continuity of Hessian measures.
+\end{proof}
+
+For the proof of \Cref{ratio}, we shall need the following local integral estimates of Neil~S.~Trudinger and Xu-Jia~Wang, which we state in scaled form.
+
+\begin{theorem}[{\cite[Theorems 3.1 and 4.1]{TW2}}]\label{localestimates}
+Let $R>0$ and let $h$ be smooth, nonpositive and $k$-convex in $B_{2R}$. Then there exists a constant $C=C(n,k)$ such that
+\begin{align}
+ \int_{B_R}F_j[h]\dd x
+ &\le C R^{n-2j}\left(\fint_{B_{2R}} |h|\dd x\right)^j,\qquad 1\le j\le k,\label{mass}\\
+ \int_{B_R}|Dh|^2F_j[h]\dd x
+ &\le C R^{n-2j-2}\left(\fint_{B_{2R}} |h|\dd x\right)^{j+2},\qquad 0\le j\le k-2.\label{weighted}
+\end{align}
+Here and throughout the paper, we use the convention $F_0=1$.
+\end{theorem}
+
+By approximation, \eqref{mass} holds for the Hessian measure of a nonsmooth $h$ as well.
+
+\subsection{Newton tensors and a key matrix inequality}\label{matrix}
+
+We set $\sigma_0=1$ and, for $1\le j\le n$, denote by $\Gamma_j$ the open cone of symmetric $n\times n$ matrices $A$ such that $\sigma_i(A)>0$ for $1\le i\le j$ (see \cite[Section~2.1, (2.2)]{Wang}). For symmetric $n\times n$ matrices $A$ and $H$, we write $A:H=\tr(AH)$, where $\tr$ denotes the trace of a matrix. For $0\le j\le n-1$, we denote by $T_j(A)$ the Newton tensor of order $j$, normalized by
+\[
+ T_j(A):H=\left.\frac{\mathrm d}{\mathrm dt}\sigma_{j+1}(A+tH)\right|_{t=0}.
+\]
+We refer the reader to Robert~C.~Reilly \cite[Section~1, Lemma~A]{Reilly} for the terminology and the above identity. Moreover, for $j\ge1$, each entry of $T_j(A)$ is a homogeneous polynomial of degree $j$ in the entries of $A$. We denote by $T_j[A_1,\ldots,A_j]$ the polarization of $T_j$, i.e., the unique symmetric multilinear map satisfying
+\[
+ T_j[A,\ldots,A]=T_j(A)
+\]
+for every symmetric matrix $A$. The same notation applies in lower dimensions.
+
+\smallskip
+We collect some properties of the Newton tensors that will be used in Section~\ref{rigidity} and Appendix~\ref{matrixproof}. For~(\ref{newtonpositive}) and~(\ref{newtondiv}), see, for example, Trudinger and Wang \cite[Section~2]{TW3}.
+
+\begin{proposition}\label{newtonproperties}
+Let $A$ be a symmetric $n\times n$ matrix and let $0\le j\le n-1$. Then the following properties hold.
+\begin{enumerate}
+\renewcommand{\theenumi}{\roman{enumi}}
+\renewcommand{\labelenumi}{\textup{(\theenumi)}}
+\item\label{newtontrace} We have $T_0=I$ and $\tr T_j(A)=(n-j)\sigma_j(A)$.
+\item\label{newtonpolar} By symmetry and multilinearity, for $j\ge1$ and any symmetric matrix $H$, we have
+\[
+ DT_j(A)[H]=jT_j[H,A,\ldots,A].
+\]
+\item\label{newtonpositive} If $j\ge1$ and $A_1,\ldots,A_j\in\overline\Gamma_{j+1}$, then $T_j[A_1,\ldots,A_j]$ is positive semidefinite.
+\item\label{newtondiv} If $j\ge1$ and $u_1,\ldots,u_j$ are smooth functions, then $\Div T_j[D^2u_1,\ldots,D^2u_j]=0$.
+\end{enumerate}
+\end{proposition}
+
+The following lemma allows us to pass from order $j$ to order $j-1$ in the proof of \Cref{ratio}. The key point is that the trace in \eqref{trace} is a multiple of $p\cdot T_{j-1}(A)p$, while the bound for the excess of the largest eigenvalue in \eqref{spectral} involves $p\cdot T_j(A)p$.
+
+\begin{lemma}\leavevmode\phantomsection\label{algebra}
+Let $1\le j\le n-1$, $A\in\overline\Gamma_{j+1}$ and $p\in\R^n$. Then the matrix $M=DT_j(A)[p\otimes p]$ is positive semidefinite and
+\begin{equation}\label{trace}
+ \tr M=(n-j)\,p\cdot T_{j-1}(A)p.
+\end{equation}
+If $j=1$, then $M\le(\tr M)I/(n-1)$. If $j\ge2$, then
+\begin{equation}\label{spectral}
+ \left(\lambda_{\max}(M)-\frac{\tr M}{n-j}\right)_+^3
+ \le C |p|^4 \sigma_{j-2}(A)\sigma_{j-1}(A)\,p\cdot T_j(A)p,
+\end{equation}
+where $C=C(n,j)$.
+\end{lemma}
+
+We present the proof of this lemma in Appendix~\ref{matrixproof}.
+
+\section{A proportionality lemma for entire \texorpdfstring{$k$}{k}-convex functions}\label{rigidity}
+
+In this section, we establish a sufficient condition for two strictly negative $k$-convex functions $U$ and $V$ on $\R^n$ to be proportional (\Cref{ratio}). This is a key step in the proof of \Cref{maximum}. We begin by introducing an auxiliary function whose Hessian detects the variation of the quotient $U/(U+V)$. For $a,b<0$, let
+\begin{equation}\label{aux}
+ G(a,b)=a+b+\frac{ab}{a+b}.
+\end{equation}
+The function $G$ is increasing in each variable, convex and positively homogeneous of degree one. In fact, writing $\vartheta=a/(a+b)$, we have
+\begin{equation}\label{derivatives}
+ G_a=1+(1-\vartheta)^2,\qquad G_b=1+\vartheta^2,\qquad
+ D^2G[(s,t),(s,t)]=\frac{2}{|a+b|}\big(s-\vartheta(s+t)\big)^2.
+\end{equation}
+In particular, $G(u,v)\in\Ph$ for negative $u,v\in\Ph$, as follows by smooth approximation. We give $G$ the value $-\infty$ if either argument is $-\infty$. Its first derivatives are bounded on the negative quadrant, so composition is continuous under local $L^1$ convergence there.
+
+\smallskip
+We now state the main result of this section.
+
+\begin{lemma}\label{ratio}
+Let $1\le k\le n$ and let $U,V\in\Ph(\R^n)$ be strictly negative. If $\mu_k[G(U,V)]$ is carried by $\{U+V=-\infty\}$, that is,
+\begin{equation}\label{polecondition}
+ \mu_k[G(U,V)]\big(\{U+V>-\infty\}\big)=0,
+\end{equation}
+then $U=cV$ for some constant $c>0$.
+\end{lemma}
+
+Our strategy for proving \Cref{ratio} is to show that $U/(U+V)$ is constant almost everywhere. The main difficulty arises when $2\le k\le n/2$, since the linearized $k$-Hessian operator may be degenerate. In this range, we argue by descending induction on the order $j$ of the Newton tensor $T_j$ introduced in Subsection~\ref{matrix}, starting with $j=k-1$ and ending with $j=0$.
+
+\smallskip
+To carry out the induction, we shall need the following growth estimate for positive semidefinite matrix fields on concentric balls. This estimate may be of independent interest.
+
+\begin{lemma}\label{growthlemma}
+Let $0<r<R$ and let $X$ be a symmetric positive semidefinite matrix field of class $C^1$ in $B_R$. Suppose that for some constant $\gamma>0$ and some nonnegative function $\mathcal{E}\in C(B_R)$,
+\[
+ X(x)\le\left(\frac{\tr X(x)}{\gamma}+\mathcal{E}(x)\right)I\qquad\text{for all }x\in B_R.
+\]
+Then
+\begin{equation}\label{growthestimate}
+ \int_{B_r}\tr X\dd x
+ \le\left(\frac{r}{R}\right)^\gamma\int_{B_R}\tr X\dd x
+ +\gamma\int_{B_R}\mathcal{E}\dd x+\gamma R\int_{B_R}|\Div X|\dd x.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\notationmark{growthproof}Let $R_0\in(r,R)$ be fixed and let $J(s)\coloneqq\int_{B_s}\tr X\dd x$. For $r\le s\le R_0$, we apply the divergence theorem to the vector field $x\mapsto X(x)x$ in $B_s$. Since $J'(s)=\int_{\partial B_s}\tr X\dd S$, it follows that
+\[
+ \begin{aligned}
+ J(s)&=s\int_{\partial B_s}\mathbf{n}\cdot X\mathbf{n}\dd S-\int_{B_s}x\cdot\Div X\dd x\\
+ &\le\frac{s}{\gamma}J'(s)+s\int_{\partial B_s}\mathcal{E}\dd S+s\int_{B_{R_0}}|\Div X|\dd x,
+ \end{aligned}
+\]
+where $\mathbf{n}$ is the outer unit normal. Hence
+\[
+ \frac{\mathrm d}{\mathrm ds}\left(\frac{J(s)}{s^\gamma}\right)
+ \ge-\frac{\gamma}{s^\gamma}\left(\int_{\partial B_s}\mathcal{E}\dd S+\int_{B_{R_0}}|\Div X|\dd x\right).
+\]
+Integrating from $r$ to $R_0$ and multiplying by $r^\gamma$, we obtain
+\[
+ J(r)\le\left(\frac{r}{R_0}\right)^\gamma J(R_0)
+ +\gamma\int_{B_{R_0}}\mathcal{E}\dd x+\gamma R_0\int_{B_{R_0}}|\Div X|\dd x,
+\]
+since $(r/s)^\gamma\le1$ for $r\le s\le R_0$ and $\int_r^{R_0}\int_{\partial B_s}\mathcal{E}\dd S\dd s=\int_{B_{R_0}\setminus B_r}\mathcal{E}\dd x$. The desired estimate follows by letting $R_0\to R^-$ and applying the monotone convergence theorem to each integral.
+\end{proof}
+
+\notationmark{mollified}We now introduce smooth approximations of $U$ and $V$ and the associated energy densities. Let $1\le k\le n/2$ and let $U,V\in\Ph(\R^n)$ be strictly negative. By standard radial mollification, we can obtain two decreasing sequences of smooth $k$-convex functions $U_m$ and $V_m$ such that $U_m\to U$ and $V_m\to V$ pointwise in $\R^n$. For simplicity, we define
+\begin{equation}\label{sumratio}
+ W_m\coloneqq U_m+V_m\qquad\text{and}\qquad \vartheta_m\coloneqq\frac{U_m}{W_m}.
+\end{equation}
+Since $U_m\le U_1<0$ and $V_m\le V_1<0$, it follows that on every compact set $K\subset\R^n$,
+\begin{equation}\label{ratiobounds}
+ 0<\vartheta_m<1\qquad\text{and}\qquad |W_m|\ge c(K)>0
+\end{equation}
+for some constant $c(K)$ independent of $m$. Moreover, it follows from \eqref{derivatives} that
+\begin{equation}\label{chain}
+ D^2[G(U_m,V_m)]=a_m D^2U_m+b_m D^2V_m+\frac{2}{|W_m|}p_m\otimes p_m,
+\end{equation}
+where $a_m=1+(1-\vartheta_m)^2$, $b_m=1+\vartheta_m^2$ and
+\begin{equation}\label{pm}
+ p_m\coloneqq DU_m-\vartheta_m DW_m=W_m D\vartheta_m.
+\end{equation}
+Next, for $0\le j\le k-1$, we define the energy density
+\begin{equation}\label{energies}
+ \rho_{j,m}\coloneqq\frac{p_m\cdot T_j(D^2W_m)p_m}{|W_m|}\ge0.
+\end{equation}
+Since $a_m,b_m\ge1$, it follows from \eqref{chain} that
+\[
+ D^2[G(U_m,V_m)]-D^2W_m-\frac{2}{|W_m|}p_m\otimes p_m\in\overline\Gamma_k.
+\]
+By positivity of the mixed Hessians and the fact that $\sigma_{j+1}(D^2W_m+s\,p_m\otimes p_m)$ is affine in $s$,
+\begin{equation}\label{top}
+ \begin{aligned}
+ F_{j+1}[G(U_m,V_m)]
+ &\ge \sigma_{j+1}\left(D^2W_m+\frac{2}{|W_m|}p_m\otimes p_m\right)\\
+ &=F_{j+1}[W_m]+2\rho_{j,m}.
+ \end{aligned}
+\end{equation}
+As $|G(U_m,V_m)|\le2|W_m|\le2|U+V|$, it follows from \eqref{mass} of \Cref{localestimates} that
+\begin{equation}\label{energybound}
+ \int_K \rho_{j,m}\dd x\le C(K)\qquad\text{for every }0\le j\le k-1,
+\end{equation}
+where $C(K)$ is a constant independent of $j$ and $m$.
+
+\smallskip
+The limiting measure may charge the poles. Thus, under the hypothesis of \Cref{ratio}, we can initially prove decay of the integral of $\rho_{k-1,m}$ only on $K\cap\{|W_m|\le t\}$. When $k=1$, this suffices to control $D\vartheta_m$ since $\rho_{0,m}=|W_m|\,|D\vartheta_m|^2$. For the next two lemmas, we assume that $2\le k\le n/2$. The key point is that decay on these sets at order $j$ implies decay on all of $K$ at order $j-1$.
+
+\smallskip
+For $1\le j\le k-1$, let
+\begin{equation}\label{matrixfieldX}
+ X_m\coloneqq\frac{1}{|W_m|}DT_j(D^2W_m)[p_m\otimes p_m]
+\end{equation}
+and
+\begin{equation}\label{matrixfieldE}
+ \mathcal{E}_m\coloneqq\left(\lambda_{\max}(X_m)-\frac{\tr X_m}{n-j}\right)_+.
+\end{equation}
+It follows from the positivity assertion and \eqref{trace} of \Cref{algebra} that
+\begin{equation}\label{fieldtrace}
+ X_m\ge0\qquad\text{and}\qquad \tr X_m=(n-j)\rho_{j-1,m}.
+\end{equation}
+To apply \Cref{growthlemma} with $\gamma=n-j$, it remains to show that the last two terms on the right-hand side of \eqref{growthestimate} tend to zero as $m\to\infty$ for each fixed $R$. This is the purpose of the following lemma.
+
+\begin{lemma}\label{errors}
+Let $2\le k\le n/2$ and $1\le j\le k-1$ be fixed integers. Suppose that
+\begin{equation}\label{localized}
+ \lim_{m\to\infty}\int_{K\cap\{|W_m|\le t\}}\rho_{j,m}(x)\dd x=0
+\end{equation}
+for every compact $K\subset\R^n$ and every $t>0$, where $W_m$ and $\rho_{j,m}$ are given by \eqref{sumratio} and \eqref{energies}, respectively. Then
+\begin{equation}\label{errorlimit}
+ \Div X_m\to0\qquad\text{and}\qquad \mathcal{E}_m\to0\qquad\text{in }L^1_{\loc}(\R^n),
+\end{equation}
+where $X_m$ and $\mathcal{E}_m$ are defined in \eqref{matrixfieldX} and \eqref{matrixfieldE}, respectively.
+\end{lemma}
+
+\begin{proof}
+\notationmark{polarized}Recall from \eqref{sumratio} that $W_m=U_m+V_m$. For simplicity, we denote
+\[
+ P_m\coloneqq T_j[D^2U_m,D^2W_m,\ldots,D^2W_m]\qquad\text{and}\qquad Q_m\coloneqq T_j[D^2V_m,D^2W_m,\ldots,D^2W_m],
+\]
+where $D^2W_m$ occurs $j-1$ times in each expression. Since $j+1\le k$, it follows from~(\ref{newtonpositive}) and~(\ref{newtondiv}) of \Cref{newtonproperties} that both $P_m$ and $Q_m$ are positive semidefinite and have zero divergence. Moreover, by multilinearity, we have
+\[
+ P_m+Q_m=T_j(D^2W_m).
+\]
+Applying~(\ref{newtonpolar}) of \Cref{newtonproperties} to \eqref{matrixfieldX} and using \eqref{chain}, we obtain
+\[
+ X_m=\frac j2\left(T_j\big[D^2[G(U_m,V_m)],D^2W_m,\ldots,D^2W_m\big]-a_m P_m-b_m Q_m\right).
+\]
+By~(\ref{newtondiv}) of \Cref{newtonproperties}, the first tensor on the right also has zero divergence. Thus
+\[
+ \Div X_m=-\frac j2(P_m Da_m+Q_m Db_m)
+ =\frac{j}{W_m}\big((1-\vartheta_m)P_m p_m-\vartheta_m Q_m p_m\big),
+\]
+where $\vartheta_m$ and $p_m$ are defined in \eqref{sumratio} and \eqref{pm}, respectively.
+
+\smallskip
+Note that
+\[
+ |Ap_m|^2\le(\tr A)\,p_m\cdot Ap_m\qquad\text{for all }A\ge0,
+\]
+since $A^2\le(\tr A)A$. Applying this inequality to $P_m$ and $Q_m$ and using the trace identity in~(\ref{newtontrace}) of \Cref{newtonproperties}, we obtain
+\[
+ |\Div X_m|^2\le \frac{C}{|W_m|^2}F_j[W_m]\,p_m\cdot T_j(D^2W_m)p_m
+ =C \rho_{j,m}\frac{F_j[W_m]}{|W_m|}.
+\]
+Using this estimate and applying the Cauchy--Schwarz inequality twice, we obtain
+\begin{equation}\label{divestimate}
+ \begin{aligned}
+ \int_K|\Div X_m|\dd x
+ &=\int_{K\cap\{|W_m|\le t\}}|\Div X_m|\dd x+\int_{K\cap\{|W_m|>t\}}|\Div X_m|\dd x\\
+ &\le C\left(\int_{K\cap\{|W_m|\le t\}}\rho_{j,m}\dd x\right)^{1/2}
+ \left(\int_{K\cap\{|W_m|\le t\}}\frac{F_j[W_m]}{|W_m|}\dd x\right)^{1/2}\\
+ &\quad+C\left(\int_{K\cap\{|W_m|>t\}}\rho_{j,m}\dd x\right)^{1/2}
+ \left(\int_{K\cap\{|W_m|>t\}}\frac{F_j[W_m]}{|W_m|}\dd x\right)^{1/2}
+ \end{aligned}
+\end{equation}
+for every compact set $K\subset\R^n$ and every $t>0$. It follows from \eqref{mass} of \Cref{localestimates}, together with \eqref{ratiobounds} and \eqref{localized}, that the first product in \eqref{divestimate} tends to zero as $m\to\infty$. On $K\cap\{|W_m|>t\}$ we have $1/|W_m|\le 1/t$. Thus, by \eqref{mass} and \eqref{energybound}, the second product is bounded by $C(K)t^{-1/2}$. Letting first $m\to\infty$ and then $t\to\infty$, and recalling that $K\subset\R^n$ is an arbitrary compact set, we obtain
+\[
+ \Div X_m\to0\qquad\text{in }L^1_{\loc}(\R^n).
+\]
+
+Next, we show the second assertion of \eqref{errorlimit}. If $j=1$, then $\mathcal{E}_m=0$ by \Cref{algebra}. Thus, we may assume that $j\ge2$. We first note that
+\begin{equation}\label{mixedgrad}
+ \int_K |p_m|^2F_l[W_m]\dd x\le C(K),\qquad 0\le l\le k-2.
+\end{equation}
+Indeed, $|p_m|\le |D(U_m+W_m)|+2|DW_m|$ and $F_l[W_m]\le F_l[U_m+W_m]$ by positivity of mixed Hessians. Applying \eqref{weighted} of \Cref{localestimates} separately to $U_m+W_m$ and $W_m$ proves \eqref{mixedgrad}.
+
+\smallskip
+Dividing \eqref{spectral} of \Cref{algebra} by $|W_m|^3$, we obtain
+\[
+ \mathcal{E}_m^3\le C \rho_{j,m}
+ \frac{|p_m|^2F_{j-2}[W_m]}{|W_m|}
+ \frac{|p_m|^2F_{j-1}[W_m]}{|W_m|}.
+\]
+Since $j-1\le k-2$ and $|W_m|\ge c(K)$, it follows from H\"older's inequality and \eqref{mixedgrad} that
+\[
+ \int_{K\cap\{|W_m|\le t\}}\mathcal{E}_m\dd x
+ \le C(K)\left(\int_{K\cap\{|W_m|\le t\}}\rho_{j,m}\dd x\right)^{1/3}
+ \longrightarrow0
+\]
+by \eqref{localized}. On $K\cap\{|W_m|>t\}$, we use \eqref{fieldtrace} to obtain
+\[
+ \mathcal{E}_m\le\tr X_m=(n-j)\rho_{j-1,m}
+ \le\frac{C}{t}|p_m|^2F_{j-1}[W_m].
+\]
+By \eqref{mixedgrad} the integral over this set is at most $C(K)/t$. Letting $t\to\infty$ completes the proof.
+\end{proof}
+
+To pass from order $j$ to order $j-1$, we combine \Cref{growthlemma,errors}.
+
+\begin{lemma}\label{descent}
+Let $2\le k\le n/2$ and $1\le j\le k-1$ be fixed integers. Suppose that
+\[
+ \lim_{m\to\infty}\int_{K\cap\{|W_m|\le t\}}\rho_{j,m}(x)\dd x=0
+\]
+for every compact set $K\subset\R^n$ and every $t>0$. Then for every such $K$, we have
+\begin{equation}\label{step}
+ \lim_{m\to\infty}\int_K\rho_{j-1,m}(x)\dd x=0.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By \eqref{top} with $j-1$ in place of $j$, we have $2\rho_{j-1,m}\le F_j[G(U_m,V_m)]$. It then follows from \eqref{mass} of \Cref{localestimates} and the fact that $|G(U_m,V_m)|\le2|W_m|$ that
+\begin{equation}\label{uppergrowth}
+ \begin{aligned}
+ \int_{B_R}\rho_{j-1,m}\dd x
+ &\le C R^{n-2j}\left(\fint_{B_{2R}}|W_m|\dd x\right)^j\\
+ &\le C R^{n-2j}\left(\fint_{B_1}|U+V|\dd x\right)^j,\qquad R\ge1,
+ \end{aligned}
+\end{equation}
+where in the last inequality we used that the ball averages of the positive superharmonic function $-W_m$ are nonincreasing in the radius and that $|W_m|\le|U+V|$.
+
+\smallskip
+For an arbitrary compact set $K\subset\R^n$, let $r>0$ be such that $K\subset B_r$ and let $R>\max\{1,r\}$. Applying \Cref{growthlemma} to $X_m$ with $\gamma=n-j>0$ and using \eqref{fieldtrace}, we obtain
+\[
+ \int_{B_r}\rho_{j-1,m}\dd x
+ \le\left(\frac{r}{R}\right)^{n-j}\int_{B_R}\rho_{j-1,m}\dd x
+ +\int_{B_R}\mathcal{E}_m\dd x+R\int_{B_R}|\Div X_m|\dd x.
+\]
+For fixed $R$, the last two terms on the right-hand side tend to zero as $m\to\infty$ by \eqref{errorlimit} of \Cref{errors}. It follows from \eqref{uppergrowth} that
+\[
+ \begin{aligned}
+ \limsup_{m\to\infty}\int_K\rho_{j-1,m}\dd x
+ &\le \limsup_{m\to\infty}\int_{B_r}\rho_{j-1,m}\dd x\\
+ &\le C r^{n-j}R^{-j}\left(\fint_{B_1}|U+V|\dd x\right)^j.
+ \end{aligned}
+\]
+Letting $R\to\infty$, we obtain \eqref{step}.
+\end{proof}
+
+We now present the proof of \Cref{ratio}. For $2\le k\le n/2$, we shall apply \Cref{descent} successively, starting with $j=k-1$.
+
+\begin{proof}[Proof of \Cref{ratio}]
+Suppose first that $k>n/2$ and let $\alpha=2-n/k$. For $h=U,V$ and $R\ge1$, it follows from the interior H\"older estimate of Trudinger and Wang \cite[Theorem 2.7]{TW2} that
+\[
+ [h]_{C^{0,\alpha}(B_R)}\le C R^{-\alpha}\fint_{B_{2R}}|h|\dd x
+ \le C R^{-\alpha}\fint_{B_1}|h|\dd x,
+\]
+where the last inequality follows since the ball averages of the positive superharmonic function $-h$ are nonincreasing in the radius. Letting $R\to\infty$, we see that $U$ and $V$ are negative constants, and the conclusion follows.
+
+\smallskip
+Let $1\le k\le n/2$. We first verify \eqref{localized} for $j=k-1$, including $j=0$ when $k=1$. Let $K\subset\R^n$ be compact and let $t>0$ be fixed. For $m\ge i$, we have $W_m\le W_i<0$ and hence
+\[
+ K\cap\{|W_m|\le t\}\subset K\cap\{W_i\ge-t\}.
+\]
+The set on the right is compact. By \eqref{top} and the weak convergence of $F_k[G(U_m,V_m)]\dd x$ to $\mu_k[G(U,V)]$,
+\[
+ 2\limsup_{m\to\infty}\int_{K\cap\{|W_m|\le t\}}\rho_{k-1,m}\dd x
+ \le\mu_k[G(U,V)]\big(K\cap\{W_i\ge-t\}\big).
+\]
+As $i\to\infty$, these compact sets decrease to $K\cap\{U+V\ge-t\}$, which has zero $\mu_k[G(U,V)]$-measure by \eqref{polecondition}. This proves \eqref{localized} at the highest order.
+
+\smallskip
+When $k=1$, we have $\rho_{0,m}=|W_m|\,|D\vartheta_m|^2$ and hence
+\[
+ \int_K |D\vartheta_m|^2\dd x\le\frac{1}{c(K)}\int_{K\cap\{|W_m|\le t\}}\rho_{0,m}\dd x+\frac{C(K)}{t},
+\]
+since $\int_K \rho_{0,m}\dd x\le C(K)$ by \eqref{energybound}. Letting first $m\to\infty$ and then $t\to\infty$, we obtain $D\vartheta_m\to0$ in $L^2_{\loc}(\R^n)$.
+
+\smallskip
+Suppose now that $2\le k\le n/2$. Since \eqref{step} implies \eqref{localized} at the next lower order, we can apply \Cref{descent} successively for $j=k-1,\ldots,1$ to obtain
+\[
+ \int_K |W_m|\,|D\vartheta_m|^2\dd x=\int_K \rho_{0,m}\dd x\longrightarrow0.
+\]
+Since $|W_m|\ge c(K)$ on $K$, we obtain $D\vartheta_m\to0$ in $L^2_{\loc}(\R^n)$ also in this case.
+
+\smallskip
+In both cases, $0<\vartheta_m<1$ and $\vartheta_m\to U/(U+V)$ almost everywhere and hence in $L^1_{\loc}(\R^n)$. It follows that $U/(U+V)$ has zero distributional gradient and is therefore constant almost everywhere. The constant lies strictly between zero and one since $U,V$ are finite and strictly negative almost everywhere. Hence $U=cV$ almost everywhere for some $c>0$. Taking ball averages gives equality everywhere.
+\end{proof}
+
+\section{The maximum inequality and comparison principle}\label{blowup}
+
+In this section, we first prove the maximum inequality in \Cref{maximum} and then deduce the comparison principle in \Cref{comparison}. Let $u,v\in\Ph(\Omega)$ and let $\nu$ be a nonnegative Radon measure in $\Omega$ such that
+\[
+ \mu_k[u]\ge\nu\qquad\text{and}\qquad \mu_k[v]\ge\nu\qquad\text{in}\quad\Omega.
+\]
+
+To show \eqref{maxineq} of \Cref{maximum}, we first consider the case $k=1$, for which $\mu_1[u]=\Delta u$ in the sense of distributions. Let $B\Subset\Omega$ be an arbitrary ball. By classical potential theory for the Laplacian, there exists a local potential $\psi\in L^1_{\loc}(B)$ of $\nu$ such that $\Delta\psi=\nu$ in $B$. The inequalities $\Delta u\ge\nu$ and $\Delta v\ge\nu$ imply that $u-\psi$ and $v-\psi$ have subharmonic representatives in $B$. Since their maximum is subharmonic and agrees almost everywhere with $\max\{u,v\}-\psi$, it follows that
+\[
+ \Delta\max\{u,v\}\ge\Delta\psi=\nu\qquad\text{in}\quad B
+\]
+in the sense of distributions. Since $B$ is arbitrary, this proves \eqref{maxineq} for $k=1$. For $k\ge2$, it follows from \eqref{away} of \Cref{local} that \eqref{maxineq} holds outside the common pole set. Thus it remains to show that
+\begin{equation}\label{polebound}
+ \mu_k[\max\{u,v\}]\ge\nu\qquad\text{on}\quad\mathcal{S}\coloneqq\{x\in\Omega:u(x)=v(x)=-\infty\}.
+\end{equation}
+If $k>n/2$, then $u$ and $v$ are locally H\"older continuous by \cite[Theorem 2.7]{TW2}. Hence $\mathcal{S}=\varnothing$ and \eqref{maxineq} follows immediately.
+
+\smallskip
+Therefore, we only need to consider the case $2\le k\le n/2$. It suffices to prove \eqref{polebound} in an arbitrary ball $B\Subset\Omega$. In \Cref{scales}, we rescale $u$ and $v$ at a common pole so that the centered limits have sublinear growth in the mean and cannot both be constant. In \Cref{tangent}, these properties ensure that the limiting measure is nonzero.
+
+\begin{lemma}\label{scales}
+\notationmark{rescaling}Let $B\Subset\Omega$ be fixed. For each $x\in\mathcal{S}\cap B$, we can choose a decreasing sequence of radii $r_m\to0^+$ and positive numbers $N_m$, $m\in\mathbb N=\{1,2,\ldots\}$, such that, for
+\[
+ u_m(y)\coloneqq \frac{u(x+r_my)}{N_m}\qquad\text{and}\qquad v_m(y)\coloneqq \frac{v(x+r_my)}{N_m},
+\]
+we have
+\begin{equation}\label{center}
+ u_m-(u_m)_{B_1}\longrightarrow \widetilde u,\qquad v_m-(v_m)_{B_1}\longrightarrow \widetilde v
+ \quad\text{in }L^1_{\loc}(\R^n)
+\end{equation}
+for some $\widetilde u,\widetilde v\in\Ph(\R^n)$. Moreover, $\widetilde u$ and $\widetilde v$ have mean zero on $B_1$ and satisfy
+\begin{equation}\label{normal}
+ \fint_{B_1}(|\widetilde u|+|\widetilde v|)\dd y=1,\qquad
+ \fint_{B_R}(|\widetilde u|+|\widetilde v|)\dd y\le C R^{1/2}\quad(R\ge1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\notationmark{oscillation}For the chosen $x\in\mathcal{S}\cap B$, let $r_0>0$ be such that $\overline B_{r_0}(x)\subset B$. For $0<r\le r_0$, let
+\[
+ \Psi(r)=\fint_{B_r(x)}\big(|u-(u)_{B_r(x)}|+|v-(v)_{B_r(x)}|\big)\dd y.
+\]
+Along the dyadic radii $r=2^{-p}r_0$, $p=0,1,\ldots$, the quantities $r^{-1/2}\Psi(r)$ are unbounded. Otherwise, the estimate
+\[
+ |(u)_{B_{r/2}(x)}-(u)_{B_r(x)}|\le 2^n\Psi(r)
+\]
+would make the differences of successive averages summable. The averages would then converge to a finite limit, contradicting the fact that $(u)_{B_r(x)}\to u(x)=-\infty$ as $r\to0^+$.
+
+\smallskip
+\notationmark{radii}To prove \eqref{center}, we use the above observation to choose a decreasing sequence of dyadic radii $r_m\to0^+$ such that
+\[
+ r_m^{-1/2}\Psi(r_m)=\max_{\substack{r_m\le r\le r_0\\ r\text{ dyadic}}}r^{-1/2}\Psi(r).
+\]
+For each $m\ge1$, we choose $N_m\coloneqq\Psi(r_m)>0$. It follows from the choice of $r_m$ that
+\begin{equation}\label{records}
+ \Psi(2^p r_m)\le 2^{p/2}N_m\qquad\text{for every integer }p\ge1\text{ such that }2^p r_m\le r_0.
+\end{equation}
+For each such $p$, we compare the averages of $u_m$ and $v_m$ over $B_1$ with their respective averages over $B_{2^p}$. For $q=1,\ldots,p$, it follows from the \hyperref[rescaling]{definitions of $u_m,v_m$} and \eqref{records} that, after a change of variables,
+\[
+ \fint_{B_{2^q}}\big(|u_m-(u_m)_{B_{2^q}}|+|v_m-(v_m)_{B_{2^q}}|\big)\dd y
+ =\frac{\Psi(2^q r_m)}{N_m}\le 2^{q/2}.
+\]
+Since $B_{2^{q-1}}\subset B_{2^q}$ and $|B_{2^q}|=2^n|B_{2^{q-1}}|$, it follows that
+\[
+ |(u_m)_{B_{2^{q-1}}}-(u_m)_{B_{2^q}}|+|(v_m)_{B_{2^{q-1}}}-(v_m)_{B_{2^q}}|
+ \le 2^n\cdot 2^{q/2}.
+\]
+Summing over $q=1,\ldots,p$ and using the mean oscillation estimate on $B_{2^p}$, we obtain
+\[
+ \fint_{B_{2^p}}\big(|u_m-(u_m)_{B_1}|+|v_m-(v_m)_{B_1}|\big)\dd y
+ \le 2^{p/2}+2^n\sum_{q=1}^p 2^{q/2}\le C2^{p/2}.
+\]
+For each fixed $R\ge1$, since $2Rr_m\le r_0$ for all sufficiently large $m$, both $u_m$ and $v_m$ are defined on $B_{2R}$. Choosing an integer $p\ge1$ such that $2^{p-1}\le R<2^p$, we have $B_R\subset B_{2^p}\subseteq B_{2R}$. It follows from the last estimate that
+\begin{equation}\label{growthBR}
+ \begin{aligned}
+ &\fint_{B_R}\big(|u_m-(u_m)_{B_1}|+|v_m-(v_m)_{B_1}|\big)\dd y\\
+ &\le 2^n\fint_{B_{2^p}}\big(|u_m-(u_m)_{B_1}|+|v_m-(v_m)_{B_1}|\big)\dd y\\
+ &\le C2^{p/2}\le \sqrt{2}\,CR^{1/2}.
+ \end{aligned}
+\end{equation}
+By local compactness and a diagonal argument, we can extract a subsequence satisfying \eqref{center} for some $\widetilde u,\widetilde v\in\Ph(\R^n)$.
+
+\smallskip
+It follows immediately from \eqref{center} that $\widetilde u$ and $\widetilde v$ have mean zero on $B_1$. By a change of variables and the choice of $N_m$, we have
+\[
+ \fint_{B_1}\big(|u_m-(u_m)_{B_1}|+|v_m-(v_m)_{B_1}|\big)\dd y
+ =\frac{\Psi(r_m)}{N_m}=1.
+\]
+By \eqref{center}, we can pass to the limit as $m\to\infty$ in this identity and in \eqref{growthBR} for each fixed $R\ge1$ to obtain \eqref{normal}.
+\end{proof}
+
+\notationmark{densities}To state \Cref{tangent}, we introduce some notation for the densities and rescalings of measures. By the Lebesgue decomposition and Radon--Nikodym theorems, every nonnegative Radon measure $\tau$ in $B$ admits a unique decomposition
+\[
+ \tau=f\nu+\tau^\perp\qquad\text{with}\qquad \tau^\perp\perp\nu,
+\]
+where $0\le f\in L^1_{\loc}(B,\nu)$ is uniquely determined $\nu$-almost everywhere. We write $f=\mathrm d\tau/\mathrm d\nu$. In particular, we define
+\[
+ f_u\coloneqq\frac{\mathrm d\mu_k[u]}{\mathrm d\nu}\qquad\text{and}\qquad
+ f_v\coloneqq\frac{\mathrm d\mu_k[v]}{\mathrm d\nu}.
+\]
+Comparing the absolutely continuous parts in the inequalities $\mu_k[u]\ge\nu$ and $\mu_k[v]\ge\nu$, we obtain
+\begin{equation}\label{densitybounds}
+ f_u(x)\ge1\qquad\text{and}\qquad f_v(x)\ge1\qquad\text{for $\nu$-almost every $x\in B$.}
+\end{equation}
+
+For each $\tau$ as above, we have
+\begin{equation}\label{diff}
+ \lim_{s\to0^+}
+ \frac{|\tau-f(x)\nu|(B_s(x))}{\nu(B_s(x))}=0
+\end{equation}
+for $\nu$-almost every $x\in B$. Indeed, the quotient in \eqref{diff} equals
+\[
+ \frac{1}{\nu(B_s(x))}\int_{B_s(x)}|f(y)-f(x)|\dd\nu(y)
+ +\frac{\tau^\perp(B_s(x))}{\nu(B_s(x))}.
+\]
+Both terms tend to zero by the differentiation theorem for Radon measures.
+
+\smallskip
+For each $x\in\mathcal{S}\cap B$, let $r_m$ and $N_m$ be as in \Cref{scales}. We rescale the measures $\nu$ and $\tau$ by
+\begin{equation}\label{rescaled}
+ \nu_m(A)\coloneqq\frac{\nu(x+r_m A)}{r_m^{n-2k}N_m^k}\qquad\text{and}\qquad
+ \tau_m(A)\coloneqq\frac{\tau(x+r_m A)}{r_m^{n-2k}N_m^k}
+\end{equation}
+for every Borel set $A$ such that $x+r_m A\subset B$. As $r_m\to0^+$, both measures are defined on every fixed ball in $\R^n$ for all sufficiently large $m$. \notationmark{tangentdefinition}Recall that a nonzero Radon measure $\beta$ on $\R^n$ is called a \emph{tangent measure} of $\nu$ at $x$ if there exist radii $s_m\to0^+$ and positive numbers $\lambda_m$ such that
+\[
+ \lambda_m\nu(x+s_m\,\cdot)\weak\beta\qquad\text{locally weakly in }\R^n.
+\]
+
+\begin{lemma}\label{tangent}
+Let $x\in\mathcal{S}\cap B\cap\supp\nu$ be such that $f_u(x)$ and $f_v(x)$ are finite. Suppose that \eqref{diff} holds at $x$ with each of $\mu_k[u]$ and $\mu_k[v]$ in place of $\tau$. Then there exists a tangent measure $\beta$ of $\nu$ at $x$ such that
+\[
+ \nu_m\weak\beta\qquad\text{locally weakly in }\R^n
+\]
+and
+\begin{equation}\label{pair}
+ \mu_k[\widetilde u]=f_u(x)\beta\qquad\text{and}\qquad \mu_k[\widetilde v]=f_v(x)\beta,
+\end{equation}
+where $\nu_m$ is defined in \eqref{rescaled} and $\widetilde u,\widetilde v$ are the limits in \eqref{center}. Moreover, for every nonnegative Radon measure $\tau$ in $B$ satisfying \eqref{diff} at $x$ with $f(x)<\infty$, we have
+\[
+ \tau_m\weak f(x)\beta\qquad\text{locally weakly in }\R^n.
+\]
+\end{lemma}
+
+\begin{proof}
+Since $\mu_k[u]\ge\nu$ and $x\in\supp\nu$, it follows from \eqref{diff} that
+\[
+ f_u(x)=\lim_{s\to0^+}\frac{\mu_k[u](B_s(x))}{\nu(B_s(x))}\ge1.
+\]
+The scaling formulas $\mu_k[u_m]=(\mu_k[u])_m$ and $\mu_k[v_m]=(\mu_k[v])_m$ follow by a change of variables for smooth functions and then by approximation. By \eqref{center} and weak continuity of Hessian measures, we have
+\[
+ \nu_m\le\mu_k[u_m]=\mu_k[u_m-(u_m)_{B_1}]\weak\mu_k[\widetilde u],
+\]
+so the masses of $\nu_m$ are locally bounded. Let $\tau$ be as in the last assertion of the lemma. For each fixed $R>0$, it follows from \eqref{diff} that
+\[
+ |\tau_m-f(x)\nu_m|(B_R)
+ =\frac{|\tau-f(x)\nu|(B_{r_mR}(x))}{\nu(B_{r_mR}(x))}
+ \nu_m(B_R)\longrightarrow0.
+\]
+Taking $\tau=\mu_k[u]$ in this estimate and using $f_u(x)\ge1$, we obtain
+\[
+ \nu_m\weak\beta\qquad\text{locally weakly in }\R^n,\qquad
+ \beta\coloneqq\frac{\mu_k[\widetilde u]}{f_u(x)}.
+\]
+The same estimate now implies that $\tau_m\weak f(x)\beta$ locally weakly in $\R^n$. In particular, taking $\tau=\mu_k[v]$ and using \eqref{center} and weak continuity, we obtain the second identity in \eqref{pair}.
+
+\smallskip
+If $\beta=0$, then $\mu_k[\widetilde u]=\mu_k[\widetilde v]=0$. By \eqref{normal} and \Cref{liouville} below (the Liouville lemma), both functions are constant. Their zero averages on $B_1$ force both constants to vanish, contradicting \eqref{normal}. Thus, $\beta\ne0$. Taking $s_m=r_m$ and $\lambda_m=(r_m^{n-2k}N_m^k)^{-1}$, we see from the definition above that $\beta$ is a tangent measure of $\nu$ at $x$.
+\end{proof}
+
+We now prove the Liouville lemma used in \Cref{tangent}. No continuity assumption on $h$ is needed.
+
+\begin{lemma}\label{liouville}
+Let $2\le k\le n$ and let $h\in\Ph(\R^n)$ satisfy $\mu_k[h]=0$. If
+\[
+\fint_{B_R}|h|\dd x=o(R) \qquad \text{as}\quad R\to\infty,
+\]
+then $h$ is constant.
+\end{lemma}
+
+\begin{proof}
+\notationmark{liouvilleproof}Let $R>0$ be fixed and let $h_\ell$ be smooth mollifications of $h$. Since $\mu_k[h]=0$, it follows by local weak convergence that $\int_{B_R} F_k[h_\ell]\dd x\to0$. Let $p_\ell$ and $\phi_\ell$ be the smooth admissible solutions of
+\[
+ \begin{cases}
+ F_k[p_\ell]=\ell^{-1} & \text{in }B_R,\\
+ p_\ell=h_\ell & \text{on }\partial B_R,
+ \end{cases}
+ \qquad\text{and}\qquad
+ \begin{cases}
+ F_k[\phi_\ell]=F_k[h_\ell]+\ell^{-1} & \text{in }B_R,\\
+ \phi_\ell=0 & \text{on }\partial B_R.
+ \end{cases}
+\]
+Their existence follows from \cite[Theorem 3.2]{TW2}. Let $q_\ell$ be the quadratic polynomial vanishing on $\partial B_R$ with $D^2q_\ell=(\ell\binom nk)^{-1/k}I$. By \eqref{super} and smooth comparison, we have
+\[
+ p_\ell+\phi_\ell\le h_\ell,\qquad h_\ell+q_\ell\le p_\ell.
+\]
+Since $\|\phi_\ell\|_{L^1(B_R)}\to0$ by \cite[(6.3)]{TW2} and $q_\ell\to0$ uniformly, we have $p_\ell\to h$ in $L^1(B_R)$. By \cite[Corollary 3.4]{TW2},
+\[
+ \|Dp_\ell\|_{L^\infty(B_{R/2})}\le\frac{C}{R}\fint_{B_R}|p_\ell|\dd x.
+\]
+Passing to the limit as $\ell\to\infty$ and then letting $R\to\infty$, we obtain $Dh=0$ in the sense of distributions. The assertion follows by taking ball averages. For $2\le k<n$, see also \cite[Corollary 1.4]{LMZ}.
+\end{proof}
+
+We are now ready to prove the maximum inequality \eqref{maxineq}. To recover the mass on $\mathcal S$, we compare $u$ with a sequence of multiples of $v$.
+
+\begin{proof}[Proof of \Cref{maximum}]
+It remains to prove \eqref{polebound} in an arbitrary ball $B\Subset\Omega$ for $2\le k\le n/2$. By subtracting the same constant from $u$ and $v$, we may assume that $u,v\le-1$ in $B$. \notationmark{multiples}For $i\ge1$, we define
+\[
+ w_i\coloneqq\max\{u,t_i v\}\qquad\qquad t_i\coloneqq\frac{i}{i+1},\qquad\text{and}\qquad f_i\coloneqq\frac{\mathrm d\mu_k[w_i]}{\mathrm d\nu}.
+\]
+We claim that for $\nu$-almost every $x\in\mathcal{S}\cap B$, the inequality
+\begin{equation}\label{target}
+ f_i(x)\ge\min\{f_u(x),t_i^k f_v(x)\}
+\end{equation}
+holds for all $i\ge1$ with at most one exception.
+
+\smallskip
+Assume for the moment that the claim holds. Since $t_i\to1^-$, it follows from \eqref{densitybounds} and \eqref{target} that
+\[
+ \liminf_{i\to\infty} f_i(x)\ge1\qquad\text{for }\nu\text{-almost every }x\in\mathcal{S}\cap B.
+\]
+Also, $|w_i-\max\{u,v\}|\le(1-t_i)|v|$ almost everywhere, so $w_i\to\max\{u,v\}$ in $L^1_{\loc}(B)$. \notationmark{testfunction}Let $\eta\in C_c(B)$ be nonnegative. Since $\mu_k[w_i]\ge f_i\nu$ in $B$, it follows from weak continuity of Hessian measures and Fatou's lemma that
+\[
+ \int\eta\dd\mu_k[\max\{u,v\}]
+ =\lim_{i\to\infty}\int\eta\dd\mu_k[w_i]
+ \ge\liminf_{i\to\infty}\int_{\mathcal{S}\cap B}\eta f_i\dd\nu
+ \ge\int_{\mathcal{S}\cap B}\eta\dd\nu.
+\]
+This proves \eqref{polebound} in $B$. Combining this with \eqref{away} of \Cref{local}, we obtain \eqref{maxineq} in $B$. Since $B\Subset\Omega$ is arbitrary, this proves \eqref{maxineq} in $\Omega$.
+
+\smallskip
+It remains to prove \eqref{target}. Let $x\in\mathcal{S}\cap B\cap\supp\nu$ be fixed so that \eqref{densitybounds} holds and the measures $\mu_k[u]$, $\mu_k[v]$, $\mu_k[G(u,v)]$ and $\mu_k[w_i]$, $i\ge1$, satisfy \eqref{diff} with finite densities at $x$. Since the family is countable, these conditions hold at $\nu$-almost every $x\in\mathcal{S}\cap B$. Let $r_m,N_m$ and $\beta$ be as in \Cref{scales,tangent}. \notationmark{gdensity}Recalling the function $G$ defined in \eqref{aux}, we write
+\[
+ g\coloneqq\frac{\mathrm d\mu_k[G(u,v)]}{\mathrm d\nu}.
+\]
+For each fixed $i$, we apply \Cref{tangent} with $\tau=\mu_k[G(u,v)]$ and $\tau=\mu_k[w_i]$. By homogeneity, we obtain
+\begin{equation}\label{extra}
+ \mu_k[G(u_m,v_m)]\weak g(x)\beta,\qquad
+ \mu_k[\max\{u_m,t_i v_m\}]\weak f_i(x)\beta.
+\end{equation}
+\notationmark{centeringconstants}Then, we consider two cases. For simplicity, we write
+\[
+ c_m\coloneqq -(u_m)_{B_1}\qquad\text{and}\qquad d_m\coloneqq -(v_m)_{B_1}.
+\]
+
+\notationmark{limits}\textbf{Case 1.} Suppose that $c_m+d_m$ is bounded. Since $c_m,d_m>0$, we may assume that $c_m\to c_*$ and $d_m\to d_*$. Then $u_m\to U=\widetilde u-c_*$ and $v_m\to V=\widetilde v-d_*$ locally in $L^1$. The functions $U$ and $V$ are nonpositive. Since $\beta\ne0$, it follows from \eqref{densitybounds} and \eqref{pair} that both have nonzero Hessian measures. Thus, by the strong maximum principle for subharmonic functions, $U,V<0$. By weak continuity and \eqref{extra},
+\[
+ \mu_k[G(U,V)]=g(x)\beta,\qquad
+ \mu_k[\max\{U,t_i V\}]=f_i(x)\beta.
+\]
+If $\beta$ assigns positive mass to the complement of $\{U=V=-\infty\}$, we apply \Cref{local} to $U,t_i V$ with the common lower bound $\min\{f_u(x),t_i^k f_v(x)\}\beta$ to obtain the desired inequality for every $i$. Indeed, we can compare the two measures on a bounded Borel subset of this complement of positive $\beta$-measure. \notationmark{commonpoles}Otherwise, $\mu_k[G(U,V)]$ is carried by $\{U=V=-\infty\}$ and hence by $\{U+V=-\infty\}$. By \Cref{ratio}, $U=cV$ for some $c>0$. Since $\beta\ne0$, it follows from \eqref{pair} that $f_u(x)=c^k f_v(x)$. As $V<0$, we have $\max\{U,t_i V\}=\min\{c,t_i\}V$, and hence
+\[
+ f_i(x)=\min\{c,t_i\}^k f_v(x)=\min\{f_u(x),t_i^k f_v(x)\},
+\]
+which proves \eqref{target} for every $i\ge1$.
+
+\smallskip
+\notationmark{unbounded}\textbf{Case 2.} Suppose that $c_m+d_m$ is unbounded. We pass to a subsequence such that $c_m+d_m\to\infty$ and $c_m/(c_m+d_m)\to\theta\in[0,1]$. For each fixed $i$, we have
+\[
+ \frac{c_m-t_i d_m}{c_m+d_m}\longrightarrow\theta-t_i(1-\theta).
+\]
+If $\theta=1$, the limit is one. Otherwise, it vanishes only if $t_i=\theta/(1-\theta)$, which is possible for at most one $i$. If the limit is positive, then $c_m-t_i d_m\to+\infty$. We show that
+\[
+ \max\{u_m,t_i v_m\}+t_i d_m
+ =\max\{u_m+c_m-(c_m-t_i d_m),\,t_i(v_m+d_m)\}
+ \longrightarrow t_i \widetilde v
+\]
+locally in $L^1$. By \eqref{center} and the Lipschitz continuity of the maximum, it suffices to prove that
+\[
+ \max\{\widetilde u-(c_m-t_i d_m),\,t_i\widetilde v\}
+ \longrightarrow t_i\widetilde v\qquad\text{in }L^1_{\loc}(\R^n).
+\]
+Since $c_m-t_i d_m\ge0$ for all sufficiently large $m$ and $0<t_i<1$, we have almost everywhere
+\[
+ \begin{aligned}
+ 0&\le\max\{\widetilde u-(c_m-t_i d_m),\,t_i\widetilde v\}-t_i\widetilde v\\
+ &=\big(\widetilde u-t_i\widetilde v-(c_m-t_i d_m)\big)_+
+ \le|\widetilde u|+|\widetilde v|.
+ \end{aligned}
+\]
+As $c_m-t_i d_m\to+\infty$, the positive part tends to zero almost everywhere. Since $|\widetilde u|+|\widetilde v|\in L^1_{\loc}(\R^n)$, the desired convergence follows from the dominated convergence theorem. If $\theta-t_i(1-\theta)<0$, the same argument gives
+\[
+ \max\{u_m,t_i v_m\}+c_m\longrightarrow\widetilde u\qquad\text{in }L^1_{\loc}(\R^n).
+\]
+Since Hessian measures are invariant under addition of constants, it follows from weak continuity, \eqref{pair}, \eqref{extra} and $\beta\ne0$ that $f_i(x)=t_i^k f_v(x)$ if $\theta-t_i(1-\theta)>0$ and $f_i(x)=f_u(x)$ if $\theta-t_i(1-\theta)<0$. Thus, \eqref{target} also holds in this case with at most one exception. This completes the proof of \Cref{maximum}.
+\end{proof}
+
+Next, we prove the comparison principle.
+
+\begin{proof}[Proof of \Cref{comparison}]
+\notationmark{comparisonproof}Since $\Omega$ is bounded, we can choose $R>0$ sufficiently large so that
+\[
+ q(x)\coloneqq |x|^2-R^2\le-1\qquad\text{for all }x\in\Omega.
+\]
+For $\eps>0$, let $w=\max\{v,u+\eps q\}$. It follows from \eqref{super} and \Cref{maximum} that $\mu_k[w]\ge\mu_k[v]$. Taking $\delta=\eps$ in the hypothesis, we have
+\[
+ u+\eps q\le u-\eps\le v
+\]
+outside a compact subset of $\Omega$. Hence $w=v$ there, and it follows from \eqref{balance} of \Cref{integration} that
+\[
+ \int_\Omega\dd\big(\mu_k[w]-\mu_k[v]\big)=0.
+\]
+Hence $\mu_k[w]=\mu_k[v]$ in $\Omega$. On $\{u+\eps q>v\}$, however, it follows from \Cref{local} that
+\[
+ \mu_k[w]=\mu_k[u+\eps q]\ge\mu_k[v]+\eps^k 2^k\binom nk\dd x.
+\]
+Thus this set has Lebesgue measure zero. Letting $\eps\to0^+$ along a sequence, we obtain $u\le v$ almost everywhere and hence everywhere by taking ball averages.
+
+\smallskip
+If two solutions have the same finite boundary limits, then, by compactness of $\partial\Omega$, the boundary hypothesis holds in both directions. Applying the comparison principle twice, we obtain uniqueness.
+\end{proof}
+
+\section{Existence, uniqueness and stability for zero boundary data}\label{boundary}
+
+We now use \Cref{maximum}, established in Section~\ref{blowup}, to prove \Cref{exist}. In Subsection~\ref{truncations}, we give an equivalent characterization of solutions of $\mu_k[u]=\mu$ in $\F_k(\Omega)$ in terms of their truncations. Throughout this section, let $1\le k\le n$ and let $\Omega$ be a bounded $k$-hyperconvex domain. We can therefore choose and fix an exhaustion function $\zeta$ satisfying
+\begin{equation}\label{exhaustiondata}
+ \zeta\in\Ph(\Omega)\cap C(\overline\Omega),\qquad
+ \zeta<0\quad\text{in }\Omega
+ \qquad\text{and}\qquad
+ \zeta=0\quad\text{on }\partial\Omega.
+\end{equation}
+
+It follows from \eqref{class}, the maximum principle and the weak continuity of Hessian measures that every $u\in\F_k(\Omega)$ is nonpositive and has finite Hessian mass.
+
+\subsection{Proof of Theorem~\ref{exist}}\label{proofexist}
+
+We first establish a monotonicity property of the total Hessian mass and a quantitative comparison principle.
+
+\begin{lemma}\label{order}
+If $u\in\F_k(\Omega)$ and $v\in\Ph(\Omega)$ satisfies $u\le v\le0$, then $v\in\F_k(\Omega)$ and
+\begin{equation}\label{massorder}
+ \mu_k[v](\Omega)\le\mu_k[u](\Omega).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\notationmark{orderedapproximations}Let $u_m$ be as in \eqref{class} and let $v_m=\max\{u_m,v-1/m\}$. Then $v_m$ is bounded, agrees with $u_m$ near the boundary, and converges to $v$ in $L^1_{\loc}(\Omega)$. By \eqref{balance} of \Cref{integration}, $\mu_k[v_m](\Omega)=\mu_k[u_m](\Omega)$ for every $m$. Thus $v\in\F_k(\Omega)$ by \eqref{class}. To prove \eqref{massorder}, let $\psi(t)=\max\{t\zeta,-1\}$ for $t>0$, where $\zeta$ is the $k$-convex exhaustion in \eqref{exhaustiondata}. Then $\psi(t)\in\Ph(\Omega)\cap C(\overline\Omega)$ and $\psi(t)=0$ on $\partial\Omega$. By \eqref{ibp} of \Cref{integration}, it follows that
+\[
+ \int_\Omega(-\psi(t))\dd\mu_k[v_m]\le\int_\Omega(-\psi(t))\dd\mu_k[u_m].
+\]
+For $\delta>0$, replacing $-\psi(t)$ by $(-\psi(t)-\delta)_+\in C_c(\Omega)$ changes each integral by at most $\delta\sup_m\mu_k[u_m](\Omega)$. Thus, by \eqref{class} and weak continuity, letting $m\to\infty$ and then $\delta\to0^+$, we obtain
+\[
+ \int_\Omega(-\psi(t))\dd\mu_k[v]\le\int_\Omega(-\psi(t))\dd\mu_k[u].
+\]
+Since $\zeta<0$ in $\Omega$, $-\psi(t)$ increases pointwise to $1$ as $t\to\infty$. Hence \eqref{massorder} follows from the monotone convergence theorem.
+\end{proof}
+
+We next give an equivalent characterization of $\F_k(\Omega)$ in terms of decreasing approximations, which will be used several times in this section.
+
+\begin{remark}\label{decreasingapprox}
+Let $u\in\Ph(\Omega)$ be nonpositive and let
+\[
+ u_m\coloneqq\max\{u,m\zeta\},\qquad m\ge1,
+\]
+where $\zeta$ is given in \eqref{exhaustiondata}. Then
+\begin{equation}\label{masscriterion}
+ u\in\F_k(\Omega)
+ \quad\Longleftrightarrow\quad
+ \sup_{m\ge1}\mu_k[u_m](\Omega)<\infty.
+\end{equation}
+Moreover, if either of the above conditions holds, then
+\begin{equation}\label{recover}
+ \sup_{m\ge1}\mu_k[u_m](\Omega)
+ =\lim_{m\to\infty}\mu_k[u_m](\Omega)
+ =\mu_k[u](\Omega).
+\end{equation}
+\end{remark}
+
+Indeed, since $\zeta<0$ in $\Omega$, the functions $u_m$ are bounded, have zero boundary limits and decrease to $u$. In particular, $u_m\to u$ in $L^1_{\loc}(\Omega)$. Thus, if the supremum in \eqref{masscriterion} is finite, then $u\in\F_k(\Omega)$ by \eqref{class}. Conversely, if $u\in\F_k(\Omega)$, since $u\le u_{m+1}\le u_m\le0$, it follows from \Cref{order} that
+\[
+ \mu_k[u_m](\Omega)
+ \le\mu_k[u_{m+1}](\Omega)
+ \le\mu_k[u](\Omega)<\infty.
+\]
+This proves \eqref{masscriterion}. Moreover, by weak continuity, we have
+\[
+ \mu_k[u](\Omega)\le\liminf_{m\to\infty}\mu_k[u_m](\Omega),
+\]
+which, together with the previous estimate, proves \eqref{recover}.
+
+
+\smallskip
+We also note that every $k$-convex function of finite Hessian mass with zero boundary limits belongs to $\F_k(\Omega)$. Indeed, $\max\{u,-m\}$ agrees with $u$ near the boundary and has the same mass by \eqref{balance} of \Cref{integration}.
+
+\smallskip
+To state the quantitative comparison principle in \Cref{weakcomparison} below, we introduce the \emph{$k$-Hessian capacity}. Following Trudinger and Wang \cite[Section 3]{TW3}, we define the capacity of a Borel set $E\subset\Omega$ by
+\begin{equation}\label{capacity}
+ \Hcap_k(E,\Omega)=
+ \sup\{\mu_k[\phi](E):\phi\in\Ph(\Omega),\ -1\le \phi\le0\}.
+\end{equation}
+
+\begin{proposition}\label{weakcomparison}
+Let $u\in\Ph(\Omega)$ be nonpositive and $v\in\F_k(\Omega)$. Then for $t>0$,
+\begin{equation}\label{quant}
+ t^k\Hcap_k(\{v<u-t\},\Omega)
+ \le\big(\mu_k[v]-\mu_k[u]\big)_+(\Omega).
+\end{equation}
+In particular, if $\mu_k[u]\ge\mu_k[v]$, then $u\le v$.
+\end{proposition}
+
+\begin{proof}
+Let $\nu\coloneqq\mu_k[v]-(\mu_k[v]-\mu_k[u])_+$. Then $\nu$ is a nonnegative Radon measure satisfying
+\[
+ \mu_k[u]\ge\nu\qquad\text{and}\qquad\mu_k[v]\ge\nu.
+\]
+Let $\phi\in\Ph(\Omega)$ satisfy $-1\le \phi\le0$, and let $w=\max\{v,u+t\phi\}$. By \eqref{super}, we have $\mu_k[u+t\phi]\ge\mu_k[u]\ge\nu$. Thus, by \Cref{maximum}, we obtain
+\[
+ \mu_k[w]\ge\nu\qquad\text{in}\quad\Omega.
+\]
+On $E=\{v<u-t\}$, we have $v<u+t\phi$. It therefore follows from \Cref{local} and \eqref{super} that
+\[
+ \mu_k[w]\ge\nu+t^k\mu_k[\phi]\qquad\text{on}\quad E.
+\]
+Combining these two lower bounds for $\mu_k[w]$ and applying \Cref{order} to $v\le w\le0$, we obtain
+\[
+ \nu(\Omega)+t^k\mu_k[\phi](E)\le\mu_k[w](\Omega)\le\mu_k[v](\Omega).
+\]
+Taking the supremum over $\phi$ proves \eqref{quant}.
+
+\smallskip
+Suppose now that $\mu_k[u]\ge\mu_k[v]$. Let $R>0$ be such that $\Omega\subset B_R$. Taking $\phi(x)=|x|^2/R^2-1$ in the definition of capacity and using \eqref{quant}, we obtain
+\[
+ \binom nk\left(\frac{2}{R^2}\right)^k|\{v<u-t\}|
+ \le\Hcap_k(\{v<u-t\},\Omega)=0\qquad\text{for every }t>0.
+\]
+Considering $t=1/m$ for $m\in\mathbb N$, we conclude that $u\le v$ almost everywhere and hence everywhere by taking ball averages.
+\end{proof}
+
+We now present the proof of \Cref{exist}.
+
+\begin{proof}[Proof of \Cref{exist}]
+Applying \Cref{weakcomparison} twice, we immediately obtain uniqueness of solutions to the equation $\mu_k[u]=\mu$ in the class $\F_k(\Omega)$. We split the proof into two parts.
+
+\medskip
+\noindent\textbf{(i) Stability.} The main difficulty in proving stability is to control the behavior of the solutions near $\partial\Omega$. To this end, we establish uniform integrability by comparison with solutions on a larger ball and use \Cref{order} to show that the limit satisfies the weak zero boundary condition \eqref{class}.
+
+\smallskip
+Let $(u_i)$ be a sequence in $\F_k(\Omega)$ satisfying \eqref{stabilityhyp}. \notationmark{massfamily}Let $M_0=\sup_i\mu_k[u_i](\Omega)$ and $d=\operatorname{diam}\Omega$. We denote by $\mathcal A$ the family
+\[
+ \mathcal A\coloneqq\{v\in\F_k(\Omega):\mu_k[v](\Omega)\le M_0\}.
+\]
+We first show that $\mathcal A$ is uniformly integrable in $\Omega$ and that every $v\in\mathcal A$ satisfies
+\begin{equation}\label{lone}
+ \int_\Omega|v|\dd x\le C d^{n+2-n/k}\mu_k[v](\Omega)^{1/k},\qquad C=C(n,k).
+\end{equation}
+\notationmark{extension}Let $x_0\in\Omega$ be fixed and let $B=B_{2d}(x_0)$. For each $v\in\mathcal A$, we extend $\mu_k[v]$ by zero to $B$. Since the extended measure is supported in $\overline\Omega\Subset B$, it follows from \cite[Section 6, pp.~600--601]{TW2} that there exists $w\in\Ph(B)$ with this Hessian measure and zero boundary limits on $\partial B$. By the maximum principle, $w\le0$. Since $\mu_k[w]=\mu_k[v]$ in $\Omega$, it follows from \Cref{weakcomparison} that
+\[
+ w\le v\le0\qquad\text{in}\quad\Omega.
+\]
+Using \cite[(6.3)]{TW2} and the facts that $\operatorname{diam}B=4d$ and $\mu_k[w](B)=\mu_k[v](\Omega)\le M_0$, we have
+\[
+ \int_\Omega |v|\dd x\le\int_B |w|\dd x\le C d^{n+2-n/k}\mu_k[v](\Omega)^{1/k}\le C d^{n+2-n/k}M_0^{1/k}.
+\]
+This proves \eqref{lone} and provides a uniform $L^1(B)$ bound for the functions $w$. By local compactness, the corresponding family of functions $w$ is relatively compact in $L^1_{\loc}(B)$. Since $\Omega\Subset B$, this family is relatively compact in $L^1(\Omega)$ and hence uniformly integrable in $\Omega$. As $|v|\le|w|$ in $\Omega$, it follows that $\mathcal A$ is uniformly integrable.
+
+\smallskip
+\notationmark{stabilitylimit}Since $u_i\in\mathcal A$ for every $i$, it follows from \eqref{lone} that $(u_i)$ is bounded in $L^1(\Omega)$. Hence, by local compactness, every subsequence of $(u_i)$ has a further subsequence, still denoted by $(u_i)$, converging in $L^1_{\loc}(\Omega)$ to some $u\in\Ph(\Omega)$. By taking ball averages, we have $u\le0$. Moreover, it follows from \eqref{stabilityhyp} and weak continuity that $\mu_k[u]=\mu$. For each fixed $m\ge1$, we have
+\[
+ \max\{u_i,m\zeta\}\longrightarrow\widetilde u_m\coloneqq\max\{u,m\zeta\}
+ \quad\text{in }L^1_{\loc}(\Omega)\quad\text{as }i\to\infty.
+\]
+It follows from \Cref{order} and weak continuity that
+\[
+ \mu_k[\widetilde u_m](\Omega)\le\liminf_{i\to\infty}\mu_k[\max\{u_i,m\zeta\}](\Omega)\le M_0.
+\]
+It follows from \eqref{masscriterion} and \eqref{recover} of \Cref{decreasingapprox} that $u\in\F_k(\Omega)$ and $\mu_k[u](\Omega)\le M_0$. Let $\eps>0$ be fixed. Since $u_i,u\in\mathcal A$ for every $i$, by the uniform integrability of $\mathcal A$ we can choose a compact set $K\subset\Omega$ such that
+\[
+ \sup_i\int_{\Omega\setminus K}(|u_i|+|u|)\dd x<\eps.
+\]
+Since $u_i\to u$ in $L^1(K)$ and $\eps>0$ is arbitrary, the extracted subsequence converges to $u$ in $L^1(\Omega)$. By uniqueness, the entire sequence $(u_i)$ converges to $u$ in $L^1(\Omega)$, where $\mu_k[u]=\mu$.
+
+\medskip
+\noindent\textbf{(ii) Existence and uniqueness.} As noted at the beginning of the proof, uniqueness follows from \Cref{weakcomparison}. \notationmark{domains}To prove existence, we first use the exhaustion function $\zeta$ in \eqref{exhaustiondata} to construct a sequence of smooth domains
+\[
+ \Omega_i\Subset\Omega_{i+1}\Subset\Omega
+ \qquad\text{and}\qquad
+ \bigcup_{i=1}^{\infty}\Omega_i=\Omega,
+\]
+each uniformly $(k-1)$-convex for $k\ge2$. Indeed, by \cite[Lemma 2.3]{TW2}, we can approximate $\zeta$ locally uniformly by smooth strictly $k$-convex functions via mollification and a small quadratic perturbation. As in the proof of \cite[Lemma 2.3]{Geh}, we choose nested regular sublevel sets. We retain the connected components containing a fixed point of $\Omega$. The required boundary convexity follows from \cite[Proposition 1.3 and Remark 1.1]{CNS}.
+
+\smallskip
+Let $\eta_\eps$ be a standard mollifier. We extend $\mu$ by zero to $\R^n$ and let $f_i=\mu\ast\eta_{1/i}+1/i$ on $\overline\Omega_i$. Then $f_i>0$ and
+\begin{equation}\label{approxdata}
+ f_i\dd x\weak\mu\quad\text{locally weakly in }\Omega,
+ \qquad\text{and}\qquad
+ \int_{\Omega_i}f_i\dd x\le\mu(\Omega)+\frac{|\Omega|}{i}.
+\end{equation}
+Here we extend $f_i\dd x$ by zero outside $\Omega_i$ and use the fact that every compact subset of $\Omega$ lies in $\Omega_i$ for all sufficiently large $i$. Let $v_i$ be the smooth $k$-convex solution of
+\[
+ \begin{cases}
+ F_k[v_i]=f_i & \text{in }\Omega_i,\\
+ v_i=0 & \text{on }\partial\Omega_i.
+ \end{cases}
+\]
+For $k\ge2$, the existence of $v_i$ follows from \cite[Theorem 3.2]{TW2}. For $k=1$, it follows from the classical theory of the Dirichlet problem for the Poisson equation.
+
+\smallskip
+We now pass to the limit along a subsequence of $v_i$ to obtain $u\in\Ph(\Omega)$ satisfying $\mu_k[u]=\mu$. Using the second assertion of \eqref{approxdata} and the fact that $\operatorname{diam}\Omega_i\le\operatorname{diam}\Omega$, we obtain
+\[
+ \sup_i\int_{\Omega_i}|v_i|\dd x
+ \le C(\operatorname{diam}\Omega)^{n+2-n/k}
+ \left(\sup_i\int_{\Omega_i}f_i\dd x\right)^{1/k}<\infty,
+\]
+where $C=C(n,k)$ and the first inequality follows from \cite[(6.3)]{TW2}. By local compactness and a diagonal argument, we may assume that $v_i\to u$ in $L^1_{\loc}(\Omega)$ for some nonpositive $u\in\Ph(\Omega)$. It follows from the convergence in \eqref{approxdata} and the weak continuity of the Hessian measure that $\mu_k[u]=\mu$.
+
+\smallskip
+It remains to show that $u\in\F_k(\Omega)$. By \eqref{masscriterion} of \Cref{decreasingapprox}, it suffices to show that
+\[
+ \sup_{m\ge1}\mu_k[u_m](\Omega)<\infty\qquad\text{for }u_m=\max\{u,m\zeta\},
+\]
+where $\zeta$ is given in \eqref{exhaustiondata}. For each fixed $m$, since $v_i=0>m\zeta$ on $\partial\Omega_i$ for each $i$, the functions $\max\{v_i,m\zeta\}$ and $v_i$ agree near $\partial\Omega_i$. It then follows from \eqref{balance} of \Cref{integration} that
+\[
+ \mu_k[\max\{v_i,m\zeta\}](\Omega_i)=\int_{\Omega_i}f_i\dd x.
+\]
+As $i\to\infty$, we have $\max\{v_i,m\zeta\}\to u_m$ in $L^1_{\loc}(\Omega)$. By weak continuity on relatively compact open subsets of $\Omega$ and the bound in \eqref{approxdata}, we obtain
+\[
+ \mu_k[u_m](\Omega)\le\liminf_{i\to\infty}\mu_k[\max\{v_i,m\zeta\}](\Omega_i)\le\mu(\Omega).
+\]
+Thus $u\in\F_k(\Omega)$. The theorem is proved.
+\end{proof}
+
+\subsection{Characterizations in terms of truncations and capacity}\label{truncations}
+
+In this subsection, we first show how the Hessian measures of the truncations recover the part of the datum $\mu$ carried by the pole set $\{u=-\infty\}$. Comparing $u\in\F_k(\Omega)$ with zero in \eqref{quant} of \Cref{weakcomparison}, we obtain
+\begin{equation}\label{capbound}
+ t^k\Hcap_k(\{u<-t\},\Omega)\le\mu_k[u](\Omega).
+\end{equation}
+In particular, letting $t\to\infty$, we have
+\begin{equation}\label{polecapacity}
+ \Hcap_k(\{u=-\infty\},\Omega)=0.
+\end{equation}
+
+To identify the part of the datum carried by the pole set $\{u=-\infty\}$, we recall that every finite nonnegative Radon measure $\mu$ in $\Omega$ admits a unique decomposition
+\begin{equation}\label{parts}
+ \mu=\mu_0+\mu_s,\qquad \mu_0\ll\Hcap_k(\cdot,\Omega) \qquad\text{and}\qquad \mu_0\perp\mu_s,
+\end{equation}
+where $\mu_0$ and $\mu_s$ are the \emph{diffuse part} and the \emph{singular part} of $\mu$ with respect to $k$-Hessian capacity, respectively. More precisely, $\mu_0$ vanishes on every Borel set of zero $k$-Hessian capacity, and $\mu_s$ is carried by some Borel set of zero $k$-Hessian capacity.
+
+\smallskip
+It follows from \eqref{polecapacity} and \eqref{parts} that $\mu_0(\{u=-\infty\})=0$ for every $u\in\F_k(\Omega)$. In \Cref{trunc} below, we show that if $\mu_k[u]=\mu$, then the entire singular part $\mu_s$ is carried by the pole set and can be recovered from the truncations of $u$. \notationmark{truncation}To this end, for $\ell>0$, we denote the truncation of $u$ from below at level $-\ell$ by
+\[
+ \mathcal{T}_\ell(u)\coloneqq\max\{u,-\ell\}.
+\]
+
+\begin{proposition}\label{trunc}
+Let $\mu$ be a finite nonnegative Radon measure on $\Omega$ and let $u\in\Ph(\Omega)$ be nonpositive. The following two conditions are equivalent.
+\begin{enumerate}
+ \item[\rm(i)] $u\in\F_k(\Omega)$ and $\mu_k[u]=\mu$.
+ \item[\rm(ii)] We have $\mathcal{T}_\ell(u)\in\F_k(\Omega)$ for every $\ell>0$, and there exists a family $(\omega_\ell)_{\ell>0}$ of finite nonnegative measures such that each $\omega_\ell$ is carried by $\{u=-\ell\}$ and
+ \begin{equation}\label{renorm}
+  \mu_k[\mathcal{T}_\ell(u)]=\one_{\{u>-\ell\}}\mu_0+\omega_\ell,\qquad
+  \omega_\ell\weak\mu_s\quad\text{narrowly as }\ell\to\infty.
+ \end{equation}
+\end{enumerate}
+Here $\mu_0$ and $\mu_s$ are given by the decomposition \eqref{parts}, and narrow convergence means convergence against all bounded continuous functions on $\Omega$. Moreover, if \textup{(i)} or \textup{(ii)} holds, then
+\begin{equation}\label{levelmass}
+ \mu_s=\one_{\{u=-\infty\}}\mu,\qquad
+ \omega_\ell(\Omega)=\mu(\{u\le-\ell\})\quad\text{for every }\ell>0.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+\textbf{(i)~$\boldsymbol{\Rightarrow}$~(ii).} Let $\ell>0$ be fixed. Since $u\le\mathcal{T}_\ell(u)\le0$, it follows from \Cref{order} that $\mathcal{T}_\ell(u)\in\F_k(\Omega)$. Applying \Cref{local} to $u$ and the constant $-\ell$, we see that $\mu_k[\mathcal{T}_\ell(u)]$ agrees with $\mu$ on $\{u>-\ell\}$ and vanishes on $\{u<-\ell\}$. Thus we have
+\begin{equation}\label{truncsplit}
+ \mu_k[\mathcal{T}_\ell(u)]=\one_{\{u>-\ell\}}\mu+\omega_\ell,\qquad\text{where}\qquad
+ \omega_\ell\coloneqq\one_{\{u=-\ell\}}\mu_k[\mathcal{T}_\ell(u)].
+\end{equation}
+Since $-1\le\mathcal{T}_\ell(u)/\ell\le0$, it follows from \eqref{capacity} that for every Borel set $E\subset\Omega$,
+\[
+ \mu(E\cap\{u>-\ell\})\le\mu_k[\mathcal{T}_\ell(u)](E)\le\ell^k\Hcap_k(E,\Omega).
+\]
+In particular, if $E$ has zero $k$-Hessian capacity, then $\mu(E\cap\{u>-\ell\})=0$ for every $\ell>0$. Letting $\ell\to\infty$, we see that $\one_{\{u>-\infty\}}\mu$ is diffuse. Since the pole set $\{u=-\infty\}$ has zero $k$-Hessian capacity by \eqref{polecapacity}, it follows from the uniqueness of the decomposition \eqref{parts} that
+\[
+ \mu_0=\one_{\{u>-\infty\}}\mu\qquad\text{and}\qquad \mu_s=\one_{\{u=-\infty\}}\mu.
+\]
+This proves the first identity in \eqref{levelmass}. Since $\mu$ and $\mu_0$ agree on $\{u>-\ell\}$, it follows from \eqref{truncsplit} that the first identity in \eqref{renorm} holds.
+
+\smallskip
+To compute the mass of $\omega_\ell$, we first show that truncation preserves the total Hessian mass. Let $\zeta$ be as in \eqref{exhaustiondata}. For each fixed $m\ge1$, we have $m\zeta>-\ell$ near $\partial\Omega$. Hence $\max\{\mathcal{T}_\ell(u),m\zeta\}$ and $\max\{u,m\zeta\}$ agree there. It then follows from \eqref{balance} of \Cref{integration} that
+\[
+ \mu_k[\max\{\mathcal{T}_\ell(u),m\zeta\}](\Omega)=\mu_k[\max\{u,m\zeta\}](\Omega).
+\]
+Taking the supremum over $m\ge1$ and applying \eqref{recover} to both $\mathcal{T}_\ell(u)$ and $u$, we obtain
+\[
+ \mu_k[\mathcal{T}_\ell(u)](\Omega)=\mu_k[u](\Omega)=\mu(\Omega).
+\]
+It then follows from \eqref{truncsplit} that
+\[
+ \omega_\ell(\Omega)=\mu(\Omega)-\mu(\{u>-\ell\})=\mu(\{u\le-\ell\}),
+\]
+which proves the second identity in \eqref{levelmass}.
+
+\smallskip
+It remains to show that $\omega_\ell\weak\mu_s$ narrowly as $\ell\to\infty$. Since $\mathcal{T}_\ell(u)\to u$ in $L^1_{\loc}(\Omega)$, it follows from weak continuity that $\mu_k[\mathcal{T}_\ell(u)]\weak\mu$ locally weakly in $\Omega$. As the total masses are equal, the convergence is narrow. Moreover, $\mu_0(\{u\le-\ell\})\to0$, so $\one_{\{u>-\ell\}}\mu_0\to\mu_0$ in total variation. The desired convergence now follows from the first identity in \eqref{renorm}. This proves (ii).
+
+\medskip
+\noindent\textbf{(ii)~$\boldsymbol{\Rightarrow}$~(i).} We first show that $u\in\F_k(\Omega)$. Let $u_m=\max\{u,m\zeta\}$ for $m\ge1$. For each fixed $m$, since $\zeta$ is bounded, we have
+\[
+ \mathcal{T}_\ell(u)\le u_m\le0
+\]
+for all sufficiently large $\ell$. It follows from \Cref{order} and \eqref{renorm} that
+\[
+ \mu_k[u_m](\Omega)
+ \le\mu_k[\mathcal{T}_\ell(u)](\Omega)
+ \le\mu_0(\Omega)+\omega_\ell(\Omega).
+\]
+Letting $\ell\to\infty$ and using the narrow convergence of $\omega_\ell$ to $\mu_s$, we obtain
+\[
+ \mu_k[u_m](\Omega)\le\mu(\Omega).
+\]
+Thus $u\in\F_k(\Omega)$ by \eqref{masscriterion} of \Cref{decreasingapprox}.
+
+\smallskip
+Finally, since the pole set $\{u=-\infty\}$ has zero $k$-Hessian capacity by \eqref{polecapacity}, it follows from \eqref{parts} that $\mu_0(\{u=-\infty\})=0$. Letting $\ell\to\infty$ in \eqref{renorm} and using weak continuity, we obtain $\mu_k[u]=\mu_0+\mu_s=\mu$ in $\Omega$. This proves (i).
+\end{proof}
+
+We now characterize the weak zero boundary condition \eqref{class} in terms of the $k$-Hessian capacities (see \eqref{capacity}) of the sublevel sets of $u$. An analogous characterization for the complex Monge--Amp\`ere operator was obtained by Benelkourchi \cite[Proposition 2.1]{Ben}. We adapt the argument there to the real $k$-Hessian operator.
+
+\begin{corollary}\label{intrinsic}
+Let $u\in\Ph(\Omega)$ be nonpositive. Then $u\in\F_k(\Omega)$ if and only if
+\begin{equation}\label{capcriterion}
+ \liminf_{t\to0^+} t^k\Hcap_k(\{u<-t\},\Omega)<\infty.
+\end{equation}
+In this case the limit exists and equals $\mu_k[u](\Omega)$.
+\end{corollary}
+
+\begin{proof}
+Let $u\in\F_k(\Omega)$. Then \eqref{capcriterion} follows immediately from \eqref{capbound}. To prove
+\begin{equation}\label{caplimit}
+ \lim_{t\to0^+} t^k\Hcap_k(\{u<-t\},\Omega)=\mu_k[u](\Omega),
+\end{equation}
+we may assume that $u<0$, since otherwise $u\equiv0$. Note that the function $\mathcal{T}_\ell(u)/\ell$ is admissible in \eqref{capacity} for every $\ell>0$. For $0<t<\ell$, we have $\{u\le-\ell\}\subset\{u<-t\}$. It then follows from \eqref{levelmass} and \eqref{truncsplit} with $\mu=\mu_k[u]$ and from \eqref{capbound} that
+\[
+ \left(\frac{t}{\ell}\right)^k\mu_k[u](\{u\le-\ell\})
+ \le t^k\Hcap_k(\{u<-t\},\Omega)\le\mu_k[u](\Omega).
+\]
+Taking $\ell=(1+\eps)t$ in the previous estimate and letting first $t\to0^+$ and then $\eps\to0^+$, we obtain \eqref{caplimit}.
+
+\smallskip
+\notationmark{criterionproof}Conversely, let \eqref{capcriterion} hold. By \Cref{exist}\,\textup{(ii)}, there exists a unique $v\in\F_k(\Omega)$ such that $\mu_k[v]=\dd x$. Moreover, $v<0$ in $\Omega$ by the strong maximum principle. For each $i\ge1$, let $w_i\coloneqq\max\{u,iv\}$. By homogeneity, we have $iv\in\F_k(\Omega)$. As $iv\le w_i\le0$, it follows from \Cref{order} that $w_i\in\F_k(\Omega)$. Applying \eqref{caplimit} to $w_i$ and using \eqref{capcriterion} together with the fact that $\{w_i<-t\}\subset\{u<-t\}$ for every $t>0$, we obtain
+\[
+ \mu_k[w_i](\Omega)=\lim_{t\to0^+}t^k\Hcap_k(\{w_i<-t\},\Omega)
+ \le\liminf_{t\to0^+}t^k\Hcap_k(\{u<-t\},\Omega)<\infty.
+\]
+For $m\ge1$, let $u_m\coloneqq\max\{u,m\zeta\}$, where $\zeta$ is as in \eqref{exhaustiondata}. As $v<0$, the sequence $(w_i)$ decreases pointwise to $u$. Thus, for each fixed $m$, by dominated convergence, we have
+\[
+ \max\{w_i,m\zeta\}\longrightarrow u_m\quad\text{in }L^1_{\loc}(\Omega)\quad\text{as }i\to\infty.
+\]
+By weak continuity and \eqref{massorder} of \Cref{order}, we obtain
+\[
+ \mu_k[u_m](\Omega)
+ \le\liminf_{i\to\infty}\mu_k[\max\{w_i,m\zeta\}](\Omega)
+ \le\sup_{i\ge1}\mu_k[w_i](\Omega)<\infty.
+\]
+It follows from \eqref{masscriterion} of \Cref{decreasingapprox} that $u\in\F_k(\Omega)$, as desired.
+\end{proof}
+
+\appendix
+\section{Proof of the matrix inequality}\label{matrixproof}
+
+\begin{proof}[Proof of \Cref{algebra}]
+The assertion is immediate if $p=0$. By homogeneity in $p$ and continuity in $A$, we may assume that $|p|=1$ and $A\in\Gamma_{j+1}$. In an orthonormal basis with first vector $p$, the matrix $A$ has the block form
+\[
+ A=\begin{pmatrix}a&b^T\\ b&H\end{pmatrix}.
+\]
+For $0\le l\le j$, the coefficient of $a$ in the expansion of $\sigma_{l+1}(A)$ into principal minors is $\sigma_l(H)$. Hence $p\cdot T_l(A)p=\sigma_l(H)$. Differentiating this identity for $l=j$ with respect to $A$ and using the symmetry of $D^2\sigma_{j+1}(A)$, we obtain
+\[
+ M=\begin{pmatrix}0&0\\0&T_{j-1}(H)\end{pmatrix}.
+\]
+For sufficiently small $\eps>0$, the matrix $A-\eps I$ still belongs to $\Gamma_{j+1}$. It then follows from~(\ref{newtontrace}) and~(\ref{newtonpositive}) of \Cref{newtonproperties}, together with multilinearity, that $T_l(A)\ge T_l(\eps I)>0$ for $0\le l\le j$. Hence $H\in\Gamma_j$ and $M\ge0$. Moreover, by~(\ref{newtontrace}) of \Cref{newtonproperties}, $\tr M=(n-j)\sigma_{j-1}(H)$, which proves \eqref{trace}. For $j=1$, the assertion is immediate since $T_0(H)=I$.
+
+\smallskip
+\notationmark{deletion}It remains to prove \eqref{spectral}. If $j=n-1$, then $\lambda_{\max}(M)\le\tr M$ since $M\ge0$. Thus, we may assume that $2\le j\le n-2$. By \eqref{trace}, it suffices to estimate the positive part of $\lambda_{\max}(T_{j-1}(H))-\sigma_{j-1}(H)$. In an eigenbasis of $H$, the diagonal entries of $T_{j-1}(H)$ are $\sigma_{j-1}(H|i)$, where $H|i$ denotes the deletion of the $i$th eigenvalue $\lambda_i$ of $H$. For $i\ne l$, we have
+\[
+ \sigma_{j-1}(H|i)-\sigma_{j-1}(H|l)
+ =(\lambda_l-\lambda_i)\sigma_{j-2}(H|i,l).
+\]
+The positivity of the last factor follows by applying the above restriction argument twice. Hence the largest entry corresponds to the deletion of the smallest eigenvalue of $H$.
+
+\smallskip
+\notationmark{minors}If $H\ge0$, the positive part vanishes. Otherwise, let $-t<0$ be the smallest eigenvalue of $H$ and let $D$ be the diagonal matrix of the remaining eigenvalues. For simplicity, we denote
+\[
+ P\coloneqq\sigma_{j-1}(D),\qquad Q\coloneqq\sigma_{j-2}(D)\qquad\text{and}\qquad R\coloneqq\sigma_j(D).
+\]
+Since $\sigma_i(D)=\sigma_i(H)+t\sigma_{i-1}(D)$ for $1\le i\le j$, we have $D\in\Gamma_j$. As the largest diagonal entry is $P$ and $\sigma_{j-1}(H)=P-tQ$, we obtain
+\begin{equation}\label{pq}
+ \lambda_{\max}(T_{j-1}(H))-\sigma_{j-1}(H)=tQ,\qquad
+ \sigma_j(H)=R-tP>0.
+\end{equation}
+It then follows from \eqref{pq} and Newton's inequalities that
+\begin{equation}\label{newton}
+ t<\frac{R}{P}\le\theta\frac{P}{Q},\qquad
+ \sigma_{j+1}(D)\le\theta'\frac{R^2}{P},
+\end{equation}
+where $\theta,\theta'\in(0,1)$ depend only on $n$ and $j$. Here we use the convention that $\sigma_i=0$ if $i<0$ or $i$ exceeds the dimension. Using \eqref{newton} and $P\sigma_{j-3}(D)\le Q^2$, we obtain
+\[
+ \sigma_{j-2}(H)=Q-t\sigma_{j-3}(D)\ge(1-\theta)Q,\qquad
+ \sigma_{j-1}(H)=P-tQ\ge(1-\theta)P.
+\]
+As $\sigma_l(H)=p\cdot T_l(A)p\le\tr T_l(A)=(n-l)\sigma_l(A)$ for $0\le l\le j$, it follows that $Q\le C\sigma_{j-2}(A)$ and $tQ\le C\sigma_{j-1}(A)$. To estimate $(tQ)^3$, we distinguish two cases.
+
+\smallskip
+\textbf{Case 1.} Suppose that $tP\le(1+\theta')R/2$. Then $\sigma_j(H)\ge(1-\theta')R/2$ by \eqref{pq}. Combining this bound with $t^2Q\le tP<R$ from \eqref{newton}, we get
+\[
+ (tQ)^3\le C\sigma_j(H)Q\,tQ
+ \le C\sigma_j(H)\sigma_{j-2}(A)\sigma_{j-1}(A),
+\]
+which proves \eqref{spectral} in this case.
+
+\smallskip
+\textbf{Case 2.} Suppose that $tP>(1+\theta')R/2$. It follows from \eqref{newton} that
+\begin{equation}\label{negative}
+ -\sigma_{j+1}(H)=tR-\sigma_{j+1}(D)
+ \ge\frac{1-\theta'}{2}\frac{R^2}{P}\ge c\,t^3Q,
+\end{equation}
+\notationmark{coefficients}where $c=c(n,j)>0$. The last inequality follows from $t^3Q\le t^2P\le R^2/P$. To make use of $\sigma_{j+1}(A)>0$, we introduce the coefficients
+\[
+ a_0\coloneqq a\qquad\text{and}\qquad a_l\coloneqq a-\frac{b\cdot T_{l-1}(H)b}{\sigma_l(H)},\qquad 1\le l\le j.
+\]
+Expanding the principal minors containing the first row and column in an eigenbasis of $H$, we obtain
+\begin{equation}\label{block}
+ \sigma_{l+1}(A)=\sigma_{l+1}(H)+a_l\sigma_l(H),\qquad 0\le l\le j.
+\end{equation}
+To compare \eqref{block} for $l=j$ and $l=j-2$, we first show that $a_0\ge a_1\ge\cdots\ge a_j$. Indeed, for $1\le l\le j$, the $i$th diagonal entry of $T_{l-1}(H)/\sigma_l(H)$ is
+\[
+ \frac{\sigma_{l-1}(H|i)}{\sigma_l(H)}
+ =\left(\lambda_i+\frac{\sigma_l(H|i)}{\sigma_{l-1}(H|i)}\right)^{-1}.
+\]
+As $H|i\in\Gamma_{j-1}$, this entry is positive and, by Newton's inequalities, nondecreasing in $l$. This proves the desired monotonicity. Next, since $\sigma_{j+1}(A)>0$, it follows from \eqref{negative} and \eqref{block} with $l=j$ that
+\[
+ 0<ct^3Q\le a_j\sigma_j(H).
+\]
+By \eqref{block} with $l=j-2$ and the fact that $a_{j-2}\ge a_j>0$, we have
+\[
+ a_j Q\le C a_{j-2}\sigma_{j-2}(H)\le C\sigma_{j-1}(A).
+\]
+Combining the last two estimates with $Q\le C\sigma_{j-2}(A)$, we obtain
+\[
+ (tQ)^3\le C\sigma_j(H)(a_jQ)Q
+ \le C\sigma_j(H)\sigma_{j-1}(A)\sigma_{j-2}(A),
+\]
+which completes the proof of \eqref{spectral}.
+\end{proof}
+
+% \section{Notation}\label{notation}
+%
+% In Section~\ref{rigidity}, $j$ denotes the order of the Newton tensor. In Section~\ref{blowup}, we use $m$ for the rescalings and $i$ for the multipliers $t_i$.
+%
+% \begingroup
+% \small
+% \setlength{\tabcolsep}{4pt}
+% \setlength{\LTpre}{6pt}
+% \setlength{\LTpost}{4pt}
+% \renewcommand{\arraystretch}{1.00}
+% \newcommand{\notationgroup}[1]{\multicolumn{4}{@{}l}{\rule{0pt}{1.65em}\textbf{#1}}\\*[2pt]}
+% \newcommand{\notationloc}[2]{\hyperref[#1]{#2} & \pageref{#1}}
+% \begin{longtable}{@{}>{\raggedright\arraybackslash}p{.162\linewidth}>{\raggedright\arraybackslash}p{\dimexpr.57\linewidth-24pt\relax}>{\raggedright\arraybackslash}p{.218\linewidth}>{\raggedleft\arraybackslash}p{.05\linewidth}@{}}
+% \toprule
+% \textit{Notation} & \textit{Meaning and use} & \textit{Location} & \textit{Page}\\
+% \midrule
+% \endhead
+% \bottomrule
+% \endfoot
+%
+% \notationgroup{The Dirichlet problem and Hessian measures}
+% $\Omega,n,k$ & Open set $\Omega\subset\R^n$, with $n\ge2$ and $1\le k\le n$. & \notationloc{intro}{Section \ref*{intro}}\\[1pt]
+% $\sigma_j(A)$ & Sum of principal minors of order $j$, with $\sigma_0=1$. & \notationloc{intro}{Before (\ref*{dir})}\\[1pt]
+% $F_k[u]$ & The $k$-Hessian $\sigma_k(D^2u)$ for smooth $u$, with $F_0=1$. & \notationloc{intro}{Before (\ref*{dir})}\\[1pt]
+% $\mu_k[u]$ & Hessian measure, equal to $F_k[u]\dd x$ for smooth $u$. & \notationloc{intro}{Before (\ref*{dir})}\\[1pt]
+% $\mu,\varphi$ & Nonnegative Radon measure and boundary data. & \notationloc{dir}{(\ref*{dir})}\\[1pt]
+% $\nu$ & A common lower bound for $\mu_k[u]$ and $\mu_k[v]$. & \notationloc{maximum}{Theorem \ref*{maximum}}\\[1pt]
+% $\F_k(\Omega),u_m$ & Class of local $L^1$ limits of bounded $k$-convex functions $u_m$ with zero boundary limits and uniformly bounded Hessian masses. & \notationloc{class}{(\ref*{class})}\\[1pt]
+% $\zeta$ & Negative $k$-convex exhaustion, continuous on $\overline\Omega$ and zero on $\partial\Omega$. & \notationloc{exhaustiondata}{(\ref*{exhaustiondata})}\\[1pt]
+% $\Gamma_j,\overline\Gamma_j$ & Cone of symmetric matrices with $\sigma_i>0$ for $1\le i\le j$, and its closure. & \notationloc{matrix}{Subsection \ref*{matrix}}\\[1pt]
+% $\Ph(\Omega)$ & Class of proper $k$-convex functions in $\Omega$. & \notationloc{basic}{Section \ref*{basic}}\\[1pt]
+% $\weak$ & Local weak convergence against $C_c(\Omega)$, unless narrow convergence is specified. & \notationloc{weaklocal}{Before (\ref*{super})}\\[1pt]
+% $B_R(x),B_R$ & Open ball of radius $R$ about $x$ and $B_R=B_R(0)$. & \notationloc{balls}{Before Lemma \ref*{local}}\\[1pt]
+% $C$ & Depends only on $n,k$ unless otherwise indicated. & \notationloc{balls}{Before Lemma \ref*{local}}\\[1pt]
+% $\one_E\mu,w$ & Restriction of $\mu$ to $E$ and $w=\max\{u,v\}$. & \notationloc{local}{Lemma \ref*{local}}\\[1pt]
+% $u_m,v_m,w_m,h_m$ & Smooth approximations, their maximum $w_m$ and the weight $h_m=e^{w_m}-e^{v_m}$. & \notationloc{local}{Proof of Lemma \ref*{local}}\\[1pt]
+%
+% \notationgroup{Linearization and Newton tensors}
+% $w(t),F_k^{ij}[w]$ & The segment $w=w(t)=(1-t)u+tv$ and the coefficients of the linearized $k$-Hessian at $w$. & \notationloc{integrationproof}{Proof of Lemma \ref*{integration}}\\[1pt]
+% $A:H,p\otimes p$ & $A:H=\tr(AH)$ and $(p\otimes p)_{il}=p_i p_l$. & \notationloc{matrix}{Section \ref*{matrix}}\\[1pt]
+% $T_j(A)$ & Newton tensor $T_j(A):H=D\sigma_{j+1}(A)[H]$, $T_0=I$. & \notationloc{matrix}{Section \ref*{matrix}}\\[1pt]
+% $T_j[A_1,\ldots,A_j]$ & Symmetric multilinear polarization of $T_j(A)$. & \notationloc{matrix}{Section \ref*{matrix}}\\[1pt]
+% $DT_j(A)[H]$ & Derivative of $T_j$ at $A$ in the direction $H$. & \notationloc{newtonpolar}{(\ref*{newtonpolar}) of Proposition \ref*{newtonproperties}}\\[1pt]
+% $M$ & The matrix $DT_j(A)[p\otimes p]$. & \notationloc{algebra}{Lemma \ref*{algebra}}\\[1pt]
+% $\lambda_{\max}(M),s_+$ & Largest eigenvalue of $M$ and $s_+=\max\{s,0\}$. & \notationloc{spectral}{(\ref*{spectral})}\\[1pt]
+%
+% \notationgroup{The proportionality lemma}
+% $G(a,b)$ & $a+b+ab/(a+b)$ for $a,b<0$, extended by $-\infty$ if either argument is $-\infty$. & \notationloc{aux}{(\ref*{aux})}\\[1pt]
+% $G_a,G_b,\vartheta$ & Partial derivatives of $G$ and the ratio $\vartheta=a/(a+b)$. & \notationloc{derivatives}{(\ref*{derivatives})}\\[1pt]
+% $U,V,c$ & Strictly negative $k$-convex functions on $\R^n$ and the constant $c>0$ in the conclusion $U=cV$. & \notationloc{ratio}{Lemma \ref*{ratio}}\\[1pt]
+% $\{U+V=-\infty\}$ & Union of the pole sets of $U$ and $V$. It suffices that $\mu_k[G(U,V)]$ be carried by this union. & \notationloc{polecondition}{(\ref*{polecondition})}\\[1pt]
+% $X,\gamma,\mathcal{E}$ & Positive semidefinite matrix field, growth exponent and nonnegative error in $X\le(\tr X/\gamma+\mathcal{E})I$. & \notationloc{growthlemma}{Lemma \ref*{growthlemma}}\\[1pt]
+% $R_0,J(s),\mathbf{n}$ & $R_0\in(r,R)$ is fixed, $J(s)=\int_{B_s}\tr X\dd x$ and $\mathbf{n}$ is the outer unit normal. & \notationloc{growthproof}{Proof of Lemma \ref*{growthlemma}}\\[1pt]
+% $U_m,V_m$ & Radial mollifications of $U,V$, respectively. & \notationloc{mollified}{Before (\ref*{sumratio})}\\[1pt]
+% $W_m,\vartheta_m$ & $W_m=U_m+V_m$ and $\vartheta_m=U_m/W_m$. & \notationloc{sumratio}{(\ref*{sumratio})}\\[1pt]
+% $K,c(K)$ & Compact set and positive lower bound for $\lvert W_m\rvert$ on $K$, independent of $m$. & \notationloc{ratiobounds}{(\ref*{ratiobounds})}\\[1pt]
+% $a_m,b_m$ & $a_m=G_a(U_m,V_m)$ and $b_m=G_b(U_m,V_m)$. & \notationloc{chain}{After (\ref*{chain})}\\[1pt]
+% $p_m$ & Vector $p_m=DU_m-\vartheta_m DW_m=W_m D\vartheta_m$. & \notationloc{pm}{(\ref*{pm})}\\[1pt]
+% $\rho_{j,m}$ & Energy density $\rho_{j,m}=p_m\cdot T_j(D^2W_m)p_m/\lvert W_m\rvert$, $0\le j\le k-1$. In particular, $\rho_{0,m}=\lvert W_m\rvert\,\lvert D\vartheta_m\rvert^2$. & \notationloc{energies}{(\ref*{energies})}\\[1pt]
+% $C(K),t$ & Upper bound for $\int_K \rho_{j,m}\dd x$ independent of $j,m$ and the level $t$ in $\lvert W_m\rvert\le t$. & \eqref{energybound}, \eqref{localized} & \pageref{energybound}\\[1pt]
+% $X_m$ & $X_m=DT_j(D^2W_m)[p_m\otimes p_m]/\lvert W_m\rvert$, $1\le j\le k-1$. Its trace is $(n-j)\rho_{j-1,m}$. & \eqref{matrixfieldX}, \eqref{fieldtrace} & \pageref{matrixfieldX}\\[1pt]
+% $\mathcal{E}_m,\Div X_m$ & $\mathcal{E}_m=(\lambda_{\max}(X_m)-\tr X_m/(n-j))_+$. Under \eqref{localized}, both errors tend to zero in $L^1_{\mathrm{loc}}$. & \eqref{matrixfieldE}, \eqref{errorlimit} & \pageref{matrixfieldE}\\[1pt]
+% $P_m,Q_m$ & $P_m=T_j[D^2U_m,D^2W_m,\ldots,D^2W_m]$ and $Q_m=T_j[D^2V_m,D^2W_m,\ldots,D^2W_m]$. Their sum is $T_j(D^2W_m)$. & \notationloc{polarized}{Proof of Lemma \ref*{errors}}\\[1pt]
+%
+% \notationgroup{The common pole set and rescalings}
+% $\psi$ & For $k=1$, a local potential satisfying $\Delta\psi=\nu$. & \notationloc{blowup}{Section \ref*{blowup}}\\[1pt]
+% $B,\mathcal{S}$ & Fixed ball $B\Subset\Omega$ and common pole set $\{x\in\Omega:u(x)=v(x)=-\infty\}$. & \notationloc{polebound}{(\ref*{polebound}) and below}\\[1pt]
+% $(h)_B$ & Average of $h$ over the ball $B$. & \notationloc{averages}{Before Subsection \ref*{basic}}\\[1pt]
+% $r_0$ & Initial radius with $\overline B_{r_0}(x)\subset B$. The dyadic radii are $2^{-p}r_0$. & \notationloc{oscillation}{Proof of Lemma \ref*{scales}}\\[1pt]
+% $\Psi(r)$ & Sum of the mean oscillations of $u$ and $v$ on $B_r(x)$. & \notationloc{oscillation}{Proof of Lemma \ref*{scales}}\\[1pt]
+% $r_m,N_m$ & Decreasing sequence of dyadic radii $r_m\to0^+$ and $N_m=\Psi(r_m)>0$. & \notationloc{radii}{Before (\ref*{records})}\\[1pt]
+% $u_m,v_m$ & Rescalings $u(x+r_my)/N_m$ and $v(x+r_my)/N_m$. & \notationloc{rescaling}{Lemma \ref*{scales}}\\[1pt]
+% $\widetilde u,\widetilde v$ & Local $L^1$ limits of $u_m-(u_m)_{B_1}$ and $v_m-(v_m)_{B_1}$. & \eqref{center}--\eqref{normal} & \pageref{center}\\[1pt]
+% $f,\tau^\perp$ & In $\tau=f\nu+\tau^\perp$, we write $f=\mathrm d\tau/\mathrm d\nu$ for the density of the absolutely continuous part and $\tau^\perp$ for the part singular with respect to $\nu$. & \notationloc{densities}{Before (\ref*{densitybounds})}\\[1pt]
+% $f_u,f_v$ & Densities of the absolutely continuous parts of $\mu_k[u]$ and $\mu_k[v]$ with respect to $\nu$, respectively. & \notationloc{densities}{Before (\ref*{densitybounds})}\\[1pt]
+% $\nu_m,\tau_m$ & Rescalings of the fixed measure $\nu$ and an arbitrary nonnegative Radon measure $\tau$ at $x$, using the same $r_m$ and $N_m$. & \notationloc{rescaled}{(\ref*{rescaled})}\\[1pt]
+% $s_m,\lambda_m$ & Radii and positive factors in the definition of a tangent measure. In Lemma \ref{tangent}, $s_m=r_m$ and $\lambda_m=(r_m^{n-2k}N_m^k)^{-1}$. & \notationloc{tangentdefinition}{Before Lemma \ref*{tangent}}\\[1pt]
+% $\beta$ & Tangent measure $\mu_k[\widetilde u]/f_u(x)$ of $\nu$ at $x$ obtained as the local weak limit of $\nu_m$. & \notationloc{tangent}{Lemma \ref*{tangent}}\\[1pt]
+% $h_\ell,p_\ell,\phi_\ell,q_\ell$ & Mollification of $h$, two auxiliary Dirichlet solutions and the quadratic comparison function on $B_R$. & \notationloc{liouvilleproof}{Proof of Lemma \ref*{liouville}}\\[1pt]
+%
+% \notationgroup{The maximum inequality and comparison principle}
+% $t_i,w_i$ & $t_i=i/(i+1)$ and $w_i=\max\{u,t_i v\}$. & \notationloc{multiples}{Before (\ref*{target})}\\[1pt]
+% $f_i$ & Density of the absolutely continuous part of $\mu_k[w_i]$ with respect to $\nu$. & \notationloc{multiples}{Before (\ref*{target})}\\[1pt]
+% $\eta$ & Nonnegative continuous test function with compact support used to pass from \eqref{target} to \eqref{polebound}. & \notationloc{testfunction}{Proof of Theorem \ref*{maximum}}\\[1pt]
+% $g$ & $g=\mathrm d\mu_k[G(u,v)]/\mathrm d\nu$. & \notationloc{gdensity}{Before (\ref*{extra})}\\[1pt]
+% $c_m,d_m$ & $c_m=-(u_m)_{B_1}$ and $d_m=-(v_m)_{B_1}$. & \notationloc{centeringconstants}{After (\ref*{extra})}\\[1pt]
+% $c_*,d_*,U,V$ & If $c_m\to c_*$ and $d_m\to d_*$ along a subsequence, the limits of $u_m,v_m$ are $U=\widetilde u-c_*$ and $V=\widetilde v-d_*$. & \notationloc{limits}{Proof of Theorem \ref*{maximum}}\\[1pt]
+% $\{U=V=-\infty\}$ & If $\beta$ is carried by this set, so is $\mu_k[G(U,V)]=g(x)\beta$. Lemma \ref{ratio} then applies. & \notationloc{commonpoles}{Proof of Theorem \ref*{maximum}}\\[1pt]
+% $\theta$ & Subsequential limit of $c_m/(c_m+d_m)$ as $c_m+d_m\to\infty$. At most one $i$ satisfies $\theta=t_i(1-\theta)$. & \notationloc{unbounded}{Proof of Theorem \ref*{maximum}}\\[1pt]
+% $q,\varepsilon$ & For $q(x)=\lvert x\rvert^2-R^2\le-1$ on $\Omega$ and $\varepsilon>0$, we compare $v$ with $u+\varepsilon q$. & \notationloc{comparisonproof}{Proof of Theorem \ref*{comparison}}\\[1pt]
+%
+% \notationgroup{Zero boundary values and Hessian capacity}
+% $v_m,\psi(t)$ & $v_m=\max\{u_m,v-1/m\}$ and $\psi(t)=\max\{t\zeta,-1\}$. & \notationloc{orderedapproximations}{Proof of Lemma \ref*{order}}\\[1pt]
+% $u_m$ & For $u\in\F_k(\Omega)$, the functions $u_m=\max\{u,m\zeta\}$ decrease to $u$ and their total Hessian masses converge to $\mu_k[u](\Omega)$. & \notationloc{recover}{(\ref*{recover})}\\[1pt]
+% $\Hcap_k(E,\Omega)$ & Supremum of $\mu_k[\phi](E)$ over $\phi\in\Ph(\Omega)$ with $-1\le \phi\le0$, for any Borel set $E\subset\Omega$. & \notationloc{capacity}{(\ref*{capacity})}\\[1pt]
+% $(\mu_k[v]-\mu_k[u])_+$ & Positive part of the difference of the two measures. & \notationloc{quant}{(\ref*{quant})}\\[1pt]
+% $\nu,E,w$ & $\nu=\mu_k[v]-(\mu_k[v]-\mu_k[u])_+$, $E=\{v<u-t\}$ and $w=\max\{v,u+t\phi\}$. & \notationloc{weakcomparison}{Proof of Prop. \ref*{weakcomparison}}\\[1pt]
+% $M_0,d$ & Uniform bound for the Hessian masses and diameter of $\Omega$, respectively. & \notationloc{massfamily}{Before (\ref*{lone})}\\[1pt]
+% $\mathcal A$ & Family of functions $v\in\F_k(\Omega)$ with $\mu_k[v](\Omega)\le M_0$. & \notationloc{massfamily}{Before (\ref*{lone})}\\[1pt]
+% $B,w$ & Ball $B_{2d}(x_0)$ and solution on $B$ for the zero extension of $\mu_k[v]$. & \notationloc{extension}{Theorem \ref*{exist}(i)}\\[1pt]
+% $\Omega_i,f_i,v_i$ & Smooth subdomains exhausting $\Omega$, positive data $f_i=\mu\ast\eta_{1/i}+1/i$ and solutions $v_i$ with zero boundary values. & \notationloc{domains}{Theorem \ref*{exist}(ii)}\\[1pt]
+%
+% \notationgroup{Characterizations in terms of truncations and capacity}
+% $\mu_0,\mu_s$ & Diffuse and singular parts of $\mu$ with respect to $k$-Hessian capacity, respectively. & \notationloc{parts}{(\ref*{parts})}\\[1pt]
+% $\mathcal{T}_\ell(u)$ & Truncation $\max\{u,-\ell\}$ for $\ell>0$. For integer levels $\ell=m$, we write $\mathcal{T}_m(u)$. & \notationloc{truncation}{Before Prop. \ref*{trunc}}\\[1pt]
+% $\omega_\ell$ & Measure $\one_{\{u=-\ell\}}\mu_k[\mathcal{T}_\ell(u)]$ on the level set. Its mass is $\mu(\{u\le-\ell\})$. & \eqref{truncsplit}, \eqref{levelmass} & \pageref{truncsplit}\\[1pt]
+% $\omega_\ell\weak\mu_s$ & Narrow convergence as $\ell\to\infty$, tested against all bounded continuous functions on $\Omega$. & \notationloc{renorm}{(\ref*{renorm})}\\[1pt]
+% $w_i$ & $w_i=\max\{u,iv\}$ with $v\in\F_k(\Omega)$ solving $\mu_k[v]=\dd x$. These functions decrease to $u$. & \notationloc{criterionproof}{Proof of Corollary \ref*{intrinsic}}\\[1pt]
+% $\{u<-t\}$ & For $u\in\F_k(\Omega)$, $t^k\Hcap_k(\{u<-t\},\Omega)$ tends to $\mu_k[u](\Omega)$ as $t\to0^+$. & \notationloc{caplimit}{(\ref*{caplimit})}\\[1pt]
+%
+% \notationgroup{Proof of the matrix inequality}
+% $p,a,b,H$ & In the basis starting with the unit vector $p$, $a=p\cdot Ap$, $b$ is the column below $a$ and $H$ is the compression of $A$ to $p^\perp$. & \notationloc{matrixproof}{Appendix \ref*{matrixproof}}\\[1pt]
+% $H\mid i,\ H\mid i,l$ & Omission of one or two eigenvalues of $H$. & \notationloc{deletion}{Before (\ref*{pq})}\\[1pt]
+% $-t,D$ & When $H$ has a negative eigenvalue, $-t$ is its smallest eigenvalue and $D$ is the diagonal matrix of the remaining eigenvalues. & \notationloc{minors}{Before (\ref*{pq})}\\[1pt]
+% $P,Q,R$ & $\sigma_{j-1}(D)$, $\sigma_{j-2}(D)$ and $\sigma_j(D)$, respectively. & \notationloc{minors}{Before (\ref*{pq})}\\[1pt]
+% $\theta,\theta'$ & Constants in $(0,1)$ depending only on $n,j$ in Newton's inequalities. & \notationloc{newton}{(\ref*{newton})}\\[1pt]
+% $a_l$ & Coefficients in the expansion of $\sigma_{l+1}(A)$ with $a=a_0\ge a_1\ge\cdots\ge a_j$. & \notationloc{coefficients}{Before (\ref*{block})}\\[1pt]
+%
+% \end{longtable}
+% \endgroup
+
+\section*{Disclosure of AI use}
+The authors used OpenAI's Codex to assist in exploring proof ideas, reviewing the related literature, formalizing the main results in Lean and refining the exposition. The authors verified every logical step, streamlined all arguments, and fully rewrote the proofs of the main results. We take full responsibility for the content of the paper and the accompanying Lean code.
+
+\begin{thebibliography}{99}
+
+\bibitem{Aleksandrov}
+A. D. Aleksandrov, \emph{Dirichlet's problem for the equation $\det\lVert z_{ij}\rVert=\varphi(z_1,\ldots,z_n,z,x_1,\ldots,x_n)$. I}, Vestnik Leningrad. Univ. Ser. Mat. Meh. Astr. \textbf{13} (1958), no.~1, 5--24 (Russian).
+
+\bibitem{BaoLiLi}
+J. Bao, H. Li and Y. Y. Li, \emph{On the exterior Dirichlet problem for Hessian equations}, Trans. Amer. Math. Soc. \textbf{366} (2014), 6183--6200.
+
+\bibitem{Ben}
+S. Benelkourchi, \emph{A note on the approximation of plurisubharmonic functions}, C. R. Acad. Sci. Paris S\'er. I \textbf{342} (2006), 647--650.
+
+\bibitem{BNV}
+M.-F. Bidaut-V\'eron, Q.-H. Nguyen and L. V\'eron, \emph{Quasilinear and Hessian Lane--Emden type systems with measure data}, Potential Anal. \textbf{52} (2020), 615--643.
+
+\bibitem{Brandolini}
+B. Brandolini and C. Trombetti, \emph{Comparison results for Hessian equations via symmetrization}, J. Eur. Math. Soc. (JEMS) \textbf{9} (2007), 561--575.
+
+\bibitem{CNS1}
+L. Caffarelli, L. Nirenberg and J. Spruck, \emph{The Dirichlet problem for nonlinear second-order elliptic equations I. Monge--Amp\`ere equation}, Comm. Pure Appl. Math. \textbf{37} (1984), 369--402.
+
+\bibitem{CNS}
+L. Caffarelli, L. Nirenberg and J. Spruck, \emph{The Dirichlet problem for nonlinear second order elliptic equations, III: Functions of the eigenvalues of the Hessian}, Acta Math. \textbf{155} (1985), 261--301.
+
+\bibitem{Cegrell}
+U. Cegrell, \emph{The general definition of the complex Monge--Amp\`ere operator}, Ann. Inst. Fourier (Grenoble) \textbf{54} (2004), 159--179.
+
+% \bibitem{ChenZhouMA}
+% R. Chen and X. Zhou, \emph{New approach for interior regularity of Monge--Amp\`ere equations}, J. Differential Equations \textbf{463} (2026), 114223.
+
+\bibitem{ChenZhouZhu}
+R. Chen, X. Zhou and R. Zhu, \emph{Interior $C^{2,\alpha}$ regularity for the quadratic Hessian equation}, preprint (2026), \href{https://arxiv.org/abs/2608.29484}{arXiv:2608.29484}.
+
+\bibitem{ChouWang}
+K.-S. Chou and X.-J. Wang, \emph{A variational theory of the Hessian equation}, Comm. Pure Appl. Math. \textbf{54} (2001), 1029--1064.
+
+\bibitem{DMOP}
+G. Dal Maso, F. Murat, L. Orsina and A. Prignet, \emph{Renormalized solutions of elliptic equations with general measure data}, Ann. Scuola Norm. Sup. Pisa Cl. Sci. (4) \textbf{28} (1999), 741--808.
+
+\bibitem{DKM}
+C. De Filippis, T. Kuusi and G. Mingione, \emph{SOLA are unique}, preprint (2026), \href{https://arxiv.org/abs/2612.27173}{arXiv:2612.27173}.
+
+\bibitem{DFSobolev}
+G. De Philippis and A. Figalli, \emph{$W^{2,1}$ regularity for solutions of the Monge--Amp\`ere equation}, Invent. Math. \textbf{192} (2013), 55--69.
+
+\bibitem{DF}
+G. De Philippis and A. Figalli, \emph{The Monge--Amp\`ere equation and its link to optimal transportation}, Bull. Amer. Math. Soc. (N.S.) \textbf{51} (2014), 527--580.
+
+\bibitem{Dong}
+H. Dong, \emph{Hessian equations with elementary symmetric functions}, Comm. Partial Differential Equations \textbf{31} (2006), 1005--1025.
+
+% \bibitem{Fan}
+% Z. Fan, \emph{Hessian estimates for the sigma-2 equation with variable right-hand side terms in dimension 4}, Adv. Math. \textbf{494} (2026), 110953.
+
+% \bibitem{FigalliMA}
+% A. Figalli, \emph{The Monge--Amp\`ere Equation and Its Applications}, Zurich Lectures in Advanced Mathematics, European Mathematical Society, Z\"urich, 2017.
+
+\bibitem{Geh}
+J. L. Gehring, \emph{The Hessian equation on nonsmooth $k$-convex domains or in the presence of subsolutions}, preprint (2026), \href{https://arxiv.org/abs/2607.21755}{arXiv:2607.21755}.
+
+\bibitem{Guan}
+B. Guan, \emph{The Dirichlet problem for Hessian equations on Riemannian manifolds}, Calc. Var. Partial Differential Equations \textbf{8} (1999), 45--69.
+
+\bibitem{GuanQiu}
+P. Guan and G. Qiu, \emph{Interior $C^2$ regularity of convex solutions to prescribing scalar curvature equations}, Duke Math. J. \textbf{168} (2019), 1641--1663.
+
+\bibitem{GutierrezMA}
+C. E. Guti\'errez, \emph{The Monge--Amp\`ere Equation}, 2nd ed., Progress in Nonlinear Differential Equations and Their Applications \textbf{89}, Birkh\"auser, Cham, 2016.
+
+\bibitem{Hara}
+T. Hara, \emph{Uniqueness of renormalized solutions to the $p$-Laplace equation with measure data}, preprint (2026), \href{https://arxiv.org/abs/2612.27972}{arXiv:2612.27972}.
+
+\bibitem{He}
+R. He, \emph{Gradient estimates for Hessian equations with measure data}, preprint (2026), \href{https://arxiv.org/abs/2610.38846}{arXiv:2610.38846}.
+
+\bibitem{Hormander}
+L. H\"ormander, \emph{Notions of Convexity}, Birkh\"auser, Boston, 1994.
+
+\bibitem{Ivochkina}
+N. M. Ivochkina, \emph{Solution of the Dirichlet problem for some equations of Monge--Amp\`ere type}, Math. USSR-Sb. \textbf{56} (1987), 403--415 (Russian original, 1985).
+
+\bibitem{ITW}
+N. M. Ivochkina, N. S. Trudinger and X.-J. Wang, \emph{The Dirichlet problem for degenerate Hessian equations}, Comm. Partial Differential Equations \textbf{29} (2004), 219--235.
+
+% \bibitem{Jian}
+% H. Jian, \emph{Hessian equations with infinite Dirichlet boundary}, Indiana Univ. Math. J. \textbf{55} (2006), 1045--1062.
+
+\bibitem{JTX}
+T. Jin, X. Tu and J. Xiong, \emph{Extremal Alexandrov estimates: singularities, obstacles, and stability}, preprint (2026), \href{https://arxiv.org/abs/2602.06468}{arXiv:2602.06468}.
+
+\bibitem{Krylov83}
+N. V. Krylov, \emph{On degenerate nonlinear elliptic equations}, Math. USSR-Sb. \textbf{48} (1984), 307--326 (Russian original, 1983).
+
+\bibitem{Labutin}
+D. A. Labutin, \emph{Potential estimates for a class of fully nonlinear elliptic equations}, Duke Math. J. \textbf{111} (2002), 1--49.
+
+\bibitem{Le}
+N. Q. Le, \emph{A spectral characterization and an approximation scheme for the Hessian eigenvalue}, Rev. Mat. Iberoam. \textbf{38} (2022), 1473--1500.
+
+% \bibitem{LeBoundary}
+% N. Q. Le, \emph{Remarks on sharp boundary estimates for singular and degenerate Monge--Amp\`ere equations}, Commun. Pure Appl. Anal. \textbf{22} (2023), 1701--1720.
+
+% \bibitem{LeMA}
+% N. Q. Le, \emph{Analysis of Monge--Amp\`ere Equations}, Graduate Studies in Mathematics \textbf{240}, American Mathematical Society, Providence, RI, 2024.
+
+\bibitem{LeMixed}
+N. Q. Le, \emph{A variational approach to degenerate Monge--Amp\`ere equations with mixed measures and monotonicity}, preprint (2026), \href{https://arxiv.org/abs/2603.19114}{arXiv:2603.19114}.
+
+% \bibitem{LiRenWang}
+% M. Li, C. Ren and Z. Wang, \emph{An interior estimate for convex solutions and a rigidity theorem}, J. Funct. Anal. \textbf{270} (2016), 2691--2714.
+
+\bibitem{LiWu}
+Z. Li and K. Wu, \emph{Interior Hessian estimates for the quadratic Hessian equation}, preprint (2026), \href{https://arxiv.org/abs/2608.23233}{arXiv:2608.23233}.
+
+\bibitem{LMZ}
+H. Liu, S. Ma and S. Zang, \emph{Gradient potential estimates for $k$-Hessian equations}, preprint (2026), \href{https://arxiv.org/abs/2611.08184}{arXiv:2611.08184}.
+
+% \bibitem{LyuGlobal}
+% Y. Lyu, \emph{Global $W^{2,p}$ and $C^{2,\alpha}$ regularity for the sigma-$2$ equation}, preprint (2026), \href{https://arxiv.org/abs/2609.11909}{arXiv:2609.11909}.
+
+% \bibitem{LyuDegenerate}
+% Y. Lyu, \emph{On the Dirichlet problem for the degenerate $2$-Hessian equation}, preprint (2026), \href{https://arxiv.org/abs/2610.06853}{arXiv:2610.06853}.
+
+\bibitem{MaQiu}
+X.-N. Ma and G. Qiu, \emph{The Neumann problem for Hessian equations}, Comm. Math. Phys. \textbf{366} (2019), 1--28.
+
+\bibitem{Mooney}
+C. Mooney, \emph{Partial regularity for singular solutions to the Monge--Amp\`ere equation}, Comm. Pure Appl. Math. \textbf{68} (2015), 1066--1084.
+
+% \bibitem{MooneyStrict}
+% C. Mooney, \emph{Strict $2$-convexity of convex solutions to the quadratic Hessian equation}, Proc. Amer. Math. Soc. \textbf{149} (2021), 2473--2477.
+
+% \bibitem{MooneyRemarks}
+% C. Mooney, \emph{Remarks on the quadratic Hessian equation}, J. Math. Study, to appear, \href{https://arxiv.org/abs/2505.14586}{arXiv:2505.14586}.
+
+\bibitem{MooneyRakshit}
+C. Mooney and A. Rakshit, \emph{Singular structures in solutions to the Monge--Amp\`ere equation with point masses}, Math. Eng. \textbf{5} (2023), no.~5, 1--11.
+
+\bibitem{NV}
+Q.-H. Nguyen and L. V\'eron, \emph{Quasilinear and Hessian type equations with exponential reaction and measure data}, Arch. Ration. Mech. Anal. \textbf{214} (2014), 235--267.
+
+\bibitem{PV06}
+N. C. Phuc and I. E. Verbitsky, \emph{Local integral estimates and removable singularities for quasilinear and Hessian equations with nonlinear source terms}, Comm. Partial Differential Equations \textbf{31} (2006), 1779--1791.
+
+\bibitem{PV08}
+N. C. Phuc and I. E. Verbitsky, \emph{Quasilinear and Hessian equations of Lane--Emden type}, Ann. of Math. (2) \textbf{168} (2008), 859--914.
+
+\bibitem{PV}
+N. C. Phuc and I. E. Verbitsky, \emph{Singular quasilinear and Hessian equations and inequalities}, J. Funct. Anal. \textbf{256} (2009), 1875--1906.
+
+% \bibitem{Qiu}
+% G. Qiu, \emph{Interior Hessian estimates for $\sigma_2$ equations in dimension three}, Front. Math. \textbf{19} (2024), 577--598.
+
+\bibitem{Reilly}
+R. C. Reilly, \emph{Variational properties of functions of the mean curvatures for hypersurfaces in space forms}, J. Differential Geom. \textbf{8} (1973), 465--477.
+
+% \bibitem{ReillyGraph}
+% R. C. Reilly, \emph{On the Hessian of a function and the curvatures of its graph}, Michigan Math. J. \textbf{20} (1974), 373--383.
+
+% \bibitem{SYsemi}
+% R. Shankar and Y. Yuan, \emph{Hessian estimate for semiconvex solutions to the $\sigma_2$ equation}, Calc. Var. Partial Differential Equations \textbf{59} (2020), Paper No.~30.
+
+\bibitem{SYrigidity}
+R. Shankar and Y. Yuan, \emph{Rigidity for general semiconvex entire solutions to the $\sigma_2$ equation}, Duke Math. J. \textbf{171} (2022), 3201--3214.
+
+\bibitem{SY}
+R. Shankar and Y. Yuan, \emph{Hessian estimates for the $\sigma_2$ equation in dimension four}, Ann. of Math. (2) \textbf{201} (2025), 489--513.
+
+\bibitem{TianWang}
+G.-J. Tian and X.-J. Wang, \emph{Moser--Trudinger type inequalities for the Hessian equation}, J. Funct. Anal. \textbf{259} (2010), 1974--2002.
+
+\bibitem{Trudinger95}
+N. S. Trudinger, \emph{On the Dirichlet problem for Hessian equations}, Acta Math. \textbf{175} (1995), 151--164.
+
+\bibitem{Trudinger}
+N. S. Trudinger, \emph{Weak solutions of Hessian equations}, Comm. Partial Differential Equations \textbf{22} (1997), 1251--1261.
+
+\bibitem{TW1}
+N. S. Trudinger and X.-J. Wang, \emph{Hessian measures I}, Topol. Methods Nonlinear Anal. \textbf{10} (1997), 225--239.
+
+\bibitem{TW2}
+N. S. Trudinger and X.-J. Wang, \emph{Hessian measures II}, Ann. of Math. (2) \textbf{150} (1999), 579--604.
+
+\bibitem{TW3}
+N. S. Trudinger and X.-J. Wang, \emph{Hessian measures III}, J. Funct. Anal. \textbf{193} (2002), 1--23.
+
+\bibitem{Urbas}
+J. Urbas, \emph{Some interior regularity results for solutions of Hessian equations}, Calc. Var. Partial Differential Equations \textbf{11} (2000), 1--31.
+
+\bibitem{Verbitsky}
+I. E. Verbitsky, \emph{The Hessian Sobolev inequality and its extensions}, Discrete Contin. Dyn. Syst. \textbf{35} (2015), 6165--6179.
+
+\bibitem{Wan}
+D. Wan, \emph{Estimates for $k$-Hessian operator and some applications}, Czechoslovak Math. J. \textbf{63} (2013), 547--564.
+
+\bibitem{WangBao}
+C. Wang and J. Bao, \emph{Liouville property and existence of entire solutions of Hessian equations}, Nonlinear Anal. \textbf{223} (2022), 113020.
+
+\bibitem{Wang94}
+X.-J. Wang, \emph{A class of fully nonlinear elliptic equations and related functionals}, Indiana Univ. Math. J. \textbf{43} (1994), 25--54.
+
+\bibitem{Wang}
+X.-J. Wang, \emph{The $k$-Hessian equation}, in \emph{Geometric Analysis and PDEs}, Lecture Notes in Math. \textbf{1977}, Springer, Berlin, 2009, 177--252.
+
+\bibitem{Warren}
+M. Warren, \emph{Nonpolynomial entire solutions to $\sigma_k$ equations}, Comm. Partial Differential Equations \textbf{41} (2016), 848--853.
+
+\bibitem{WarrenYuan}
+M. Warren and Y. Yuan, \emph{Hessian estimates for the sigma-2 equation in dimension three}, Comm. Pure Appl. Math. \textbf{62} (2009), 305--321.
+
+\bibitem{XiaoZhang}
+J. Xiao and N. Zhang, \emph{Isocapacity estimates for Hessian operators}, J. Funct. Anal. \textbf{267} (2014), 579--604.
+
+\bibitem{YuanSurvey}
+Y. Yuan, \emph{Quadratic Hessian equation}, in \emph{Surveys in Geometric Analysis 2023}, Science Press, Beijing, 2024, 157--177.
+
+\bibitem{Zhang}
+R. Zhang, \emph{$C^2$ estimates for $k$-Hessian equations and a rigidity theorem}, Adv. Math. \textbf{480} (2025), 110488.
+\end{thebibliography}
+\end{document}
