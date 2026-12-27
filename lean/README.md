@@ -73,7 +73,7 @@ The equality also holds for every measurable \(D\) containing \(K\). The continu
 
 ## Effect on the manuscript
 
-The maximum inequality, comparison and uniqueness are **proved for $1\le k\le n$**. The short proof of Lemma 4.3 uses [46, Theorem 3.2]. The formalization follows the [direct Liouville argument](LIOUVILLE-STRATEGY.md) in Appendix B.
+The maximum inequality, comparison and uniqueness are **proved for $1\le k\le n$**. The proof of Lemma 4.3 in the paper uses [46, Theorem 3.2]. The formalization follows the [direct Liouville argument](LIOUVILLE-STRATEGY.md) in Appendix B.
 
 | Result | Lean declaration | Main point to inspect |
 |---|---|---|

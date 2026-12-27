@@ -4,7 +4,7 @@
 
 For $2\le k\le n$, [Verified.lemma_4_2](Hessian/PaperLiouville.lean#L60) proves that if $h\in\Phi^k(\mathbb R^n)$, $\mu_k[h]=0$ and the average of $|h|$ over $B_R$ is $o(R)$, then $h$ is constant everywhere. The proof constructs a continuous majorant of each smooth approximant. Two estimates suffice. One controls the difference of values at distinct points, and the other forces the majorant and the approximant to have the same limit.
 
-The short proof of Lemma 4.3 in Section 4 uses [46, Theorem 3.2]. The direct proof in [Appendix B of the companion](../alternative-proofs-and-lean/alternative-proofs.pdf) relies on (B.1) and (B.2) of Lemma B.1. The Lean declaration names retain the earlier numbering of the Liouville lemma as Lemma 4.2.
+The proof of Lemma 4.3 in Section 4 uses [46, Theorem 3.2]. The direct proof in [Appendix B of the companion](../alternative-proofs-and-lean/alternative-proofs.pdf) relies on (B.1) and (B.2) of Lemma B.1. The Lean declaration names retain the earlier numbering of the Liouville lemma as Lemma 4.2.
 
 ## A matrix estimate
 

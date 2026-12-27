@@ -4,7 +4,7 @@ The numbering follows the main manuscript and [Appendices B and C of the compani
 
 **Lemma 3.1 is proved in Lean for every $1\le k\le n$.** The [theorem](Hessian/RegLemma.lean) includes the support condition (3.3). The [proof guide](LEMMA-3-1.md) describes the construction and changes of proof.
 
-**Section 4.** For $1\le k\le n$, Theorem 1.2 implies Theorem 1.1 and also enters the proof of Proposition 5.3, which yields uniqueness in $\mathcal F_k(\Omega)$. For Lemma 4.3 the formal proof uses the [direct argument](LIOUVILLE-STRATEGY.md) in Appendix B. The [Section 4 guide](SECTION-4.md) compares the two proofs. The short proof of Lemma 4.3 uses [46, Theorem 3.2].
+**Section 4.** For $1\le k\le n$, Theorem 1.2 implies Theorem 1.1 and also enters the proof of Proposition 5.3, which yields uniqueness in $\mathcal F_k(\Omega)$. For Lemma 4.3 the formal proof uses the [direct argument](LIOUVILLE-STRATEGY.md) in Appendix B. The [Section 4 guide](SECTION-4.md) compares the two proofs. The proof of Lemma 4.3 in the paper uses [46, Theorem 3.2].
 
 **How to read the status.** *Proved* means the indicated result is checked with its mathematical hypotheses and no outstanding PDE input. Some proofs in Lean use alternative arguments. Earlier conditional results establish implications with additional analytic hypotheses.
 

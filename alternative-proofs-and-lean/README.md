@@ -4,7 +4,7 @@
 
 [Companion PDF](alternative-proofs.pdf) · [LaTeX source](alternative-proofs.tex) · [Lean proof guide](../lean/README.md)
 
-This note accompanies our paper [*Uniqueness for the k-Hessian equation with measure data*](../manuscript/hessian-uniqueness.pdf) ([LaTeX source](../manuscript/hessian-uniqueness.tex)). The paper gives short proofs in Section 4 and Subsection 5.1. We retain the letters B and C here so that references in the Lean guides remain valid. Numbers outside these appendices refer to the paper.
+This note accompanies our paper [*Uniqueness for the k-Hessian equation with measure data*](../manuscript/hessian-uniqueness.pdf) ([LaTeX source](../manuscript/hessian-uniqueness.tex)). The paper proves Lemma 4.3 in Section 4 and Theorem 1.4 in Subsection 5.1. We retain the letters B and C here so that references in the Lean guides remain valid. Numbers outside these appendices refer to the paper.
 
 | Companion | Result in the paper | Lean proof |
 |---|---|---|

@@ -11,7 +11,7 @@ This repository contains our paper, a companion note on alternative proofs and t
 | [Alternative proofs](alternative-proofs-and-lean/) | [Appendices B and C (PDF)](alternative-proofs-and-lean/alternative-proofs.pdf) · [LaTeX source](alternative-proofs-and-lean/alternative-proofs.tex) |
 | [Lean formalization](lean/) | [Proof guide](lean/README.md) · [Verification summary](lean/Verification.txt) |
 
-Appendix B gives a direct proof of Lemma 4.3. Appendix C presents alternative arguments for Theorem 1.4 and explains why constant densities suffice for the local Dirichlet problems in Lean.
+In the companion note, Appendix B gives a direct proof of Lemma 4.3. Appendix C presents alternative arguments for Theorem 1.4 and explains why constant densities suffice for the local Dirichlet problems in Lean.
 
 **Theorems 1.1, 1.2 and 1.4 have been formally verified in Lean for all $1 \leq k \leq n$.** All five verification audits have passed. The proofs of these results depend only on the standard Lean axioms.
 
