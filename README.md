@@ -3,9 +3,13 @@
 **Junyuan Fang and Nguyen Cong Phuc**<br>
 Department of Mathematics, Louisiana State University
 
-This repository contains the Lean 4 formalization of the main results of our paper *Uniqueness for the k-Hessian equation with measure data*.
+This repository contains our paper, a companion note on alternative proofs and the Lean 4 formalization of the main results.
 
-**[Paper (PDF)](alternative-proofs-and-lean/hessian-uniqueness.pdf)** · [LaTeX source](alternative-proofs-and-lean/hessian-uniqueness.tex) · **[Alternative proofs (PDF)](alternative-proofs-and-lean/alternative-proofs.pdf)** · [All manuscript files](alternative-proofs-and-lean/)
+| Folder | Documents and code |
+|---|---|
+| [Manuscript](manuscript/) | [Paper (PDF)](manuscript/hessian-uniqueness.pdf) · [LaTeX source](manuscript/hessian-uniqueness.tex) |
+| [Alternative proofs](alternative-proofs-and-lean/) | [Appendices B and C (PDF)](alternative-proofs-and-lean/alternative-proofs.pdf) · [LaTeX source](alternative-proofs-and-lean/alternative-proofs.tex) |
+| [Lean formalization](lean/) | [Proof guide](lean/README.md) · [Verification summary](lean/Verification.txt) |
 
 Appendix B gives a direct proof of Lemma 4.3. Appendix C presents alternative arguments for Theorem 1.4 and explains why constant densities suffice for the local Dirichlet problems in Lean.
 

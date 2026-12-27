@@ -2,14 +2,9 @@
 
 **Junyuan Fang and Nguyen Cong Phuc**
 
-| Document | PDF | LaTeX source |
-|---|---|---|
-| Uniqueness for the k-Hessian equation with measure data | [Paper](hessian-uniqueness.pdf) | [Source](hessian-uniqueness.tex) |
-| Alternative proofs for the Lean formalization | [Appendices B and C](alternative-proofs.pdf) | [Source](alternative-proofs.tex) |
+[Companion PDF](alternative-proofs.pdf) · [LaTeX source](alternative-proofs.tex) · [Lean proof guide](../lean/README.md)
 
-[Lean proof guide](../lean/README.md)
-
-This note accompanies *Uniqueness for the k-Hessian equation with measure data*. The paper gives short proofs in Section 4 and Subsection 5.1. We retain the letters B and C here so that references in the Lean guides remain valid. Numbers outside these appendices refer to the paper.
+This note accompanies our paper [*Uniqueness for the k-Hessian equation with measure data*](../manuscript/hessian-uniqueness.pdf) ([LaTeX source](../manuscript/hessian-uniqueness.tex)). The paper gives short proofs in Section 4 and Subsection 5.1. We retain the letters B and C here so that references in the Lean guides remain valid. Numbers outside these appendices refer to the paper.
 
 | Companion | Result in the paper | Lean proof |
 |---|---|---|
@@ -22,4 +17,4 @@ The first proof of Lemma C.2 uses classical solvability for polynomial data when
 
 The Lean names retain earlier numbering. Lemma 4.3 appears as `lemma_4_2` and [Theorem 1.4](../lean/ExistenceResults.lean#L52) as `theorem_1_3`. See the [verification plan](../lean/PLAN.md), [checked statements](../lean/Statements.txt) and [audit summary](../lean/Verification.txt).
 
-The two documents compile independently. Run `pdflatex hessian-uniqueness.tex` or `pdflatex alternative-proofs.tex` in this folder until the references stabilize.
+To build the note, run `pdflatex alternative-proofs.tex` in this folder until the references stabilize.
