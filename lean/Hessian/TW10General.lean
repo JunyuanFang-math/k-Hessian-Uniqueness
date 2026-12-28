@@ -2,7 +2,7 @@ import Hessian.ApproxTest
 import Hessian.MixedCone
 import Hessian.Quadratic
 
-/-! Classical comparison and uniqueness in [46, Theorem 3.2].
+/-! Classical comparison and uniqueness in [35, Theorem 3.2].
 
 For these conclusions boundedness and openness of the domain suffice.
 No solvability or regularity theorem for the Dirichlet problem is used. -/
@@ -121,7 +121,7 @@ theorem ordered_data (hk : 1 ≤ k) (hkn : k ≤ n) (ho : IsOpen Ω)
     (fun x hx => (hgv hx).trans_le ((hfg x hx).trans_eq (hfu hx).symm))
     (fun x hx => (hφ hx).trans_le ((hφψ x hx).trans_eq (hψ hx).symm))
 
-/-- The uniqueness assertion in [46, Theorem 3.2], under weaker domain and
+/-- The uniqueness assertion in [35, Theorem 3.2], under weaker domain and
 regularity assumptions. The data need not be strictly positive. -/
 theorem uniqueness (hk : 1 ≤ k) (hkn : k ≤ n) (ho : IsOpen Ω)
     (hb : Bornology.IsBounded Ω)

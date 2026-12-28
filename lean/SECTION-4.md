@@ -4,7 +4,7 @@
 
 For every $1\le k\le n$, [the formalization](Hessian/MaximumAll.lean) proves Theorems 1.1 and 1.2 as well as uniqueness in the class of Definition 1.3. As in Section 4, we first establish the maximum inequality (Theorem 1.2) and then deduce comparison (Theorem 1.1).
 
-The proof of Lemma 4.3 in the paper uses [46, Theorem 3.2] to construct two smooth replacements. The [direct proof](LIOUVILLE-STRATEGY.md) in [Appendix B of the companion](../alternative-proofs-and-lean/alternative-proofs.pdf) uses smooth approximation, a continuous majorant and the local measure identities. Classical smooth existence in [46] remains a separate question in Lean. The declarations retain their original names after the change in the order of Lemmas 4.2 and 4.3. We discuss Lemma 4.3 before Lemma 4.2 because its conclusion is used there.
+The proof of Lemma 4.3 in the paper uses [35, Theorem 3.2] to construct two smooth replacements. The [direct proof](LIOUVILLE-STRATEGY.md) in [Appendix B of the companion](../alternative-proofs-and-lean/alternative-proofs.pdf) uses smooth approximation, a continuous majorant and the local measure identities. Classical smooth existence in [35] remains a separate question in Lean. The declarations retain their original names after the change in the order of Lemmas 4.2 and 4.3. We discuss Lemma 4.3 before Lemma 4.2 because its conclusion is used there.
 
 | Manuscript | Lean declaration | Scope |
 |---|---|---|
@@ -34,7 +34,7 @@ In the volume integrals we use locally integrable real representatives of the re
 
 For $2\le k\le n$, [Reg.Perron.direct](Hessian/LipDirect.lean#L57) proves almost everywhere constancy under the $o(R)$ hypothesis. [Reg.constant_of_real](Hessian/BallLiouville.lean#L45) recovers the value at every point. [Verified.lemma_4_2](Hessian/PaperLiouville.lean#L60) expresses the result for $\Phi^k(\mathbb R^n)$. The [proof guide](LIOUVILLE-STRATEGY.md) links the estimates in Lemma B.1 and the proof of Lemma 4.3 in Appendix B to the Lean code.
 
-### What is proved for [46, Theorem 3.2]
+### What is proved for [35, Theorem 3.2]
 
 The classical result of Caffarelli, Nirenberg and Spruck is stated in Trudinger and Wang, [*Hessian measures II*, Theorem 3.2, p. 587](https://maths-people.anu.edu.au/~wang/publications/1-Hessian-Measure2.pdf#page=9). The following parts are formalized independently.
 

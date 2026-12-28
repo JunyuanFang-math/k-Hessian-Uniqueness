@@ -10,15 +10,15 @@ See the [verification plan](PLAN.md) for the status of the current manuscript. T
 
 The original declarations in the logs remain valid. In the namespace `Hessian.Verified`, `corollary_1_2` gives comparison, `theorem_1_1` gives the maximum inequality and `theorem_1_3` combines both parts of Theorem 1.4.
 
-## Local theory and references [46] and [47]
+## Local theory and references [35] and [36]
 
-The [transfer report](TRANSFER.md) compares the uploaded Lean project for Trudinger and Wang's *Hessian measures II* with this manuscript. The current references for *Hessian measures II* and *III* are [46] and [47]. The original source is preserved separately. Imported proofs are in the namespace `TW2`. The manuscript's goals are in `Hessian.TW2`.
+The [transfer report](TRANSFER.md) compares the uploaded Lean project for Trudinger and Wang's *Hessian measures II* with this manuscript. The current references for *Hessian measures II* and *III* are [35] and [36]. The original source is preserved separately. Imported proofs are in the namespace `TW2`. The manuscript's goals are in `Hessian.TW2`.
 
 For \(1\le k\le n\), [TW2.approximation](Hessian/ApproxCone.lean#L81) proves the unchanged approximation goal from the viscosity definition on an arbitrary open set. [TW2.admissible_approximation](Hessian/ApproxAdmissible.lean#L19) proves smooth decreasing approximation on every relatively compact open subset, including convergence at poles. See the [proof guide](APPROXIMATION.md) for the heat comparison estimate and the distinction between the two sequences.
 
-[Hessian.TW2.target](Hessian/EstLocal.lean#L11) proves the original local measure theorem. [Hessian.TW2.smooth_limit](Hessian/EstMeasure.lean#L22) proves existence of the local weak Radon limit. [Interleaving](Hessian/TW2Interleave.lean) identifies any two limits, and [HasHessian.localWeak](Hessian/TW2Graph.lean#L17) proves continuity. The [weighted convergence theorem](Hessian/EstOrder.lean) covers the diagonal case of [47, Theorem 2.6] used in Lemma 2.1.
+[Hessian.TW2.target](Hessian/EstLocal.lean#L11) proves the original local measure theorem. [Hessian.TW2.smooth_limit](Hessian/EstMeasure.lean#L22) proves existence of the local weak Radon limit. [Interleaving](Hessian/TW2Interleave.lean) identifies any two limits, and [HasHessian.localWeak](Hessian/TW2Graph.lean#L17) proves continuity. The [weighted convergence theorem](Hessian/EstOrder.lean) covers the diagonal case of [36, Theorem 2.6] used in Lemma 2.1.
 
-[Verified.local_background](Hessian/EstLocal.lean#L18) supplies the graph, locality and addition. [Verified.Paper.theorem_1_2](Hessian/MaximumAll.lean#L29) uses the constructed measure for arbitrary nonnegative common data. The [Section 4 guide](SECTION-4.md) describes the direct proof of Lemma 4.3 and the precise scope of the results on [46, Theorem 3.2].
+[Verified.local_background](Hessian/EstLocal.lean#L18) supplies the graph, locality and addition. [Verified.Paper.theorem_1_2](Hessian/MaximumAll.lean#L29) uses the constructed measure for arbitrary nonnegative common data. The [Section 4 guide](SECTION-4.md) describes the direct proof of Lemma 4.3 and the precise scope of the results on [35, Theorem 3.2].
 
 ## Three results from Sections 2 and 3
 
@@ -73,7 +73,7 @@ The equality also holds for every measurable \(D\) containing \(K\). The continu
 
 ## Effect on the manuscript
 
-The maximum inequality, comparison and uniqueness are **proved for $1\le k\le n$**. The proof of Lemma 4.3 in the paper uses [46, Theorem 3.2]. The formalization follows the [direct Liouville argument](LIOUVILLE-STRATEGY.md) in Appendix B.
+The maximum inequality, comparison and uniqueness are **proved for $1\le k\le n$**. The proof of Lemma 4.3 in the paper uses [35, Theorem 3.2]. The formalization follows the [direct Liouville argument](LIOUVILLE-STRATEGY.md) in Appendix B.
 
 | Result | Lean declaration | Main point to inspect |
 |---|---|---|
@@ -96,7 +96,7 @@ There are several equivalent forms of the intermediate statements. In particular
 
 ## Locality and Section 4
 
-[Model](Hessian/Model.lean) uses quadratic upper tests, the Hessian graph defined by smooth approximation, and extended-real fields. [Locality](Hessian/Locality.lean) derives strict-branch locality from open-set locality for continuous fields, decreasing approximation and the diagonal weighted convergence in [47, Theorem 2.6]. [ApproxLocalization](Hessian/ApproxLocalization.lean) supplies the first two steps on interior patches from the graph and the viscosity hypotheses. The locality proof applies the weighted theorem separately to the positive functions in the difference of exponentials. It also proves invariance under translations from the approximation graph. [Entire](Hessian/Entire.lean) treats the corresponding whole-space statements and converts almost-everywhere information about real representatives to pointwise information.
+[Model](Hessian/Model.lean) uses quadratic upper tests, the Hessian graph defined by smooth approximation, and extended-real fields. [Locality](Hessian/Locality.lean) derives strict-branch locality from open-set locality for continuous fields, decreasing approximation and the diagonal weighted convergence in [36, Theorem 2.6]. [ApproxLocalization](Hessian/ApproxLocalization.lean) supplies the first two steps on interior patches from the graph and the viscosity hypotheses. The locality proof applies the weighted theorem separately to the positive functions in the difference of exponentials. It also proves invariance under translations from the approximation graph. [Entire](Hessian/Entire.lean) treats the corresponding whole-space statements and converts almost-everywhere information about real representatives to pointwise information.
 
 [Mix](Hessian/Mix.lean) proves the Lipschitz bound and local $L^1$ convergence for the auxiliary function $G$. [Reg.composite_graph](Hessian/SpaceMix.lean#L13) obtains the graph on each negative patch. For Lemma 4.3 a [continuous majorant](Hessian/LipCover.lean) controls differences of the smooth approximants. A [mass estimate](Hessian/LipMass.lean) proves that the majorant and the approximant have the same limit. [Reg.Perron.direct](Hessian/LipDirect.lean#L57) proves almost everywhere constancy and [PaperLiouville](Hessian/PaperLiouville.lean) recovers pointwise constancy.
 
@@ -149,7 +149,7 @@ The manuscript numbers the results following Remark 5.2 as Propositions 5.3 and 
 
 The earlier [Verified.truncations](Hessian/Verified.lean#L115) and [Verified.unique_truncated](Hessian/Verified.lean#L122) take a decomposition as input. The earlier [Verified.capacity_limit](Hessian/Verified.lean#L129) and [Verified.capacity_converse](Hessian/Verified.lean#L142) use strict negativity, and the [converse](Hessian/Capacity.lean) assumes an exhaustion of finite Hessian mass. The current statements above discharge these restrictions. The former remark on measurable representatives was removed. The current Proposition 5.4 starts with a nonpositive $u\in\Phi^k(\Omega)$.
 
-**Reference [46, Theorem 3.2].** [Classical comparison and uniqueness](Hessian/TW10General.lean) and [quadratic boundary values on balls](Hessian/UnitQuadratic.lean) are proved. The [unit-ball envelope](Hessian/UnitPerron.lean) solves the viscosity problem with constant right-hand side one. Its interior smoothness for arbitrary smooth boundary values would prove [ClassicalBall.unit](Hessian/UnitDirichlet.lean). This special case and the full classical existence theorem remain separate from the assembled proofs.
+**Reference [35, Theorem 3.2].** [Classical comparison and uniqueness](Hessian/TW10General.lean) and [quadratic boundary values on balls](Hessian/UnitQuadratic.lean) are proved. The [unit-ball envelope](Hessian/UnitPerron.lean) solves the viscosity problem with constant right-hand side one. Its interior smoothness for arbitrary smooth boundary values would prove [ClassicalBall.unit](Hessian/UnitDirichlet.lean). This special case and the full classical existence theorem remain separate from the assembled proofs.
 
 ## Stability and existence in Theorem 1.4
 

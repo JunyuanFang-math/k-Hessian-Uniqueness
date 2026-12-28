@@ -34,7 +34,7 @@ Applying this construction to $w_j$, we obtain
 \]
 The modified sequence therefore has the same local limit $v$. It follows that $\mu_k[v]\big(B\big)\le c|B|$. For any $\eta>0$ and all sufficiently small balls centered at a given $x$, we can take $c=f(x)+\eta/2$ and have $c\le f+\eta$ throughout the ball. The Besicovitch covering theorem, applied locally, implies $\mu_k[v]\le(f+\eta)\,\mathrm dx$. Letting $\eta\to0^+$ proves the reverse inequality and hence equality of measures.
 
-The use of replacements is adapted from Gehring [16, proof of Theorem 1.5(3)], as in Appendix C. See [the gluing argument](ExistPatch.lean), [the mass estimate](ExistGain.lean), [the covering argument](ExistBallBound.lean) and [the minimizing sequence](ExistOne.lean).
+The use of replacements is adapted from Gehring [13, proof of Theorem 1.5(3)], as in Appendix C. See [the gluing argument](ExistPatch.lean), [the mass estimate](ExistGain.lean), [the covering argument](ExistBallBound.lean) and [the minimizing sequence](ExistOne.lean).
 
 ## 2. The normalized ball problem
 

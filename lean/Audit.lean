@@ -494,7 +494,7 @@ run_cmd do
 #print axioms Hessian.Reg.rigidity
 
 
--- Hessian measures II [46] on the ball and the direct proof in Section 4.
+-- Hessian measures II [35] on the ball and the direct proof in Section 4.
 #print Hessian.Reg.ClassicalBall
 #print Hessian.Reg.Perron.Solution
 #check Hessian.Reg.Perron.dirichlet

@@ -37,7 +37,7 @@ theorem dirichlet (hk : 1 ≤ k) (hkn : k ≤ N) {f : Y → ℝ} (hf : ContDiff 
   have hs := maximal_super hk hkn hu (fun _ hw x hx => h.le hw x (ball_subset_closedBall hx))
   exact ⟨⟨hu.1,hu.2.1,hs,h.trace_eq⟩,⟨C,h.lipschitz⟩,fun _ hw => h.le hw⟩
 
-/-- The interior regularity still needed for the classical formulation of [46, Thm 3.2]. -/
+/-- The interior regularity still needed for the classical formulation of [35, Thm 3.2]. -/
 def Regular (ι : Type*) [Fintype ι] [DecidableEq ι] (k : ℕ) : Prop :=
   ∀ f : Space ι → ℝ, ContDiff ℝ ∞ f → ContDiffOn ℝ ∞ (envelope k f) (ball 0 1)
 

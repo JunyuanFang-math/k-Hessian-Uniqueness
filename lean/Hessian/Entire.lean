@@ -38,7 +38,7 @@ structure GlobalApprox (B : FieldOn X → Prop) (a : ℕ → FieldOn X) (f : Fie
   mono : Antitone a
   limit : ∀ x, Tendsto (fun i => a i x) atTop (𝓝 (f x))
 
-/-- The diagonal weighted convergence theorem [47, Theorem 2.6] is
+/-- The diagonal weighted convergence theorem [36, Theorem 2.6] is
 needed only for nonnegative, locally bounded weights. -/
 structure EntireBackground (B : FieldOn X → Prop) (M : FieldOn X → Measure X) : Prop where
   approx : ∀ {f}, B f → ∃ a, GlobalApprox B a f

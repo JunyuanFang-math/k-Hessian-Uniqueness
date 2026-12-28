@@ -1,10 +1,10 @@
 # Lean verification plan for the real k-Hessian equation
 
-The numbering follows the main manuscript and [Appendices B and C of the companion](../alternative-proofs-and-lean/alternative-proofs.pdf). The [transfer report](TRANSFER.md) describes the formalization of Trudinger and Wang’s *Hessian measures II* [46].
+The numbering follows the main manuscript and [Appendices B and C of the companion](../alternative-proofs-and-lean/alternative-proofs.pdf). The [transfer report](TRANSFER.md) describes the formalization of Trudinger and Wang’s *Hessian measures II* [35].
 
 **Lemma 3.1 is proved in Lean for every $1\le k\le n$.** The [theorem](Hessian/RegLemma.lean) includes the support condition (3.3). The [proof guide](LEMMA-3-1.md) describes the construction and changes of proof.
 
-**Section 4.** For $1\le k\le n$, Theorem 1.2 implies Theorem 1.1 and also enters the proof of Proposition 5.3, which yields uniqueness in $\mathcal F_k(\Omega)$. For Lemma 4.3 the formal proof uses the [direct argument](LIOUVILLE-STRATEGY.md) in Appendix B. The [Section 4 guide](SECTION-4.md) compares the two proofs. The proof of Lemma 4.3 in the paper uses [46, Theorem 3.2].
+**Section 4.** For $1\le k\le n$, Theorem 1.2 implies Theorem 1.1 and also enters the proof of Proposition 5.3, which yields uniqueness in $\mathcal F_k(\Omega)$. For Lemma 4.3 the formal proof uses the [direct argument](LIOUVILLE-STRATEGY.md) in Appendix B. The [Section 4 guide](SECTION-4.md) compares the two proofs. The proof of Lemma 4.3 in the paper uses [35, Theorem 3.2].
 
 **How to read the status.** *Proved* means the indicated result is checked with its mathematical hypotheses and no outstanding PDE input. Some proofs in Lean use alternative arguments. Earlier conditional results establish implications with additional analytic hypotheses.
 
@@ -30,7 +30,7 @@ The [aliases for Theorems 1.1 and 1.2](Hessian/MaximumAll.lean#L76-L78) in `Hess
 | Admissible approximation in Section 2.1 | **Proved** | [TW2.approximation](Hessian/ApproxCone.lean#L81) gives almost everywhere finiteness, local integrability and one locally $L^1$ convergent admissible sequence. [TW2.admissible_approximation](Hessian/ApproxAdmissible.lean#L19) gives a smooth decreasing sequence on each relatively compact open subset, including convergence at poles. The proof constructs its own kernels. Monotonicity of every standard radial mollification is a separate statement. |
 | Pointwise recovery | **Proved** | [Approx.representatives](Hessian/ApproxOrder.lean#L44) proves that almost everywhere order implies pointwise order for the viscosity representatives on the original open domain. |
 | (2.1), superadditivity | **Proved** | [PaperPhi.addition](Hessian/EstPaper.lean#L25) proves admissibility of $u+v$ and $\mu_k[u]+\mu_k[v]\le\mu_k[u+v]$ for arbitrary admissible $u,v$. |
-| Lemma 2.1, locality and (2.2) | **Proved** | [PaperPhi.branch](Hessian/EstPaper.lean#L30) and [PaperPhi.off_poles](Hessian/EstPaper.lean#L36) cover the strict branch and finite ties. The [weighted limit](Hessian/EstOrder.lean) proves the diagonal case of [47, Theorem 2.6] on every interior patch. |
+| Lemma 2.1, locality and (2.2) | **Proved** | [PaperPhi.branch](Hessian/EstPaper.lean#L30) and [PaperPhi.off_poles](Hessian/EstPaper.lean#L36) cover the strict branch and finite ties. The [weighted limit](Hessian/EstOrder.lean) proves the diagonal case of [36, Theorem 2.6] on every interior patch. |
 | Lemma 2.2, (2.3)–(2.4) | **Proved** | [PaperPhi.balance](Hessian/EstPaper.lean#L42) and [PaperPhi.weighted](Hessian/EstPaper.lean#L48) prove the mass identity and weighted inequality from admissibility. Continuous admissible tests may have either sign. |
 | Theorem 2.3, (2.5)–(2.6) | **Proved** | [TW2.local_estimates](Hessian/EstUniformBall.lean#L76) gives both scaled estimates with one constant for all indicated orders. [ClassicalBounds.estimates](Hessian/EstClassical.lean#L62) supplies the formulation used in Section 3, including monotonicity of the averages. |
 | Proposition 2.4, Newton tensors (i)–(iv) | **Proved** | [NewtonSection](Hessian/NewtonSection.lean) proves normalization, trace, polarization, positivity on the closed cone and vanishing divergence, including the local form. |
@@ -97,7 +97,7 @@ The [coordinate change](Hessian/TW2Bridge.lean) preserves volume and identifies 
 
 ## Outside the current proof
 
-**Separate project on [46, Theorem 3.2].** [Classical comparison and uniqueness](Hessian/TW10General.lean) are proved. The [unit-ball construction](Hessian/UnitPerron.lean) supplies a Lipschitz viscosity solution for right-hand side one. Interior smoothness for general smooth boundary data and the full classical existence theorem remain open in this formalization. The proofs of Theorems 1.1, 1.2 and 1.4 are independent of these classical solvability questions.
+**Separate project on [35, Theorem 3.2].** [Classical comparison and uniqueness](Hessian/TW10General.lean) are proved. The [unit-ball construction](Hessian/UnitPerron.lean) supplies a Lipschitz viscosity solution for right-hand side one. Interior smoothness for general smooth boundary data and the full classical existence theorem remain open in this formalization. The proofs of Theorems 1.1, 1.2 and 1.4 are independent of these classical solvability questions.
 
 ## Verification record
 
@@ -107,4 +107,4 @@ The earlier [core log](verification.log) records a fresh offline build with Lean
 
 For the [current Section 5 audit](AuditTruncations.lean), run `./check AuditTruncations.lean` in `lean/` with the local build available. It checks the six additional modules and the dependencies of both new statements, and prints the types and axioms of the limit in (5.4), Proposition 5.4 and Corollary 5.5. The [current Section 5 log](section-five-current.log) records a fresh build and kernel replay of these modules and an audit of 33 theorem declarations including auxiliaries. Run `./verify` for a full rebuild and kernel replay.
 
-[Local measure theory](ESTIMATES.md) · [Detailed proof guide](README.md) · [Hessian measures II, reference 46](TRANSFER.md)
+[Local measure theory](ESTIMATES.md) · [Detailed proof guide](README.md) · [Hessian measures II, reference 35](TRANSFER.md)

@@ -1,7 +1,7 @@
 import Hessian.EstMeasure
 import Hessian.TW2LinearLimit
 
-/-! The localized smooth limit theorem for the exhausting patches of [46]. -/
+/-! The localized smooth limit theorem for the exhausting patches of [35]. -/
 open Set Filter MeasureTheory Topology
 open scoped CompactlySupported
 noncomputable section
@@ -95,7 +95,7 @@ theorem patch_test_cauchy (hk : 1 ≤ k) (hkn : k ≤ n) (hp : Approaches p u)
     (Hessian.euclidean_tests hk hkn hU.isOpen hV' (fun i => (p i).f) hi hb hd g hg ht)
   exact (ha.congr' ((hp.test_window hk φ hV ht he).mono fun _ h => h.symm)).cauchySeq
 
-/-- Theorem 5.1 of [46] for every order, with no local estimate hypothesis. -/
+/-- Theorem 5.1 of [35] for every order, with no local estimate hypothesis. -/
 theorem patch_smooth_limit (Ω : Domain n) (hk : 1 ≤ k) (hkn : k ≤ n) : SmoothLimit Ω hk :=
   fun _ _ hp => weak_of_cauchy _ (patch_test_cauchy hk hkn hp)
 

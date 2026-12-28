@@ -15,7 +15,7 @@ Let $1\le k\le n$, let $\Omega\subset\mathbb R^n$ be open, and let $u\in\Phi^k(\
 3. [Hessian.Approx.representatives](Hessian/ApproxOrder.lean#L44) proves that $u\le v$ almost everywhere implies $u\le v$ everywhere for two such representatives. This result uses only $k\ge1$ and openness of $\Omega$.
 4. [Hessian.Reg.whole_approximation](Hessian/RegRadial.lean#L73) proves the statement before (3.5) on $\mathbb R^n$ for strictly negative functions. The same kernel works for both $U$ and $V$. The [proof of Lemma 3.1](LEMMA-3-1.md) explains how convergence at every pole also follows from almost everywhere convergence and the submean inequality.
 
-These results start from the viscosity definition. The imported [Lemma 2.4 of Trudinger and Wang, Hessian measures II](Hessian/TW2Approximation.lean) [46] uses a separate definition in terms of submean inequalities for truncations. Its full equivalence and the monotonicity of an arbitrary family of standard radial mollifications are separate assertions. The construction here does not require either as a hypothesis.
+These results start from the viscosity definition. The imported [Lemma 2.4 of Trudinger and Wang, Hessian measures II](Hessian/TW2Approximation.lean) [35] uses a separate definition in terms of submean inequalities for truncations. Its full equivalence and the monotonicity of an arbitrary family of standard radial mollifications are separate assertions. The construction here does not require either as a hypothesis.
 
 ## Why the heat estimate is useful
 
