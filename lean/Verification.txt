@@ -36,12 +36,13 @@ separate mathematical check. PLAN.md explains where the proofs differ.
 3   Build and kernel replay
 ───────────────────────────
 Lean 4.36.0    Mathlib 5198cccbd08903b21c25f2438420d2548117b13c
-Lean sources at commit 21e182429fce58ea2b316d320fd4060d489024fa
+Lean sources at commit aa1b909318643bc2c5ac296748c0b716b384f9cc
 
-The latest checks were incremental. All 52 changed proof modules passed
-compilation and kernel replay. The other 329 proof modules were reused.
-The two records are reference-update.log (46 modules) and
-section-five-current.log (6 modules).
+The latest edits changed only citations in Lean comments. All five
+audits passed. Lean recompiled and replayed the eight affected proof
+modules (reference-update.log) and the six Section 5.2 modules
+(section-five-current.log). The other 367 proof modules were reused.
+The output of ./review matched Statements.txt exactly.
 
 4   Reproduce the checks
 ────────────────────────
