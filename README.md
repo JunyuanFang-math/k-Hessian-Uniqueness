@@ -20,8 +20,6 @@ In the difficult range $2\le k\le n/2$, Trudinger and Wang established [existenc
 
 **We resolve this open problem in this range** by establishing a comparison principle valid for all $1\le k\le n$. The key step is a maximum inequality for $k$-Hessian measures. Moreover, on bounded $k$-hyperconvex domains, we establish existence, uniqueness and stability for arbitrary finite nonnegative measures under a weak zero boundary condition.
 
-**All the main results have been formally verified in Lean 4.**
-
 ## Repository contents
 
 This repository contains our paper, a companion note on alternative proofs and the Lean 4 formalization of the main results.
@@ -34,7 +32,7 @@ This repository contains our paper, a companion note on alternative proofs and t
 
 In the companion note, Appendix B gives a direct proof of Lemma 4.3. Appendix C presents alternative arguments for Theorem 1.4 and explains why constant densities suffice for the local Dirichlet problems in Lean.
 
-The verification covers Theorems 1.1, 1.2 and 1.4 for all $1 \leq k \leq n$. All five verification audits have passed. The proofs of these results depend only on the standard Lean axioms.
+**Theorems 1.1, 1.2 and 1.4 have been formally verified in Lean 4 for all $1 \leq k \leq n$.** All five verification audits have passed. The proofs of these results depend only on the standard Lean axioms.
 
 For a summary of the verification, see [Verification.txt](lean/Verification.txt). For the precise mathematical statements and their hypotheses as printed by Lean, see [Statements.txt](lean/Statements.txt).
 
